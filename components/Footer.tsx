@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { WaIcon } from "@/components/Icon";
 import type { Locale, UI } from "@/lib/i18n";
 import { site, wa } from "@/lib/site";
 
@@ -35,7 +36,7 @@ export default function Footer({ locale, t }: { locale: Locale; t: UI }) {
           <h2>{t.contactUs}</h2>
           <ul>
             <li><a href={site.phoneHref} dir="ltr">{site.phone}</a></li>
-            <li><a href={wa()} target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href={wa()} target="_blank" rel="noopener" className="wa-link"><WaIcon size={18} /> WhatsApp</a></li>
           </ul>
         </div>
       </div>

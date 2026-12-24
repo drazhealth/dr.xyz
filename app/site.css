@@ -910,3 +910,12 @@ html[lang="ar"] .hosp__label { letter-spacing: 0; }
   .wafloat__txt b { font-size: 14px; }
 }
 @media print { .wafloat { display: none; } }
+/* WhatsApp float: icon only */
+.wafloat, [dir="rtl"] .wafloat { width: 60px; height: 60px; padding: 0; justify-content: center; border-radius: 50%; }
+.wafloat svg { width: 34px; height: 34px; padding: 0; background: none; }
+@media (max-width: 640px) { .wafloat, [dir="rtl"] .wafloat { width: 54px; height: 54px; padding: 0; } }
+/* WhatsApp logo always in WhatsApp green */
+.wa-ico { flex: none; color: #25d366; }
+.wafloat .wa-ico { color: #fff; }
+.wa-link { display: inline-flex; align-items: center; gap: 8px; }
+.contact2 svg.wa-ico { color: #25d366; }

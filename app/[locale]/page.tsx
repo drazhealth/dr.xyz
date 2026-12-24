@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Building2, CalendarCheck, CircleCheck, FileText, HeartHandshake, Languages, MapPin, MessageCircle, Phone, Plane, ShieldCheck, Users } from "lucide-react";
-import { SpecIcon } from "@/components/Icon";
+import { SpecIcon, WaIcon } from "@/components/Icon";
 import { TeamCard } from "@/components/TeamCard";
+import FinderForm from "@/components/FinderForm";
 import { EnquiryBand, Faq, Pic } from "@/components/ui";
 import { countries, doctors, faqs, journey, ops, portrait, providers, specialties } from "@/lib/content";
 import { isLocale, tr, uiOf, type Locale } from "@/lib/i18n";
@@ -113,35 +114,16 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
         {/* quick enquiry bar */}
         <div className="xwrap">
-          <form className="finder reveal" action={L("/enquiry")} method="get">
-            <p className="finder__title">{x("ابدأ بخطوتين", "Start in two steps")}</p>
-            <label className="finder__field">
-              <span>{t.fSpec}</span>
-              <select name="care" defaultValue="">
-                <option value="">{t.select}</option>
-                {specialties.map((s) => (
-                  <option key={s.id} value={s.id}>
-                    {tr(s.title, locale)}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <label className="finder__field">
-              <span>{t.fDest}</span>
-              <select name="dest" defaultValue="TH">
-                {countries.map((c) => (
-                  <option key={c.key} value={c.key}>
-                    {tr(c.name, locale)}
-                  </option>
-                ))}
-                <option value="advise">{t.fAdvise}</option>
-              </select>
-            </label>
-            <button className="xbtn finder__go" type="submit">
-              {t.startEnquiry}
-              <ArrowRight className="flip" size={18} strokeWidth={2} aria-hidden="true" />
-            </button>
-          </form>
+          <FinderForm
+            ar={locale === "ar"}
+            title={x("ابدأ بخطوتين", "Start in two steps")}
+            specLabel={t.fSpec}
+            destLabel={t.fDest}
+            placeholder={t.select}
+            submit={t.startEnquiry}
+            specs={specialties.map((s) => ({ value: s.id, label: tr(s.title, locale) }))}
+            dests={[...countries.map((c) => ({ value: c.key, label: tr(c.name, locale) })), { value: "advise", label: t.fAdvise }]}
+          />
         </div>
       </section>
 
@@ -433,7 +415,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <bdi dir="ltr">{site.phone}</bdi>
               </a>
               <a href={wa()} target="_blank" rel="noopener">
-                <MessageCircle size={18} strokeWidth={1.75} aria-hidden="true" />
+                <WaIcon size={20} />
                 WhatsApp
               </a>
               <Link className="xbtn xbtn--block" href={L("/enquiry")}>

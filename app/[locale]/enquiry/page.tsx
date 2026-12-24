@@ -1,4 +1,5 @@
 import EnquiryForm from "@/components/EnquiryForm";
+import { WaIcon } from "@/components/Icon";
 import { PageHero } from "@/components/ui";
 import { choices, countries, providers, specialties } from "@/lib/content";
 import { pageOf, titleOf } from "@/lib/page";
@@ -32,7 +33,7 @@ export default async function Enquiry({ params }: P) {
             {site.phone}
           </a>
           <a className="btn btn--ghost" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">
-            WhatsApp
+            <WaIcon size={20} /> WhatsApp
           </a>
           <p className="small">{t.emergency}</p>
         </aside>

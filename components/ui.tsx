@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SpecIcon } from "@/components/Icon";
+import { SpecIcon, WaIcon } from "@/components/Icon";
 import type { ReactNode } from "react";
 import { img, type Provider, type Specialty } from "@/lib/content";
 import { tr, type Bi, type Locale, type UI } from "@/lib/i18n";
@@ -157,7 +157,7 @@ export function EnquiryBand({ locale, t, care }: { locale: Locale; t: UI; care?:
             {t.startEnquiry} <Arrow />
           </Link>
           <a className="btn btn--outline-light" href={wa()} target="_blank" rel="noopener">
-            WhatsApp
+            <WaIcon size={20} /> WhatsApp
           </a>
           <a className="band__phone" href={site.phoneHref}>
             {t.callOffice} · <bdi dir="ltr">{site.phone}</bdi>

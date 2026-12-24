@@ -1,3 +1,4 @@
+import { WaIcon } from "@/components/Icon";
 import { Head, PageHero, Pic } from "@/components/ui";
 import type { Locale } from "@/lib/i18n";
 import { pageOf } from "@/lib/page";
@@ -212,8 +213,8 @@ export default async function Partners({ params }: P) {
               <a href={site.phoneHref} dir="ltr">
                 {site.phone}
               </a>
-              <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">
-                WhatsApp
+              <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener" className="wa-link">
+                <WaIcon size={18} /> WhatsApp
               </a>
             </div>
           </div>
