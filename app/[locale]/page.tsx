@@ -357,8 +357,35 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </Link>
             }
           />
+          <article className="leader leader--home reveal">
+            <div className="leader__photo">
+              <img src={portrait("portrait-don.jpg").src} width={portrait("portrait-don.jpg").width} height={portrait("portrait-don.jpg").height} alt="Don Adams" loading="lazy" />
+            </div>
+            <div className="leader__copy">
+              <span className="loc">{t.donEyebrow}</span>
+              <h3 className="leader__name">
+                Don Adams {locale === "ar" && <small>دون آدامز</small>}
+              </h3>
+              <p className="leader__title">{t.donTitle}</p>
+              <p>{t.donBio}</p>
+              <div className="leader__facts">
+                <div>
+                  <b dir="ltr">15+</b>
+                  <span>{t.donF1}</span>
+                </div>
+                <div>
+                  <b>4</b>
+                  <span>{t.donF2}</span>
+                </div>
+                <div>
+                  <b>4</b>
+                  <span>{t.donF3}</span>
+                </div>
+              </div>
+            </div>
+          </article>
           <ul className="crew2">
-            {[{ photo: "portrait-don.jpg", name: { ar: "دون آدمز", en: "Don Adams" }, title: { ar: "الشريك المؤسس", en: "Co-founder" } }, ...doctors.filter((d) => !d.photo.includes("azhar")), ...ops.slice(0, 2)].map((p, i) => {
+            {[...doctors.filter((d) => !d.photo.includes("azhar")), ...ops.slice(0, 2)].map((p, i) => {
               const ph = portrait(p.photo);
               return (
                 <li key={p.photo} className="reveal" style={{ ["--d" as string]: i % 3 }}>
