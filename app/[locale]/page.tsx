@@ -256,7 +256,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                       <MapPin size={14} strokeWidth={2} aria-hidden="true" /> {tr(h.district, locale)}
                     </small>
                     <b>{tr(h.name, locale)}</b>
-                    <span className="hosp__text">{tr(h.summary, locale)}</span>
                     <span className="chips">
                       {h.tags[locale].slice(0, 3).map((g) => (
                         <i key={g}>{g}</i>

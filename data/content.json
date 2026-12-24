@@ -2212,8 +2212,8 @@
     "ar": "وجهتنا الرئيسية"
    },
    "desc": {
-    "en": "Our Bangkok presence supports local provider communication, enquiry follow-up, appointments and patient and family needs, subject to availability and agreement.",
-    "ar": "حضورنا في بانكوك يتيح لفريقنا متابعة الاستفسارات والتواصل مع الجهات الصحية محلياً، وتنسيق المواعيد واحتياجات المريض وعائلته حسب التوفر والاتفاق."
+    "en": "Our Bangkok team follows up enquiries and arranges appointments and family needs.",
+    "ar": "فريقنا في بانكوك يتابع استفساراتك وينسق مواعيدك واحتياجات عائلتك."
    },
    "list": [
     {
@@ -2246,8 +2246,8 @@
     "ar": "امتداد لخبرتنا في الرعاية الصحية"
    },
    "desc": {
-    "en": "Our founder’s more than a decade in healthcare and wellness, including operating and expanding centres in Malaysia, supports our understanding of its healthcare sector and coordination of consultation and care.",
-    "ar": "أكثر من عقد من خبرة المؤسس في الصحة والعافية، بما فيها إدارة وتوسيع مراكز في ماليزيا، يدعم معرفتنا بالقطاع الصحي هناك وتنسيق خيارات الاستشارة والرعاية."
+    "en": "Our founder's decade-plus running healthcare centres in Malaysia.",
+    "ar": "أكثر من عشر سنوات من خبرة المؤسس في إدارة مراكز صحية في ماليزيا."
    },
    "list": [
     {
@@ -2280,8 +2280,8 @@
     "ar": "رأي طبي متخصص"
    },
    "desc": {
-    "en": "We draw on professional relationships and previous medical education experience in Germany to coordinate second-opinion and specialist-review enquiries, subject to provider availability.",
-    "ar": "نستفيد من علاقاتنا المهنية وخبرتنا السابقة في برامج التدريب الطبي في ألمانيا لتنسيق طلبات الرأي الطبي الثاني والمراجعات التخصصية، وفق توفر الجهات المعنية."
+    "en": "Professional ties for second opinions and specialist reviews.",
+    "ar": "علاقات مهنية لتنسيق الرأي الطبي الثاني والمراجعات التخصصية."
    },
    "list": [
     {
@@ -2855,8 +2855,8 @@
     "ar": "ابدأ بالتواصل مع فريقنا"
    },
    {
-    "en": "Choose a specialty and destination; make an initial enquiry without sensitive records.",
-    "ar": "اختَر التخصص والوجهة، وأرسل طلب تواصل أولي من دون بيانات طبية حساسة."
+    "en": "Choose a specialty and destination and send your enquiry, no sensitive data.",
+    "ar": "اختر التخصص والوجهة وأرسل طلبك، دون بيانات حساسة."
    }
   ],
   [
@@ -2865,8 +2865,8 @@
     "ar": "طلب مراجعة طبية قبل السفر"
    },
    {
-    "en": "With consent, we arrange private record transfer and a specialist review.",
-    "ar": "نرتب طريقة خاصة لمشاركة التقارير بعد موافقتك، ونطلب رأي الجهة الطبية المختصة."
+    "en": "With consent, we share your records securely for a specialist review.",
+    "ar": "بموافقتك، نشارك تقاريرك بأمان ونطلب رأي الطبيب المختص."
    }
   ],
   [
@@ -2875,8 +2875,8 @@
     "ar": "ترتيب الزيارة والتقدير"
    },
    {
-    "en": "Review the provider’s estimate and inclusions; we coordinate appointments and logistics as agreed.",
-    "ar": "اطّلع على تقدير الجهة المعالجة وما يشمله، وننسق المواعيد والاحتياجات اللوجستية حسب الاتفاق."
+    "en": "Review the estimate and inclusions; we arrange appointments and travel.",
+    "ar": "راجع التقدير وما يشمله، وننسق المواعيد والسفر."
    }
   ],
   [
@@ -2885,8 +2885,8 @@
     "ar": "تنسيق المتابعة بعد العودة"
    },
    {
-    "en": "With your permission, we help communicate the visit summary and follow-up to your local doctor.",
-    "ar": "بموافقتك، نساعد في وصول ملخص الزيارة وتعليمات المتابعة لطبيبك المحلي."
+    "en": "We pass your visit summary and follow-up plan to your local doctor.",
+    "ar": "نوصل ملخص الزيارة وتعليمات المتابعة لطبيبك المحلي."
    }
   ]
  ],

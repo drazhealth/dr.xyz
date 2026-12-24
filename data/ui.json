@@ -16,8 +16,8 @@
 "en": "Specialist care and pathways suited to your needs."
 },
 "specLead": {
-"ar": "اكتشف نطاق كل اختصاص، وما تحتاج إلى تحضيره للاستشارة، والأسئلة المهمة قبل اختيار الجهة المعالجة. ننسّق طلب مراجعتك في تايلند وماليزيا أو الرأي الطبي الثاني في ألمانيا.",
-"en": "Explore each specialty, records to prepare and key questions before choosing a provider. We coordinate review enquiries in Thailand and Malaysia or second opinions in Germany."
+"ar": "تعرّف على كل اختصاص وما تحتاج لتحضيره قبل الاستشارة.",
+"en": "See what each specialty covers and what to prepare before your consultation."
 },
 "specFilter": {
 "ar": "تصفية التخصصات",
@@ -256,8 +256,8 @@
 "en": "International expertise, focused on you."
 },
 "heroLead": {
-"ar": "نرافق المريض العراقي والخليجي للوصول إلى الرعاية التخصصية والجراحة التجميلية وبرامج الصحة والعافية في تايلند. فريقنا في بانكوك ينسّق طلبات المراجعة، والمواعيد والتقديرات والترجمة والمتابعة، بخبرة مهنية ممتدة في ماليزيا وألمانيا.",
-"en": "We support patients from Iraq and the Gulf in exploring specialist care, plastic surgery and wellness programmes in Thailand. Our Bangkok team coordinates review enquiries, appointments, estimates, interpretation and follow-up, drawing on experience in Malaysia and Germany."
+"ar": "نرافق المرضى من العراق والخليج إلى الرعاية التخصصية والتجميل والعافية في تايلند. فريقنا في بانكوك ينسّق المراجعة والمواعيد والترجمة والمتابعة.",
+"en": "We guide patients from Iraq and the Gulf to specialist care, aesthetics and wellness in Thailand. Our Bangkok team handles reviews, appointments, interpretation and follow-up."
 },
 "heroCta1": {
 "ar": "ابدأ رحلتك العلاجية",
@@ -288,8 +288,8 @@
 "en": "Specialist care, shaped around your needs."
 },
 "pathsLead": {
-"ar": "اختر مسار الرعاية الذي تبحث عنه. نساعدك في الوصول إلى الجهة المختصة ومناقشة التقييم الطبي ومتطلبات السفر.",
-"en": "Choose your care pathway. We help you connect with relevant providers, clarify medical review and prepare for travel."
+"ar": "اختر مسارك، ونوصلك بالجهة المختصة ونجهّزك للسفر.",
+"en": "Choose your pathway; we connect you with the right provider and prepare your trip."
 },
 "explorePathway": {
 "ar": "استكشف المسار",
@@ -308,8 +308,8 @@
 "en": "Official website"
 },
 "disclaimer": {
-"ar": "المؤسسات المعروضة خيارات للتنسيق وليست قائمة شراكات تعاقدية مؤكدة أو ترتيباً للأفضلية. الخدمات وفق المعلومات المنشورة في المواقع الرسمية؛ يجب تأكيد الاختصاص والطبيب والتوفر والتكلفة قبل السفر.",
-"en": "Listed facilities are coordination options, not a confirmed partner network or ranking. Services are based on official provider information; confirm the specialty, clinician, availability and cost before travel."
+"ar": "المستشفيات المعروضة خيارات للتنسيق، وليست شراكات مؤكدة أو ترتيباً للأفضلية. يُرجى تأكيد التفاصيل والتكلفة قبل السفر.",
+"en": "Listed hospitals are coordination options, not confirmed partners or a ranking. Please confirm details and cost before travel."
 },
 "envAria": {
 "ar": "بيئات الرعاية الصحية الحديثة",
@@ -356,8 +356,8 @@
 "en": "Explore prominent international hospitals in Thailand."
 },
 "hospLead": {
-"ar": "من بانكوك إلى بوكيت، نساعدك على تحديد الخيارات الملائمة لاختصاصك، وطلب مراجعة لدى الجهة الطبية، ومقارنة المعلومات قبل حجز السفر. نبدأ من احتياج المريض، لا من اسم المستشفى وحده.",
-"en": "From Bangkok to Phuket, we help identify options aligned with your specialty, request a provider review and compare information before booking travel. We start with patient needs rather than hospital name alone."
+"ar": "نساعدك على اختيار المستشفى المناسب لحالتك، ومقارنة الخيارات قبل حجز السفر.",
+"en": "We help you find the right hospital for your case and compare options before you book travel."
 },
 "exploreSpecialties": {
 "ar": "استكشف التخصصات",
@@ -496,8 +496,8 @@
 "en": "Patients annually at OXYZ centres during previous experience"
 },
 "statsNote": {
-"ar": "الأرقام وفق الملف التعريفي للشركة، ديسمبر 2026؛ وتعكس خبرات سابقة وشبكة علاقات مهنية، لا عدد مرضى Dr.xyz أو الأطباء العاملين لديها.",
-"en": "Figures from the company profile, December 2026; they describe previous experience and professional relationships, not Dr.xyz patient volumes or employed physicians."
+"ar": "وفق الملف التعريفي للشركة (ديسمبر 2026)، وتعكس خبرات سابقة لا عدد مرضى Dr.xyz.",
+"en": "From the company profile (December 2026); reflects previous experience, not Dr.xyz patient numbers."
 },
 "compassTitle": {
 "ar": "بوصلة رحلتك العلاجية",
@@ -644,12 +644,12 @@
 "en": "The Dr.xyz approach"
 },
 "approachTitle": {
-"ar": "ما يميّزنا هو خبرتنا داخل قطاع الرعاية الصحية.",
-"en": "Our distinction is experience within healthcare itself."
+"ar": "خبرة حقيقية في القطاع الصحي.",
+"en": "Real healthcare experience."
 },
 "approachLead": {
-"ar": "نجمع بين المعرفة العلمية، والخبرة في إدارة المراكز الصحية، والعلاقات المهنية مع الأطباء، وفهم احتياجات العائلة العربية. هذه الخبرات تجعل التنسيق أكثر ارتباطاً بالاحتياج الطبي للمريض، وليس بخدمات السفر وحدها.",
-"en": "We combine scientific knowledge, experience managing healthcare centres, professional physician relationships and an understanding of Arab families. That allows coordination to be centred on patient needs, not only travel services."
+"ar": "خبرة طبية وإدارية، وعلاقات مع الأطباء، وفهم للعائلة العربية؛ لننسّق حسب احتياجك الطبي، لا السفر فقط.",
+"en": "Medical and management experience, physician relationships and an understanding of Arab families, so we coordinate around your medical needs, not just travel."
 },
 "approachImgAlt": {
 "ar": "فريق OXYZ في ماليزيا ضمن الخبرة السابقة لدون آدامز",
@@ -676,24 +676,24 @@
 "en": "Professional relationships that support access"
 },
 "approach1Text": {
-"ar": "نستفيد من العلاقات المهنية التي بناها فريقنا في العراق وماليزيا وألمانيا، ومن حضورنا في بانكوك، لتسهيل الاستفسار لدى الاختصاصات والجهات الصحية الملائمة.",
-"en": "We draw on professional relationships built in Iraq, Malaysia and Germany, together with our Bangkok presence, to facilitate enquiries with appropriate healthcare specialties and providers."
+"ar": "علاقات مهنية في العراق وماليزيا وألمانيا، وفريق في بانكوك.",
+"en": "Professional ties in Iraq, Malaysia and Germany, plus a team in Bangkok."
 },
 "approach2": {
 "ar": "قرار مبني على معلومات واضحة",
 "en": "Informed decisions before travel"
 },
 "approach2Text": {
-"ar": "نسعى إلى استيضاح إمكانية المراجعة قبل السفر، ومتطلبات الملف، وتقدير التكلفة المكتوب وما يشمله. ليتخذ المريض قراره بعد فهم الخيارات، لا تحت ضغط الحجز.",
-"en": "We help clarify pre-travel review availability, record requirements and written cost estimates, so patients can make informed decisions without booking pressure."
+"ar": "نوضح المراجعة والتكلفة المكتوبة قبل السفر، لتقرّر دون ضغط.",
+"en": "Review and written cost estimate before travel, so you decide without pressure."
 },
 "approach3": {
 "ar": "رعاية تحترم خصوصية العائلة",
 "en": "Respect for patient and family privacy"
 },
 "approach3Text": {
-"ar": "نتعامل مع احتياجات المريض وعائلته باللغة العربية، ونراعي السرية عند تنسيق مشاركة التقارير. لا نطلب مستندات طبية في نموذج التواصل الأولي.",
-"en": "We support patients and families in Arabic and respect confidentiality when coordinating records. No medical records are requested in the initial enquiry."
+"ar": "تواصل بالعربية وسرية تامة، ولا نطلب تقارير طبية في البداية.",
+"en": "Support in Arabic, full confidentiality, and no medical records needed to start."
 },
 "destEyebrow": {
 "ar": "وجهات العلاج",
@@ -704,8 +704,8 @@
 "en": "Thailand first, with experience extending to Malaysia and Germany."
 },
 "destLead": {
-"ar": "تايلند هي وجهتنا الرئيسية، وماليزيا امتداد لخبرتنا في القطاع الصحي، وألمانيا خيار للمراجعات التخصصية والرأي الطبي الثاني. نساعدك على استكشاف المسار الملائم لاحتياجك وتفضيلاتك وميزانيتك.",
-"en": "Thailand is our primary destination, Malaysia builds on our healthcare experience, and Germany offers specialist-review and second-opinion pathways. We help you explore options aligned with your needs, preferences and budget."
+"ar": "تايلند وجهتنا الرئيسية، وماليزيا امتداد لخبرتنا، وألمانيا للرأي الطبي الثاني.",
+"en": "Thailand is our main destination, Malaysia extends our experience, and Germany offers second opinions."
 },
 "altTH": {
 "ar": "نهر تشاو فرايا في بانكوك",
@@ -732,8 +732,8 @@
 "en": "A multidisciplinary team with international experience and an understanding of Arab patients."
 },
 "teamLead": {
-"ar": "تتكامل خبراتنا الطبية والإدارية والرقمية لتسهيل رحلة المريض. ولكل عضو في الفريق دور واضح: دعم التحضير للاستشارة، تطوير العلاقات الصحية، التواصل مع العائلة، أو تحسين تجربة الوصول إلى الخدمات.",
-"en": "Our medical, operational and digital expertise works together to support the patient journey. Each team member has a distinct role: consultation preparation, healthcare relations, family outreach or improving access to information and services."
+"ar": "فريق طبي وإداري ورقمي، لكل عضو فيه دور واضح في رحلتك.",
+"en": "A medical, operations and digital team, each with a clear role in your journey."
 },
 "donEyebrow": {
 "ar": "القيادة التنفيذية والعلاقات الدولية · بانكوك",
@@ -816,8 +816,8 @@
 "en": "A coordinated journey, from your first enquiry to your return home."
 },
 "journeyLead": {
-"ar": "في كل مرحلة يرافقك مسار واضح للتواصل مع فريقنا والجهة الطبية، مع استيضاح الخطوات والمواعيد والتكاليف والاحتياجات قبل الالتزام بالسفر.",
-"en": "At every stage, you have a clear route to contact our team and the medical provider, clarifying steps, appointments, costs and needs before committing to travel."
+"ar": "خطوات واضحة من أول تواصل حتى المتابعة بعد العودة.",
+"en": "Clear steps from your first message to follow-up at home."
 },
 "familyEyebrow": {
 "ar": "لك ولعائلتك في بانكوك",
