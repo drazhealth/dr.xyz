@@ -386,7 +386,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </div>
           </article>
           <div className="tcards">
-            {[...doctors, ...ops.slice(0, 2)].map((p, i) => (
+            {[...doctors, ...ops].map((p, i) => (
               <TeamCard key={p.photo} p={p} locale={locale} t={t} i={i} />
             ))}
           </div>
