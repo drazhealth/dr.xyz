@@ -2,14 +2,13 @@ import Link from "next/link";
 import { ArrowRight, BadgeCheck, Building2, CalendarCheck, CircleCheck, FileText, HeartHandshake, Languages, MapPin, MessageCircle, Phone, Plane, ShieldCheck, Users } from "lucide-react";
 import { SpecIcon } from "@/components/Icon";
 import { EnquiryBand, Faq, Pic } from "@/components/ui";
-import { countries, doctors, faqs, journey, ops, portrait, providers, specialties } from "@/lib/content";
+import { countries, doctors, faqs, journey, ops, portrait, portraitStyle, providers, specialties } from "@/lib/content";
 import { isLocale, tr, uiOf, type Locale } from "@/lib/i18n";
 import { site, wa } from "@/lib/site";
 
 const PLACE: Record<string, string> = { TH: "/images/places/bangkok-city.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
 const FEATURED = ["heart", "cancer", "ortho", "bariatric", "ivf", "check", "neuro", "aesthetic"];
 /** Zoom so every portrait shows head and shoulders at the same scale: [zoom, vertical focus]. */
-const ZOOM: Record<string, [number, string]> = { don: [1.75, "16%"], mustafa: [2.3, "22%"], mohammed: [1.85, "16%"] };
 
 /** Section heading used everywhere on the page: label, title, optional lead on the other side. */
 function SectionHead({ eyebrow, title, lead, action }: { eyebrow: string; title: string; lead?: string; action?: React.ReactNode }) {
@@ -361,11 +360,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <ul className="crew2">
             {[{ photo: "portrait-don.jpg", name: { ar: "دون آدمز", en: "Don Adams" }, title: { ar: "الشريك المؤسس", en: "Co-founder" } }, ...doctors.filter((d) => !d.photo.includes("azhar")), ...ops.slice(0, 2)].map((p, i) => {
               const ph = portrait(p.photo);
-              const z = ZOOM[p.photo.replace(/^portrait-|\.\w+$/g, "")] ?? [1, "10%"];
               return (
                 <li key={p.photo} className="reveal" style={{ ["--d" as string]: i % 3 }}>
                   <span className="crew2__photo">
-                    <img src={ph.src} width={ph.width} height={ph.height} alt="" loading="lazy" style={{ transform: `scale(${z[0]})`, transformOrigin: `50% ${z[1]}` }} />
+                    <img src={ph.src} width={ph.width} height={ph.height} alt="" loading="lazy" style={portraitStyle(p.photo)} />
                   </span>
                   <b>{tr(p.name, locale)}</b>
                   <small>{tr(p.title, locale)}</small>

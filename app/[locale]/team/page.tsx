@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Arrow, EnquiryBand, Head, PageHero, Pic } from "@/components/ui";
-import { doctors, ops, portrait, type Person } from "@/lib/content";
+import { doctors, ops, portrait, portraitStyle, type Person } from "@/lib/content";
 import { tr, type Locale, type UI } from "@/lib/i18n";
 import { pageOf, titleOf } from "@/lib/page";
 
@@ -22,17 +22,17 @@ const ALBUM: [string, string, string][] = [
 function PersonCard({ p, locale, t, i }: { p: Person; locale: Locale; t: UI; i: number }) {
   const ph = portrait(p.photo);
   return (
-    <article className="person reveal" style={{ ["--d" as string]: i % 2 }}>
-      <div className="person__photo">
-        <img src={ph.src} width={ph.width} height={ph.height} alt={tr(p.name, locale)} loading="lazy" />
+    <article className="member reveal" style={{ ["--d" as string]: i % 2 }}>
+      <div className="member__photo">
+        <img src={ph.src} width={ph.width} height={ph.height} alt={tr(p.name, locale)} loading="lazy" style={portraitStyle(p.photo)} />
       </div>
-      <div className="person__body">
-        <span className="person__loc">{tr(p.location ?? p.focus, locale)}</span>
+      <div className="member__copy">
+        <span className="member__loc">{tr(p.location ?? p.focus, locale)}</span>
         <h3>{tr(p.name, locale)}</h3>
-        <span className="person__title">{tr(p.title, locale)}</span>
+        <p className="member__title">{tr(p.title, locale)}</p>
         <p>{tr(p.experience, locale)}</p>
         {p.role && (
-          <div className="person__role">
+          <div className="member__role">
             <b>{t.role}</b>
             <p>{tr(p.role, locale)}</p>
           </div>
@@ -83,7 +83,7 @@ export default async function Team({ params }: P) {
       <section className="section section--tint">
         <div className="wrap">
           <Head title={t.medTitle} lead={t.medLead} />
-          <div className="people">
+          <div className="members">
             {doctors.map((p, i) => (
               <PersonCard key={i} p={p} locale={locale} t={t} i={i} />
             ))}
@@ -93,7 +93,7 @@ export default async function Team({ params }: P) {
 
       <section className="section wrap">
         <Head title={t.opsTeamTitle} lead={t.opsTeamLead} />
-        <div className="people">
+        <div className="members">
           {ops.map((p, i) => (
             <PersonCard key={i} p={p} locale={locale} t={t} i={i} />
           ))}

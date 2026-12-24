@@ -83,3 +83,13 @@ export const list = (v: { en: string[]; ar: string[] }, l: Locale) => v[l];
 
 type Programme = { scope: Bi[]; prep: Bi };
 export const programme = (id: string) => (raw as unknown as { programmeInfo: Record<string, Programme> }).programmeInfo[id];
+
+/** Per-portrait zoom so every face sits at the same size in a 4:5 frame. [scale, transform-origin Y] */
+const ZOOM: Record<string, [number, string]> = {
+  don: [1.75, "16%"], mustafa: [2.3, "22%"], mohammed: [2.05, "17%"], issa: [1.25, "12%"],
+  aya: [1.6, "18%"], azhar: [1.6, "18%"], khidr: [1.1, "10%"],
+};
+export const portraitStyle = (photo: string) => {
+  const [s, y] = ZOOM[photo.replace(/^portrait-/, "").replace(/\.\w+$/, "")] ?? [1, "10%"];
+  return { transform: `scale(${s})`, transformOrigin: `50% ${y}` };
+};

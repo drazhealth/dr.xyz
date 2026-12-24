@@ -800,3 +800,24 @@ html[lang="ar"] .hosp__label { letter-spacing: 0; }
 
 .band__in { border-radius: var(--radius); max-width: calc(var(--max) - 2 * var(--pad)); }
 .band .btn { border-radius: var(--r-sm); }
+
+/* team page: every member uses the same layout as the founder card */
+.leader { border-radius: var(--radius); }
+.leader__photo { overflow: hidden; }
+.members { display: grid; gap: 24px; }
+.member { display: grid; grid-template-columns: minmax(240px, 0.62fr) minmax(0, 1.4fr); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff; box-shadow: var(--shadow-1); }
+.member__photo { position: relative; min-height: 360px; overflow: hidden; background: linear-gradient(180deg, #edf3f9, #dbe6f2); }
+.member__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; }
+.member__copy { display: grid; align-content: center; gap: 12px; padding: clamp(26px, 3.5vw, 48px); }
+.member__loc { color: var(--blue); font-size: 13.5px; font-weight: 600; }
+.member h3 { color: var(--ink); font-size: clamp(24px, 2.2vw, 30px); font-weight: 600; line-height: 1.3; }
+.member__title { color: var(--navy); font-size: 16px; font-weight: 600; line-height: 1.55; }
+.member__copy > p:not(.member__title) { max-width: 68ch; color: var(--muted); font-size: 15.5px; line-height: 1.8; }
+.member__role { margin-top: 6px; padding: 16px 18px; border-radius: var(--r-sm); background: var(--tint); border-inline-start: 3px solid var(--blue); }
+.member__role b { display: block; margin-bottom: 4px; color: var(--ink); font-size: 14px; font-weight: 600; }
+.member__role p { color: var(--muted); font-size: 15px; line-height: 1.7; }
+.section--tint .member__role { background: #f2f6fa; }
+@media (max-width: 760px) {
+  .member { grid-template-columns: minmax(0, 1fr); }
+  .member__photo { min-height: 0; aspect-ratio: 4 / 4; }
+}
