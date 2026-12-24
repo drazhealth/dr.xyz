@@ -27,7 +27,7 @@ export default async function SpecialtyPage({ params }: P) {
 
   return (
     <>
-      <PageHero crumbs={[{ href: L(""), label: t.home }, { href: L("/specialties"), label: t.specialties }, { label: tr(s.title, locale) }]} eyebrow={t.specPageEyebrow} title={tr(s.title, locale)} lead={tr(s.intro, locale)}>
+      <PageHero crumbs={[{ href: L(""), label: t.home }, { href: L("/specialties"), label: t.specialties }, { label: tr(s.title, locale) }]} eyebrow={t.specPageEyebrow} title={tr(s.title, locale)} lead={tr(s.intro, locale)} image={s.image} imageAlt="">
         <div className="actions">
           <Link className="btn" href={L(`/enquiry?care=${s.id}`)}>
             {t.ctaRequest} <Arrow />

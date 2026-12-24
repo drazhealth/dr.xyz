@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SpecIcon } from "@/components/Icon";
 import type { ReactNode } from "react";
 import { img, type Provider, type Specialty } from "@/lib/content";
 import { tr, type Bi, type Locale, type UI } from "@/lib/i18n";
@@ -68,7 +69,9 @@ export function SpecCard({ s, locale, t, i = 0 }: { s: Specialty; locale: Locale
   return (
     <Link href={`/${locale}/specialties/${s.id}`} className="scard reveal" style={{ ["--d" as string]: i % 3 }}>
       <span className="scard__body">
-        <span className="scard__n">{String(i + 1).padStart(2, "0")}</span>
+        <span className="scard__icon">
+          <SpecIcon id={s.id} />
+        </span>
         <b>{tr(s.title, locale)}</b>
         <span>{tr(s.short, locale)}</span>
         <em>

@@ -1,314 +1,438 @@
 import Link from "next/link";
-import { Arrow, EnquiryBand, Faq, Head, Pic, SpecCard } from "@/components/ui";
-import { countries, doctors, faqs, journey, ops, portrait, providers, specialty } from "@/lib/content";
+import { ArrowRight, BadgeCheck, Building2, CalendarCheck, CircleCheck, FileText, HeartHandshake, Languages, MapPin, MessageCircle, Phone, Plane, ShieldCheck, Users } from "lucide-react";
+import { SpecIcon } from "@/components/Icon";
+import { EnquiryBand, Faq, Pic } from "@/components/ui";
+import { countries, doctors, faqs, journey, ops, portrait, providers, specialties } from "@/lib/content";
 import { isLocale, tr, uiOf, type Locale } from "@/lib/i18n";
+import { site, wa } from "@/lib/site";
 
-const FEATURED = ["bariatric", "heart", "ortho", "ivf", "check", "cancer"];
+const PLACE: Record<string, string> = { TH: "/images/places/bangkok-city.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
+const FEATURED = ["heart", "cancer", "ortho", "bariatric", "ivf", "check", "neuro", "aesthetic"];
 /** Zoom so every portrait shows head and shoulders at the same scale: [zoom, vertical focus]. */
 const ZOOM: Record<string, [number, string]> = { don: [1.75, "16%"], mustafa: [2.3, "22%"], mohammed: [1.85, "16%"] };
-const PLACE: Record<string, string> = { TH: "/images/places/bangkok-river.webp", MY: "/images/places/kuala-lumpur-klcc.webp", DE: "/images/places/dusseldorf.webp" };
+
+/** Section heading used everywhere on the page: label, title, optional lead on the other side. */
+function SectionHead({ eyebrow, title, lead, action }: { eyebrow: string; title: string; lead?: string; action?: React.ReactNode }) {
+  return (
+    <div className="shead reveal">
+      <div className="shead__main">
+        <p className="kicker">{eyebrow}</p>
+        <h2 className="title">{title}</h2>
+      </div>
+      {(lead || action) && (
+        <div className="shead__side">
+          {lead && <p>{lead}</p>}
+          {action}
+        </div>
+      )}
+    </div>
+  );
+}
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
   const locale = (isLocale(raw) ? raw : "ar") as Locale;
   const t = uiOf(locale);
   const L = (p: string) => `/${locale}${p}`;
+  const x = (ar: string, en: string) => (locale === "ar" ? ar : en);
   const hospitals = providers.filter((p) => p.kind === "hospital");
   const alt = { TH: t.altTH, MY: t.altMY, DE: t.altDE } as Record<string, string>;
+  const featured = FEATURED.map((id) => specialties.find((s) => s.id === id)!).filter(Boolean);
+
+  const services = [
+    {
+      img: "/images/care/atlas-5-2.webp",
+      icon: <Building2 size={20} strokeWidth={1.75} />,
+      title: x("العلاج التخصصي", "Specialist medical care"),
+      text: x("المستشفيات والتخصصات الجراحية والطبية، مع مراجعة التقارير قبل السفر.", "Hospitals, surgery and medical specialties, with your reports reviewed before travel."),
+      href: "/specialties",
+      links: [["heart", "/specialties/heart"], ["cancer", "/specialties/cancer"], ["ortho", "/specialties/ortho"]],
+    },
+    {
+      img: "/images/care/atlas-6-0.webp",
+      icon: <HeartHandshake size={20} strokeWidth={1.75} />,
+      title: x("التجميل الطبي والجراحة التجميلية", "Medical aesthetics & plastic surgery"),
+      text: x("مراكز متخصصة للوجه والجسم والبشرة والأسنان، تبدأ باستشارة طبية.", "Specialty centres for face, body, skin and dentistry, starting with a medical consultation."),
+      href: "/aesthetics",
+      links: [["aesthetic", "/specialties/aesthetic"], ["derma", "/specialties/derma"], ["dental", "/specialties/dental"]],
+    },
+    {
+      img: "/images/places/wellness-cinema.webp",
+      icon: <ShieldCheck size={20} strokeWidth={1.75} />,
+      title: x("الصحة والعافية وطول العمر الصحي", "Wellness & healthspan"),
+      text: x("الفحوصات الشاملة والوقاية والصحة الأيضية وجودة الحياة.", "Health assessments, prevention, metabolic health and quality of life."),
+      href: "/wellness",
+      links: [["check", "/specialties/check"], ["wellness", "/specialties/wellness"], ["diabetes", "/specialties/diabetes"]],
+    },
+  ];
+  const specName = (id: string) => tr(specialties.find((s) => s.id === id)!.title, locale);
+
+  const why = [
+    [<Languages key="a" size={22} strokeWidth={1.75} />, t.approach1, t.approach1Text],
+    [<FileText key="b" size={22} strokeWidth={1.75} />, t.approach2, t.approach2Text],
+    [<ShieldCheck key="c" size={22} strokeWidth={1.75} />, t.approach3, t.approach3Text],
+  ] as const;
+  const stepIcons = [MessageCircle, FileText, CalendarCheck, Plane];
 
   return (
     <>
-      <section className="hero">
-        <div className="hero__copy">
-          <div className="hero__inner reveal">
-            <p className="eyebrow">{t.heroEyebrow}</p>
-            <h1 className="hero__title">
+      {/* ---------- Hero ---------- */}
+      <section className="xhero">
+        <div className="xwrap xhero__grid">
+          <div className="xhero__copy reveal">
+            <p className="xhero__place">
+              <MapPin size={16} strokeWidth={2} aria-hidden="true" />
+              {t.heroEyebrow}
+            </p>
+            <h1 className="xhero__title">
               {t.heroTitle} <span>{t.heroAccent}</span>
             </h1>
-            <p className="lead">{t.heroLead}</p>
-            <div className="actions">
-              <Link className="btn" href={L("/enquiry")}>
-                {t.heroCta1} <Arrow />
+            <p className="xhero__lead">{t.heroLead}</p>
+            <div className="xactions">
+              <Link className="xbtn" href={L("/enquiry")}>
+                {t.heroCta1}
+                <ArrowRight className="flip" size={18} strokeWidth={2} aria-hidden="true" />
               </Link>
-              <Link className="btn btn--ghost" href={L("/hospitals")}>
+              <Link className="xbtn xbtn--ghost" href={L("/hospitals")}>
                 {t.heroCta2}
               </Link>
             </div>
-            <ul className="checks">
-              <li>{t.heroCheck1}</li>
-              <li>{t.heroCheck2}</li>
-              <li>{t.heroCheck3}</li>
+            <ul className="xticks">
+              {[t.heroCheck1, t.heroCheck2, t.heroCheck3].map((c) => (
+                <li key={c}>
+                  <CircleCheck size={18} strokeWidth={2} aria-hidden="true" />
+                  {c}
+                </li>
+              ))}
             </ul>
           </div>
+          <figure className="xhero__media reveal-img">
+            <Pic src="/images/places/thailand-cinema.webp" alt={t.heroAlt} eager sizes="(min-width: 980px) 50vw, 100vw" />
+          </figure>
         </div>
-        <figure className="hero__pic">
-          <Pic src="/images/places/bangkok-bluehour.webp" alt={tr({ ar: "صورة حقيقية لبانكوك ونهر تشاو فرايا عند الغسق", en: "Actual photograph of Bangkok and the Chao Phraya river at dusk" }, locale)} eager sizes="(min-width: 980px) 52vw, 100vw" />
-        </figure>
+
+        {/* quick enquiry bar */}
+        <div className="xwrap">
+          <form className="finder reveal" action={L("/enquiry")} method="get">
+            <p className="finder__title">{x("ابدأ بخطوتين", "Start in two steps")}</p>
+            <label className="finder__field">
+              <span>{t.fSpec}</span>
+              <select name="care" defaultValue="">
+                <option value="">{t.select}</option>
+                {specialties.map((s) => (
+                  <option key={s.id} value={s.id}>
+                    {tr(s.title, locale)}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="finder__field">
+              <span>{t.fDest}</span>
+              <select name="dest" defaultValue="TH">
+                {countries.map((c) => (
+                  <option key={c.key} value={c.key}>
+                    {tr(c.name, locale)}
+                  </option>
+                ))}
+                <option value="advise">{t.fAdvise}</option>
+              </select>
+            </label>
+            <button className="xbtn finder__go" type="submit">
+              {t.startEnquiry}
+              <ArrowRight className="flip" size={18} strokeWidth={2} aria-hidden="true" />
+            </button>
+          </form>
+        </div>
       </section>
 
-      <div className="trust">
-        <div className="trust__in">
-          <p>{tr({ ar: "مستشفيات رائدة في تايلاند", en: "Leading hospitals in Thailand" }, locale)}</p>
-          <ul>
-            {hospitals.map((h) => (
-              <li key={h.id}>
-                <Link href={L(`/hospitals#${h.id}`)}>{tr(h.name, locale)}</Link>
+      {/* ---------- Proof ---------- */}
+      <section className="proof" aria-label={t.statsAria}>
+        <div className="xwrap">
+          <dl className="proof__grid">
+            {[
+              ["15+", t.stat1],
+              ["4", t.stat2],
+              ["260+", t.stat3],
+              ["≈10,000", t.stat4],
+            ].map(([n, label]) => (
+              <div key={label} className="proof__item reveal">
+                <dt dir="ltr">{n}</dt>
+                <dd>{label}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="proof__note">{t.statsNote}</p>
+        </div>
+      </section>
+
+      {/* ---------- Services ---------- */}
+      <section className="xsec">
+        <div className="xwrap">
+          <SectionHead eyebrow={t.pathsEyebrow} title={t.pathsTitle} lead={t.pathsLead} />
+          <div className="svc">
+            {services.map((s, i) => (
+              <article key={s.href} className="svc__card reveal" style={{ ["--d" as string]: i }}>
+                <Link href={L(s.href)} className="svc__media" tabIndex={-1} aria-hidden="true">
+                  <Pic src={s.img} alt="" sizes="(min-width: 980px) 400px, 100vw" />
+                </Link>
+                <div className="svc__body">
+                  <span className="svc__icon">{s.icon}</span>
+                  <h3>
+                    <Link href={L(s.href)}>{s.title}</Link>
+                  </h3>
+                  <p>{s.text}</p>
+                  <ul className="svc__links">
+                    {s.links.map(([id, href]) => (
+                      <li key={id}>
+                        <Link href={L(href)}>
+                          {specName(id)}
+                          <ArrowRight className="flip" size={15} strokeWidth={2} aria-hidden="true" />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ---------- Specialties ---------- */}
+      <section className="xsec xsec--tint">
+        <div className="xwrap">
+          <SectionHead
+            eyebrow={t.specEyebrow}
+            title={t.specTitle}
+            lead={t.specLead}
+            action={
+              <Link className="xlink" href={L("/specialties")}>
+                {t.allSpecialties} · 16 <ArrowRight className="flip" size={16} strokeWidth={2} aria-hidden="true" />
+              </Link>
+            }
+          />
+          <ul className="spec">
+            {featured.map((s, i) => (
+              <li key={s.id} className="reveal" style={{ ["--d" as string]: i % 4 }}>
+                <Link href={L(`/specialties/${s.id}`)} className="spec__item">
+                  <span className="spec__icon">
+                    <SpecIcon id={s.id} />
+                  </span>
+                  <span className="spec__text">
+                    <b>{tr(s.title, locale)}</b>
+                    <small>{tr(s.short, locale)}</small>
+                  </span>
+                  <ArrowRight className="spec__arr flip" size={18} strokeWidth={2} aria-hidden="true" />
+                </Link>
               </li>
             ))}
           </ul>
         </div>
-      </div>
-
-      <section className="stats" aria-label={t.statsAria}>
-        <div className="stats__in">
-          {[
-            ["15+", t.stat1],
-            ["4", t.stat2],
-            ["260+", t.stat3],
-            ["≈10,000", t.stat4],
-          ].map(([n, label], i) => (
-            <div key={label} className="stat reveal" style={{ ["--d" as string]: i }}>
-              <b dir="ltr">{n}</b>
-              <span>{label}</span>
-            </div>
-          ))}
-        </div>
-        <p className="stats__note">{t.statsNote}</p>
       </section>
 
-      <section className="section wrap">
-        <Head eyebrow={t.pathsEyebrow} title={t.pathsTitle} lead={t.pathsLead} />
-        <div className="paths">
-          {[
-            ["/images/hospitals/bumrungrad.webp", tr({ ar: "العلاج التخصصي", en: "Specialist medical care" }, locale), tr({ ar: "المستشفيات والتخصصات الجراحية والطبية", en: "Hospitals, surgery and medical specialties" }, locale), "/specialties"],
-            ["/images/story/mustafa-theatre.webp", tr({ ar: "التجميل الطبي والجراحة التجميلية", en: "Medical aesthetics & plastic surgery" }, locale), tr({ ar: "مراكز متخصصة للوجه والجسم والبشرة والأسنان", en: "Specialty centres for face, body, skin and dentistry" }, locale), "/aesthetics"],
-            ["/images/story/malaysia-history.webp", tr({ ar: "الصحة والعافية وطول العمر الصحي", en: "Wellness & healthspan" }, locale), tr({ ar: "الوقاية والأيض والقدرة الصحية وجودة الحياة", en: "Prevention, metabolism, function and quality of life" }, locale), "/wellness"],
-          ].map(([src, title, text, href], i) => (
-            <Link key={href} href={L(href)} className="path reveal" style={{ ["--d" as string]: i }}>
-              <span className="path__media">
-                <Pic src={src} alt="" sizes="(min-width: 900px) 32vw, 90vw" />
-              </span>
-              <span className="path__num">0{i + 1}</span>
-              <b>{title}</b>
-              <span>{text}</span>
-              <em>
-                {t.explorePathway} <Arrow />
-              </em>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="section section--tint">
-        <div className="wrap">
-          <Head eyebrow={t.hospEyebrow} title={t.hospTitle} lead={t.hospLead} />
-          <div className="hgrid">
+      {/* ---------- Hospitals ---------- */}
+      <section className="xsec">
+        <div className="xwrap">
+          <SectionHead
+            eyebrow={t.hospEyebrow}
+            title={t.hospTitle}
+            lead={t.hospLead}
+            action={
+              <Link className="xlink" href={L("/hospitals")}>
+                {t.heroCta2} <ArrowRight className="flip" size={16} strokeWidth={2} aria-hidden="true" />
+              </Link>
+            }
+          />
+          <div className="hosp">
             {hospitals
               .filter((h) => h.photo)
               .map((h, i) => (
-                <Link key={h.id} href={L(`/hospitals#${h.id}`)} className="hcard reveal" style={{ ["--d" as string]: i }}>
-                  <span className="hcard__media">
-                    <Pic src={`/images/hospitals/${h.photo!.replace(/\.\w+$/, "")}.webp`} alt={tr(h.name, locale)} sizes="(min-width: 980px) 36vw, 100vw" />
+                <Link key={h.id} href={L(`/hospitals#${h.id}`)} className="hosp__card reveal" style={{ ["--d" as string]: i }}>
+                  <span className="hosp__media">
+                    <Pic src={`/images/hospitals/${h.photo!.replace(/\.\w+$/, "")}.webp`} alt={tr(h.name, locale)} sizes="(min-width: 980px) 400px, 100vw" />
                   </span>
-                  <span className="hcard__body">
-                    <small>{tr(h.district, locale)}</small>
+                  <span className="hosp__body">
+                    <small>
+                      <MapPin size={14} strokeWidth={2} aria-hidden="true" /> {tr(h.district, locale)}
+                    </small>
                     <b>{tr(h.name, locale)}</b>
-                    <span className="hcard__text">{tr(h.summary, locale)}</span>
-                    <span className="hcard__tags">
-                      {h.tags[locale].slice(0, 3).map((x) => (
-                        <i key={x}>{x}</i>
+                    <span className="hosp__text">{tr(h.summary, locale)}</span>
+                    <span className="chips">
+                      {h.tags[locale].slice(0, 3).map((g) => (
+                        <i key={g}>{g}</i>
                       ))}
                     </span>
                   </span>
                 </Link>
               ))}
-            <div className="hlist reveal" style={{ ["--d" as string]: 2 }}>
-              <p className="eyebrow">{tr({ ar: "مستشفيات أخرى", en: "Also in Thailand" }, locale)}</p>
+            <div className="hosp__list reveal" style={{ ["--d" as string]: 2 }}>
+              <p className="hosp__label">{x("مستشفيات أخرى في تايلند", "More hospitals in Thailand")}</p>
               <ul>
                 {hospitals
                   .filter((h) => !h.photo)
                   .map((h) => (
                     <li key={h.id}>
                       <Link href={L(`/hospitals#${h.id}`)}>
-                        <b>{tr(h.name, locale)}</b>
-                        <small>{h.tags[locale][0]}</small>
-                        <Arrow />
+                        <span>
+                          <b>{tr(h.name, locale)}</b>
+                          <small>
+                            {tr(h.district, locale)} · {h.tags[locale][0]}
+                          </small>
+                        </span>
+                        <ArrowRight className="flip" size={16} strokeWidth={2} aria-hidden="true" />
                       </Link>
                     </li>
                   ))}
               </ul>
-              <div className="hlist__cta">
-                <Link className="btn" href={L("/hospitals")}>
-                  {t.heroCta2} <Arrow />
-                </Link>
-                <Link className="textlink" href={L("/plan")}>
-                  {t.helpChoose} <Arrow />
-                </Link>
-              </div>
+              <Link className="xbtn xbtn--ghost xbtn--block" href={L("/plan")}>
+                {t.helpChoose}
+              </Link>
             </div>
+          </div>
+          <p className="fine">{t.disclaimer}</p>
+        </div>
+      </section>
+
+      {/* ---------- Why Dr.xyz ---------- */}
+      <section className="xsec xsec--tint">
+        <div className="xwrap why">
+          <figure className="why__media reveal-img">
+            <Pic src="/images/story/team-history.webp" alt={t.approachImgAlt} sizes="(min-width: 980px) 560px, 100vw" />
+            <figcaption>{t.approachCaption}</figcaption>
+          </figure>
+          <div className="why__copy">
+            <p className="kicker reveal">{t.approachEyebrow}</p>
+            <h2 className="title reveal">{t.approachTitle}</h2>
+            <p className="why__lead reveal">{t.approachLead}</p>
+            <ul className="why__list">
+              {why.map(([icon, h, p], i) => (
+                <li key={h} className="reveal" style={{ ["--d" as string]: i }}>
+                  <span className="why__icon">{icon}</span>
+                  <span>
+                    <b>{h}</b>
+                    <small>{p}</small>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <Link className="xlink reveal" href={L("/team")}>
+              {t.meetTeam} <ArrowRight className="flip" size={16} strokeWidth={2} aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </section>
 
-      <section className="section wrap">
-        <Head eyebrow={t.approachEyebrow} title={t.approachTitle} lead={t.approachLead} />
-        <div className="approach">
-          <figure className="approach__story reveal">
-            <Pic src="/images/story/team-history.webp" alt={t.approachImgAlt} sizes="(min-width: 900px) 55vw, 100vw" />
-            <figcaption>
-              <span>{t.approachCaption}</span>
-              <b>{t.approachCardTitle}</b>
-              <p>{t.approachCardText}</p>
-              <Link className="textlink" href={L("/team")}>
-                {t.meetTeam} <Arrow />
-              </Link>
-            </figcaption>
-          </figure>
-          <ol className="approach__points">
-            {[
-              [t.approach1, t.approach1Text],
-              [t.approach2, t.approach2Text],
-              [t.approach3, t.approach3Text],
-            ].map(([h, p], i) => (
-              <li key={h} className="reveal" style={{ ["--d" as string]: i }}>
-                <span className="num">0{i + 1}</span>
-                <b>{h}</b>
-                <p>{p}</p>
-              </li>
-            ))}
+      {/* ---------- Process ---------- */}
+      <section className="xsec">
+        <div className="xwrap">
+          <SectionHead eyebrow={t.journeyEyebrow} title={t.journeyTitle} lead={t.journeyLead} />
+          <ol className="steps2">
+            {journey.map(([h, p], i) => {
+              const I = stepIcons[i] ?? CalendarCheck;
+              return (
+                <li key={i} className="reveal" style={{ ["--d" as string]: i }}>
+                  <span className="steps2__top">
+                    <span className="steps2__icon">
+                      <I size={20} strokeWidth={1.75} aria-hidden="true" />
+                    </span>
+                    <span className="steps2__n">{String(i + 1).padStart(2, "0")}</span>
+                  </span>
+                  <b>{tr(h, locale)}</b>
+                  <p>{tr(p, locale)}</p>
+                </li>
+              );
+            })}
           </ol>
         </div>
       </section>
 
-      <section className="section section--tint">
-        <div className="wrap">
-          <div className="head head--split">
-            <div>
-              <p className="eyebrow">{t.teamEyebrow}</p>
-              <h2 className="h2">{tr({ ar: "أشخاص حقيقيون خلف كل رحلة علاجية.", en: "Real people behind every care journey." }, locale)}</h2>
-            </div>
-            <div className="head__side">
-              <p className="lead">{t.teamLead}</p>
-            </div>
-          </div>
-          <div className="crew">
-            {[
-              { photo: "portrait-don.jpg", name: { ar: "دون آدمز", en: "Don Adams" }, title: { ar: "الشريك المؤسس", en: "Co-founder" } },
-              ...doctors.filter((d) => !d.photo.includes("azhar")),
-              ...ops.slice(0, 2),
-            ].map((p, i) => {
+      {/* ---------- Team ---------- */}
+      <section className="xsec xsec--tint">
+        <div className="xwrap">
+          <SectionHead
+            eyebrow={t.teamEyebrow}
+            title={x("أشخاص حقيقيون خلف كل رحلة علاجية.", "Real people behind every care journey.")}
+            lead={t.teamLead}
+            action={
+              <Link className="xlink" href={L("/team")}>
+                {t.meetTeam} <ArrowRight className="flip" size={16} strokeWidth={2} aria-hidden="true" />
+              </Link>
+            }
+          />
+          <ul className="crew2">
+            {[{ photo: "portrait-don.jpg", name: { ar: "دون آدمز", en: "Don Adams" }, title: { ar: "الشريك المؤسس", en: "Co-founder" } }, ...doctors.filter((d) => !d.photo.includes("azhar")), ...ops.slice(0, 2)].map((p, i) => {
               const ph = portrait(p.photo);
               const z = ZOOM[p.photo.replace(/^portrait-|\.\w+$/g, "")] ?? [1, "10%"];
               return (
-                <Link key={p.photo} href={L("/team")} className="crew__item reveal" style={{ ["--d" as string]: i % 3 }}>
-                  <span className="crew__photo">
+                <li key={p.photo} className="reveal" style={{ ["--d" as string]: i % 3 }}>
+                  <span className="crew2__photo">
                     <img src={ph.src} width={ph.width} height={ph.height} alt="" loading="lazy" style={{ transform: `scale(${z[0]})`, transformOrigin: `50% ${z[1]}` }} />
                   </span>
                   <b>{tr(p.name, locale)}</b>
-                  <span>{tr(p.title, locale)}</span>
-                </Link>
+                  <small>{tr(p.title, locale)}</small>
+                </li>
               );
             })}
-          </div>
-          <p className="center">
-            <Link className="btn btn--ghost" href={L("/team")}>
-              {t.meetTeam} <Arrow />
-            </Link>
-          </p>
+          </ul>
         </div>
       </section>
 
-      <section className="section">
-        <div className="wrap">
-          <Head eyebrow={t.specEyebrow} title={t.specTitle} lead={t.specLead} />
-          <div className="sgrid">
-            {FEATURED.map((id, i) => (
-              <SpecCard key={id} s={specialty(id)} locale={locale} t={t} i={i} />
+      {/* ---------- Destinations ---------- */}
+      <section className="xsec">
+        <div className="xwrap">
+          <SectionHead eyebrow={t.destEyebrow} title={t.destTitle} lead={t.destLead} />
+          <div className="dest2">
+            {countries.map((c, i) => (
+              <Link key={c.key} href={L(`/destinations#${c.key.toLowerCase()}`)} className="dest2__card reveal" style={{ ["--d" as string]: i }}>
+                <span className="dest2__media">
+                  <Pic src={PLACE[c.key]} alt={alt[c.key]} sizes="(min-width: 980px) 400px, 100vw" />
+                </span>
+                <span className="dest2__body">
+                  <small>{tr(c.tag, locale)}</small>
+                  <b>{tr(c.name, locale)}</b>
+                  <span>{tr(c.desc, locale)}</span>
+                  <em>
+                    {t.exploreCareIn} {tr(c.name, locale)} <ArrowRight className="flip" size={16} strokeWidth={2} aria-hidden="true" />
+                  </em>
+                </span>
+              </Link>
             ))}
           </div>
-          <p className="center">
-            <Link className="btn btn--ghost" href={L("/specialties")}>
-              {t.allSpecialties} · 16 <Arrow />
-            </Link>
-          </p>
         </div>
       </section>
 
-      <section className="section wrap">
-        <Head eyebrow={t.destEyebrow} title={t.destTitle} lead={t.destLead} />
-        <div className="dests">
-          {countries.map((c, i) => (
-            <Link key={c.key} href={L(`/destinations#${c.key.toLowerCase()}`)} className="dest reveal" style={{ ["--d" as string]: i }}>
-              <span className="dest__media">
-                <Pic src={PLACE[c.key]} alt={alt[c.key]} sizes="(min-width: 900px) 40vw, 90vw" />
-              </span>
-              <span className="dest__tag">{tr(c.tag, locale)}</span>
-              <b>{tr(c.name, locale)}</b>
-              <span className="dest__text">{tr(c.desc, locale)}</span>
-              <em>
-                {t.exploreCareIn} {tr(c.name, locale)} <Arrow />
-              </em>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="section section--navy">
-        <div className="wrap">
-          <Head eyebrow={t.journeyEyebrow} title={t.journeyTitle} lead={t.journeyLead} />
-          <ol className="steps">
-            {journey.map(([h, p], i) => (
-              <li key={i} className="reveal" style={{ ["--d" as string]: i }}>
-                <span className="steps__n">{i + 1}</span>
-                <b>{tr(h, locale)}</b>
-                <p>{tr(p, locale)}</p>
-              </li>
-            ))}
-          </ol>
-          <div className="family">
-            <figure className="family__media reveal-img">
-              <Pic src="/images/places/bangkok-sunset.webp" alt={tr({ ar: "صورة حقيقية لبانكوك عند الغروب", en: "Actual photograph of Bangkok at sunset" }, locale)} sizes="(min-width: 900px) 45vw, 100vw" />
-            </figure>
-            <div className="family__copy reveal">
-              <p className="eyebrow eyebrow--light">{t.familyEyebrow}</p>
-              <h3 className="h2">{t.familyTitle}</h3>
-              <p className="lead">{t.familyText}</p>
-              <dl className="family__list">
-                <div>
-                  <dt>{t.careBefore}</dt>
-                  <dd>{t.familyBefore}</dd>
-                </div>
-                <div>
-                  <dt>{t.duringStay}</dt>
-                  <dd>{t.duringText}</dd>
-                </div>
-                <div>
-                  <dt>{t.afterHome}</dt>
-                  <dd>{t.afterText}</dd>
-                </div>
-              </dl>
-              <Link className="btn btn--light" href={L("/plan")}>
-                {t.familyCta} <Arrow />
+      {/* ---------- FAQ + contact ---------- */}
+      <section className="xsec xsec--tint">
+        <div className="xwrap faq2">
+          <div className="faq2__side">
+            <p className="kicker">{t.faqEyebrow}</p>
+            <h2 className="title">{t.faqTitle}</h2>
+            <div className="contact2 reveal">
+              <p>
+                <Users size={18} strokeWidth={1.75} aria-hidden="true" />
+                {x("فريقنا في بانكوك يتحدث العربية", "Our Bangkok team speaks Arabic")}
+              </p>
+              <a href={site.phoneHref}>
+                <Phone size={18} strokeWidth={1.75} aria-hidden="true" />
+                <bdi dir="ltr">{site.phone}</bdi>
+              </a>
+              <a href={wa()} target="_blank" rel="noopener">
+                <MessageCircle size={18} strokeWidth={1.75} aria-hidden="true" />
+                WhatsApp
+              </a>
+              <Link className="xbtn xbtn--block" href={L("/enquiry")}>
+                {t.startEnquiry}
               </Link>
             </div>
+            <Link className="partner2 reveal" href={L("/partners")}>
+              <BadgeCheck size={20} strokeWidth={1.75} aria-hidden="true" />
+              <span>
+                <b>{t.partnerTitle}</b>
+                <small>{t.partnerCta}</small>
+              </span>
+            </Link>
           </div>
-        </div>
-      </section>
-
-      <section className="section wrap faqwrap">
-        <Head eyebrow={t.faqEyebrow} title={t.faqTitle} />
-        <Faq items={faqs} locale={locale} />
-      </section>
-
-      <section className="wrap">
-        <div className="partner reveal">
-          <div>
-            <h2 className="h3">{t.partnerTitle}</h2>
-            <p>{t.partnerText}</p>
-          </div>
-          <Link className="btn btn--ghost" href={L("/partners")}>
-            {t.partnerCta} <Arrow />
-          </Link>
+          <Faq items={faqs} locale={locale} />
         </div>
       </section>
 
