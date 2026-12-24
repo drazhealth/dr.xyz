@@ -77,8 +77,11 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       {/* ---------- Hero ---------- */}
-      <section className="xhero">
-        <div className="xwrap xhero__grid">
+      <section className="xhero xhero--bg">
+        <div className="xhero__bg" aria-hidden="true">
+          <Pic src="/images/places/bangkok-bluehour.webp" alt="" eager sizes="100vw" />
+        </div>
+        <div className="xwrap xhero__center">
           <div className="xhero__copy reveal">
             <p className="xhero__place">
               <MapPin size={16} strokeWidth={2} aria-hidden="true" />
@@ -106,9 +109,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               ))}
             </ul>
           </div>
-          <figure className="xhero__media reveal-img">
-            <Pic src="/images/places/thailand-cinema.webp" alt={t.heroAlt} eager sizes="(min-width: 980px) 50vw, 100vw" />
-          </figure>
         </div>
 
         {/* quick enquiry bar */}

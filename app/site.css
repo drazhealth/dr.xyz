@@ -865,3 +865,48 @@ html[lang="ar"] .hosp__label { letter-spacing: 0; }
   .tcard__photo img { position: static; }
 }
 @media (min-width: 1101px) { .tcard:last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: minmax(0, 0.3fr) minmax(0, 1fr); } }
+
+/* hero v4: full-bleed clinic photo under a navy veil, centred copy and CTAs */
+.xhero--bg { position: relative; isolation: isolate; overflow: hidden; padding: clamp(72px, 9vw, 128px) 0 clamp(36px, 4vw, 56px); background: var(--navy-deep, #0f2347); color: #fff; }
+.xhero__bg { position: absolute; inset: 0; z-index: -1; }
+.xhero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; opacity: 0.9; filter: saturate(0.85); }
+.xhero__bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(70% 70% at 50% 40%, rgb(15 35 71 / 0.35), rgb(15 35 71 / 0.85)), linear-gradient(180deg, rgb(15 35 71 / 0.2), rgb(15 35 71 / 0.75)); }
+.xhero__center { display: grid; justify-items: center; text-align: center; }
+.xhero--bg .xhero__copy { display: grid; justify-items: center; max-width: 860px; }
+.xhero--bg .xhero__place { background: rgb(255 255 255 / 0.1); border-color: rgb(255 255 255 / 0.22); color: #fff; backdrop-filter: blur(6px); }
+.xhero--bg .xhero__place svg { color: #7cc6ec; }
+.xhero--bg .xhero__title { color: #fff; font-size: clamp(40px, 5.2vw, 72px); }
+.xhero--bg .xhero__title span { color: #8fd0f2; }
+.xhero--bg .xhero__lead { margin-inline: auto; max-width: 60ch; color: #d5e1f0; font-size: 18px; }
+.xhero--bg .xactions { justify-content: center; margin-top: 34px; }
+.xhero--bg .xbtn { min-height: 54px; padding: 0 28px; background: #fff; border-color: #fff; color: var(--navy); }
+.xhero--bg .xbtn:hover { background: #e9f3fb; border-color: #e9f3fb; }
+.xhero--bg .xbtn--ghost { background: transparent; border-color: rgb(255 255 255 / 0.5); color: #fff; }
+.xhero--bg .xbtn--ghost:hover { background: rgb(255 255 255 / 0.1); border-color: #fff; color: #fff; }
+.xhero--bg .xticks { justify-content: center; color: #e3ecf7; }
+.xhero--bg .xticks svg { color: #6fd3a6; }
+.xhero--bg .finder { margin-top: clamp(48px, 6vw, 80px); color: var(--ink); }
+.xhero--bg .finder .xbtn { background: var(--navy); border-color: var(--navy); color: #fff; min-height: 50px; }
+@media (max-width: 640px) {
+  .xhero--bg { padding-top: 56px; }
+  .xhero--bg .xhero__lead { font-size: 16px; }
+  .xhero--bg .xticks { flex-direction: column; align-items: center; }
+}
+.xhero--bg .xhero__bg::after { background: radial-gradient(60% 65% at 50% 42%, rgb(12 28 58 / 0.55), rgb(12 28 58 / 0.2) 75%), linear-gradient(180deg, rgb(12 28 58 / 0.35), rgb(12 28 58 / 0.15) 45%, rgb(12 28 58 / 0.7)); }
+.xhero--bg .xhero__title, .xhero--bg .xhero__lead, .xhero--bg .xticks { text-shadow: 0 1px 18px rgb(8 20 44 / 0.55); }
+
+/* floating WhatsApp */
+.wafloat { position: fixed; z-index: 60; bottom: 20px; right: 20px; display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px 8px 10px; border-radius: 999px; background: #25d366; color: #fff; box-shadow: 0 10px 28px -8px rgb(18 140 70 / 0.55), 0 2px 6px rgb(0 0 0 / 0.12); transition: background 0.2s, transform 0.2s; }
+.wafloat:hover { background: #1ebe5b; transform: translateY(-2px); }
+.wafloat svg { flex: none; width: 40px; height: 40px; padding: 7px; border-radius: 50%; background: rgb(255 255 255 / 0.18); }
+.wafloat__txt { display: grid; line-height: 1.2; text-align: start; }
+.wafloat__txt small { font-size: 12px; font-weight: 500; opacity: 0.95; }
+.wafloat__txt b { font-size: 15px; font-weight: 700; letter-spacing: 0.01em; }
+[dir="rtl"] .wafloat { padding: 8px 10px 8px 18px; }
+@media (max-width: 640px) {
+  .wafloat { bottom: 14px; right: 14px; padding: 6px 14px 6px 6px; }
+  [dir="rtl"] .wafloat { padding: 6px 6px 6px 14px; }
+  .wafloat__txt small { display: none; }
+  .wafloat__txt b { font-size: 14px; }
+}
+@media print { .wafloat { display: none; } }
