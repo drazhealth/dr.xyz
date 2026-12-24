@@ -1,11 +1,10 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
-import { wa } from "@/lib/site";
 
 type Opt = { value: string; label: string };
 type Props = {
-  ar: boolean;
+  action: string;
   title: string;
   specLabel: string;
   destLabel: string;
@@ -15,20 +14,10 @@ type Props = {
   dests: Opt[];
 };
 
-/** Two-step enquiry in the hero: sends the choice straight to the Dr.xyz WhatsApp. */
-export default function FinderForm({ ar, title, specLabel, destLabel, placeholder, submit, specs, dests }: Props) {
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const f = new FormData(e.currentTarget);
-    const spec = specs.find((s) => s.value === f.get("care"))?.label;
-    const dest = dests.find((d) => d.value === f.get("dest"))?.label;
-    const lines = ar
-      ? ["مرحباً Dr.xyz، أرغب بالاستفسار عن رحلة علاجية.", spec && `الاختصاص: ${spec}`, dest && `الوجهة: ${dest}`]
-      : ["Hello Dr.xyz, I would like to enquire about medical travel.", spec && `Specialty: ${spec}`, dest && `Destination: ${dest}`];
-    window.location.assign(wa(lines.filter(Boolean).join("\n")));
-  };
+/** Two-step start in the hero: opens the enquiry form with the choices already filled in. */
+export default function FinderForm({ action, title, specLabel, destLabel, placeholder, submit, specs, dests }: Props) {
   return (
-    <form className="finder reveal" onSubmit={onSubmit}>
+    <form className="finder reveal" action={action} method="get">
       <p className="finder__title">{title}</p>
       <label className="finder__field">
         <span>{specLabel}</span>

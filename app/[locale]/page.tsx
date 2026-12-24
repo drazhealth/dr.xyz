@@ -115,7 +115,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         {/* quick enquiry bar */}
         <div className="xwrap">
           <FinderForm
-            ar={locale === "ar"}
+            action={L("/enquiry")}
             title={x("ابدأ بخطوتين", "Start in two steps")}
             specLabel={t.fSpec}
             destLabel={t.fDest}
