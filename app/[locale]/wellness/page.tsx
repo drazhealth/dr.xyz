@@ -11,7 +11,7 @@ export default async function Wellness({ params }: P) {
   const { locale, t, L } = await pageOf(params);
   return (
     <>
-      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.navWellness }]} eyebrow={t.wellEyebrow} title={t.wellTitle} lead={t.wellLead} image="/images/places/wellness-cinema.webp" imageAlt={t.wellImgAlt}>
+      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.navWellness }]} eyebrow={t.wellEyebrow} title={t.wellTitle} lead={t.wellLead} image="/images/story/malaysia-history.webp" imageAlt={t.wellCentreAlt}>
         <div className="actions">
           <Link className="btn" href={L("/specialties/wellness")}>
             {t.wellCta1} <Arrow />
@@ -26,7 +26,6 @@ export default async function Wellness({ params }: P) {
         <div className="mini mini--5">
           {pillars.map((p, i) => (
             <div key={i} className="reveal" style={{ ["--d" as string]: i }}>
-              <Pic src={p.image} alt="" sizes="(min-width: 900px) 20vw, 50vw" />
               <b>{tr(p.title, locale)}</b>
               <p>{tr(p.description, locale)}</p>
             </div>
@@ -36,7 +35,7 @@ export default async function Wellness({ params }: P) {
       <section className="section section--tint">
         <div className="wrap split">
           <figure className="split__media reveal-img">
-            <Pic src="/images/story/malaysia-history.webp" alt={t.wellCentreAlt} sizes="(min-width: 900px) 50vw, 100vw" />
+            <Pic src="/images/story/oxyz-training.webp" alt={tr({ ar: "تدريب فريق خدمة المرضى من خبرة الفريق السابقة في ماليزيا", en: "Patient-service team training from the team’s previous experience in Malaysia" }, locale)} sizes="(min-width: 900px) 50vw, 100vw" />
           </figure>
           <div className="split__copy reveal">
             <p className="eyebrow">{t.opsEyebrow}</p>

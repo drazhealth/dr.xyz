@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { Arrow, EnquiryBand, Faq, Head, Pic, SpecCard } from "@/components/ui";
-import { countries, faqs, journey, providers, specialty } from "@/lib/content";
+import { countries, doctors, faqs, journey, ops, portrait, providers, specialty } from "@/lib/content";
 import { isLocale, tr, uiOf, type Locale } from "@/lib/i18n";
 
 const FEATURED = ["bariatric", "heart", "ortho", "ivf", "check", "cancer"];
+/** Zoom so every portrait shows head and shoulders at the same scale: [zoom, vertical focus]. */
+const ZOOM: Record<string, [number, string]> = { don: [1.75, "16%"], mustafa: [2.3, "22%"], mohammed: [1.85, "16%"] };
 const PLACE: Record<string, string> = { TH: "/images/places/bangkok-city.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
@@ -18,33 +20,41 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     <>
       <section className="hero">
         <div className="hero__in">
-          <div className="hero__copy reveal">
-            <p className="eyebrow">{t.heroEyebrow}</p>
+          <div className="hero__head reveal">
+            <p className="eyebrow eyebrow--light">{t.heroEyebrow}</p>
             <h1 className="hero__title">
               {t.heroTitle} <span>{t.heroAccent}</span>
             </h1>
+          </div>
+          <div className="hero__side reveal" style={{ ["--d" as string]: 1 }}>
             <p className="lead">{t.heroLead}</p>
             <div className="actions">
-              <Link className="btn" href={L("/enquiry")}>
+              <Link className="btn btn--light" href={L("/enquiry")}>
                 {t.heroCta1} <Arrow />
               </Link>
-              <Link className="btn btn--ghost" href={L("/hospitals")}>
+              <Link className="btn btn--outline-light" href={L("/hospitals")}>
                 {t.heroCta2}
               </Link>
             </div>
-            <ul className="checks">
+            <ul className="checks checks--light">
               <li>{t.heroCheck1}</li>
               <li>{t.heroCheck2}</li>
               <li>{t.heroCheck3}</li>
             </ul>
           </div>
-          <div className="hero__art">
-            <span className="hero__glow" aria-hidden="true" />
-            <span className="hero__frame" aria-hidden="true" />
-            <figure className="hero__main reveal-img">
-              <Pic src="/images/places/thailand-cinema.webp" alt={t.heroAlt} eager sizes="(min-width: 980px) 58vw, 100vw" />
-            </figure>
-          </div>
+        </div>
+        <figure className="hero__pic reveal-img">
+          <Pic src="/images/places/bangkok-night.webp" alt={t.nightAlt} eager sizes="100vw" />
+        </figure>
+        <div className="hero__strip">
+          <p>{tr({ ar: "مستشفيات رائدة في تايلاند", en: "Leading hospitals in Thailand" }, locale)}</p>
+          <ul>
+            {hospitals.map((h) => (
+              <li key={h.id}>
+                <Link href={L(`/hospitals#${h.id}`)}>{tr(h.name, locale)}</Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -69,9 +79,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <Head eyebrow={t.pathsEyebrow} title={t.pathsTitle} lead={t.pathsLead} />
         <div className="paths">
           {[
-            ["/images/care/atlas-5-2.webp", tr({ ar: "العلاج التخصصي", en: "Specialist medical care" }, locale), tr({ ar: "المستشفيات والتخصصات الجراحية والطبية", en: "Hospitals, surgery and medical specialties" }, locale), "/specialties"],
-            ["/images/care/atlas-6-0.webp", tr({ ar: "التجميل الطبي والجراحة التجميلية", en: "Medical aesthetics & plastic surgery" }, locale), tr({ ar: "مراكز متخصصة للوجه والجسم والبشرة والأسنان", en: "Specialty centres for face, body, skin and dentistry" }, locale), "/aesthetics"],
-            ["/images/places/wellness-cinema.webp", tr({ ar: "الصحة والعافية وطول العمر الصحي", en: "Wellness & healthspan" }, locale), tr({ ar: "الوقاية والأيض والقدرة الصحية وجودة الحياة", en: "Prevention, metabolism, function and quality of life" }, locale), "/wellness"],
+            ["/images/hospitals/bumrungrad.webp", tr({ ar: "العلاج التخصصي", en: "Specialist medical care" }, locale), tr({ ar: "المستشفيات والتخصصات الجراحية والطبية", en: "Hospitals, surgery and medical specialties" }, locale), "/specialties"],
+            ["/images/story/mustafa-theatre.webp", tr({ ar: "التجميل الطبي والجراحة التجميلية", en: "Medical aesthetics & plastic surgery" }, locale), tr({ ar: "مراكز متخصصة للوجه والجسم والبشرة والأسنان", en: "Specialty centres for face, body, skin and dentistry" }, locale), "/aesthetics"],
+            ["/images/story/malaysia-history.webp", tr({ ar: "الصحة والعافية وطول العمر الصحي", en: "Wellness & healthspan" }, locale), tr({ ar: "الوقاية والأيض والقدرة الصحية وجودة الحياة", en: "Prevention, metabolism, function and quality of life" }, locale), "/wellness"],
           ].map(([src, title, text, href], i) => (
             <Link key={href} href={L(href)} className="path reveal" style={{ ["--d" as string]: i }}>
               <span className="path__media">
@@ -89,28 +99,51 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </section>
 
       <section className="section section--tint">
-        <div className="wrap split">
-          <figure className="split__media reveal-img">
-            <Pic src="/images/care/atlas-5-0.webp" alt={t.hospImgAlt} sizes="(min-width: 900px) 50vw, 100vw" />
-          </figure>
-          <div className="split__copy reveal">
-            <p className="eyebrow">{t.hospEyebrow}</p>
-            <h2 className="h2">{t.hospTitle}</h2>
-            <p className="lead">{t.hospLead}</p>
-            <ul className="namelist">
-              {hospitals.map((h) => (
-                <li key={h.id}>
-                  <Link href={L(`/hospitals#${h.id}`)}>{tr(h.name, locale)}</Link>
-                </li>
+        <div className="wrap">
+          <Head eyebrow={t.hospEyebrow} title={t.hospTitle} lead={t.hospLead} />
+          <div className="hgrid">
+            {hospitals
+              .filter((h) => h.photo)
+              .map((h, i) => (
+                <Link key={h.id} href={L(`/hospitals#${h.id}`)} className="hcard reveal" style={{ ["--d" as string]: i }}>
+                  <span className="hcard__media">
+                    <Pic src={`/images/hospitals/${h.photo!.replace(/\.\w+$/, "")}.webp`} alt={tr(h.name, locale)} sizes="(min-width: 980px) 36vw, 100vw" />
+                  </span>
+                  <span className="hcard__body">
+                    <small>{tr(h.district, locale)}</small>
+                    <b>{tr(h.name, locale)}</b>
+                    <span className="hcard__text">{tr(h.summary, locale)}</span>
+                    <span className="hcard__tags">
+                      {h.tags[locale].slice(0, 3).map((x) => (
+                        <i key={x}>{x}</i>
+                      ))}
+                    </span>
+                  </span>
+                </Link>
               ))}
-            </ul>
-            <div className="actions">
-              <Link className="btn" href={L("/hospitals")}>
-                {t.heroCta2} <Arrow />
-              </Link>
-              <Link className="btn btn--ghost" href={L("/plan")}>
-                {t.helpChoose}
-              </Link>
+            <div className="hlist reveal" style={{ ["--d" as string]: 2 }}>
+              <p className="eyebrow">{tr({ ar: "مستشفيات أخرى", en: "Also in Thailand" }, locale)}</p>
+              <ul>
+                {hospitals
+                  .filter((h) => !h.photo)
+                  .map((h) => (
+                    <li key={h.id}>
+                      <Link href={L(`/hospitals#${h.id}`)}>
+                        <b>{tr(h.name, locale)}</b>
+                        <small>{h.tags[locale][0]}</small>
+                        <Arrow />
+                      </Link>
+                    </li>
+                  ))}
+              </ul>
+              <div className="hlist__cta">
+                <Link className="btn" href={L("/hospitals")}>
+                  {t.heroCta2} <Arrow />
+                </Link>
+                <Link className="textlink" href={L("/plan")}>
+                  {t.helpChoose} <Arrow />
+                </Link>
+              </div>
             </div>
           </div>
         </div>
@@ -148,6 +181,44 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
       <section className="section section--tint">
         <div className="wrap">
+          <div className="head head--split">
+            <div>
+              <p className="eyebrow">{t.teamEyebrow}</p>
+              <h2 className="h2">{tr({ ar: "أشخاص حقيقيون خلف كل رحلة علاجية.", en: "Real people behind every care journey." }, locale)}</h2>
+            </div>
+            <div className="head__side">
+              <p className="lead">{t.teamLead}</p>
+            </div>
+          </div>
+          <div className="crew">
+            {[
+              { photo: "portrait-don.jpg", name: { ar: "دون آدمز", en: "Don Adams" }, title: { ar: "الشريك المؤسس", en: "Co-founder" } },
+              ...doctors.filter((d) => !d.photo.includes("azhar")),
+              ...ops.slice(0, 2),
+            ].map((p, i) => {
+              const ph = portrait(p.photo);
+              const z = ZOOM[p.photo.replace(/^portrait-|\.\w+$/g, "")] ?? [1, "10%"];
+              return (
+                <Link key={p.photo} href={L("/team")} className="crew__item reveal" style={{ ["--d" as string]: i % 3 }}>
+                  <span className="crew__photo">
+                    <img src={ph.src} width={ph.width} height={ph.height} alt="" loading="lazy" style={{ transform: `scale(${z[0]})`, transformOrigin: `50% ${z[1]}` }} />
+                  </span>
+                  <b>{tr(p.name, locale)}</b>
+                  <span>{tr(p.title, locale)}</span>
+                </Link>
+              );
+            })}
+          </div>
+          <p className="center">
+            <Link className="btn btn--ghost" href={L("/team")}>
+              {t.meetTeam} <Arrow />
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap">
           <Head eyebrow={t.specEyebrow} title={t.specTitle} lead={t.specLead} />
           <div className="sgrid">
             {FEATURED.map((id, i) => (
@@ -166,7 +237,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <Head eyebrow={t.destEyebrow} title={t.destTitle} lead={t.destLead} />
         <div className="dests">
           {countries.map((c, i) => (
-            <Link key={c.key} href={L(`/destinations#${c.key.toLowerCase()}`)} className={`dest reveal${i === 0 ? " dest--main" : ""}`} style={{ ["--d" as string]: i }}>
+            <Link key={c.key} href={L(`/destinations#${c.key.toLowerCase()}`)} className="dest reveal" style={{ ["--d" as string]: i }}>
               <span className="dest__media">
                 <Pic src={PLACE[c.key]} alt={alt[c.key]} sizes="(min-width: 900px) 40vw, 90vw" />
               </span>
@@ -195,7 +266,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </ol>
           <div className="family">
             <figure className="family__media reveal-img">
-              <Pic src="/images/places/bangkok-night.webp" alt={t.nightAlt} sizes="(min-width: 900px) 45vw, 100vw" />
+              <Pic src="/images/places/bangkok-skyline.webp" alt={tr({ ar: "منظر حقيقي لأفق بانكوك", en: "Actual photograph of the Bangkok skyline" }, locale)} sizes="(min-width: 900px) 45vw, 100vw" />
             </figure>
             <div className="family__copy reveal">
               <p className="eyebrow eyebrow--light">{t.familyEyebrow}</p>

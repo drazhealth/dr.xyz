@@ -24,7 +24,6 @@ export default function SpecialtyGrid({ items, cats, locale, t }: { items: Speci
           <SpecCard key={s.id} s={s} locale={locale} t={t} i={i} />
         ))}
       </div>
-      <p className="note">{t.specImgNote}</p>
     </>
   );
 }

@@ -67,10 +67,8 @@ export function PageHero({ crumbs, eyebrow, title, lead, image, imageAlt, childr
 export function SpecCard({ s, locale, t, i = 0 }: { s: Specialty; locale: Locale; t: UI; i?: number }) {
   return (
     <Link href={`/${locale}/specialties/${s.id}`} className="scard reveal" style={{ ["--d" as string]: i % 3 }}>
-      <span className="scard__media">
-        <Pic src={s.image} alt="" sizes="(min-width: 900px) 30vw, 90vw" />
-      </span>
       <span className="scard__body">
+        <span className="scard__n">{String(i + 1).padStart(2, "0")}</span>
         <b>{tr(s.title, locale)}</b>
         <span>{tr(s.short, locale)}</span>
         <em>

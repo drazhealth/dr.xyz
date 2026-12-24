@@ -11,7 +11,7 @@ export default async function Aesthetics({ params }: P) {
   const { locale, t, L } = await pageOf(params);
   return (
     <>
-      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.navAesthetics }]} eyebrow={t.aesEyebrow} title={t.aesTitle} lead={t.aesLead} image="/images/care/atlas-6-0.webp" imageAlt="">
+      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.navAesthetics }]} eyebrow={t.aesEyebrow} title={t.aesTitle} lead={t.aesLead} image="/images/story/mustafa-theatre.webp" imageAlt="">
         <div className="actions">
           <Link className="btn" href={L("/enquiry?care=aesthetic")}>
             {t.ctaRequest} <Arrow />
@@ -22,7 +22,6 @@ export default async function Aesthetics({ params }: P) {
         <div className="mini">
           {aestheticPaths.map((a, i) => (
             <Link key={i} href={L(`/specialties/${a.id}`)} className="reveal" style={{ ["--d" as string]: i }}>
-              <Pic src={a.image} alt="" sizes="(min-width: 900px) 25vw, 50vw" />
               <b>{tr(a.title, locale)}</b>
               <p>{tr(a.desc, locale)}</p>
               <em>
