@@ -53,7 +53,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
             close: locale === "ar" ? "إغلاق" : "Close",
             switchTo: locale === "ar" ? "EN" : "العربية",
             switchLabel: locale === "ar" ? "English version" : "النسخة العربية",
-            cta: t.requestConsult,
+            cta: t.startEnquiry,
             mainNav: t.mainNav,
             topbar: t.topbar,
             phone: site.phone,

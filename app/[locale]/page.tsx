@@ -17,14 +17,12 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       <section className="hero">
-        <div className="hero__top">
-          <div className="hero__words reveal">
+        <div className="hero__in">
+          <div className="hero__copy reveal">
             <p className="eyebrow">{t.heroEyebrow}</p>
             <h1 className="hero__title">
               {t.heroTitle} <span>{t.heroAccent}</span>
             </h1>
-          </div>
-          <div className="hero__side reveal" style={{ ["--d" as string]: 1 }}>
             <p className="lead">{t.heroLead}</p>
             <div className="actions">
               <Link className="btn" href={L("/enquiry")}>
@@ -40,10 +38,14 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <li>{t.heroCheck3}</li>
             </ul>
           </div>
+          <div className="hero__art">
+            <span className="hero__glow" aria-hidden="true" />
+            <span className="hero__frame" aria-hidden="true" />
+            <figure className="hero__main reveal-img">
+              <Pic src="/images/places/thailand-cinema.webp" alt={t.heroAlt} eager sizes="(min-width: 980px) 58vw, 100vw" />
+            </figure>
+          </div>
         </div>
-        <figure className="hero__media reveal-img">
-          <Pic src="/images/places/thailand-cinema.webp" alt={t.heroAlt} eager sizes="100vw" />
-        </figure>
       </section>
 
       <section className="stats" aria-label={t.statsAria}>
