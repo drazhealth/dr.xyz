@@ -12,6 +12,10 @@ const CREDITS: [string, string, string, string, string?][] = [
   ["Bangkok, Thailand, Chao Praya, 2024.jpg", "https://commons.wikimedia.org/wiki/File:Bangkok%2C_Thailand%2C_Chao_Praya%2C_2024.jpg", "OPK-Photography", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"],
   ["Thailand Bangkok Bumrungrad International Hospital interior entrance-building.jpg", "https://commons.wikimedia.org/wiki/File:Thailand_Bangkok_Bumrungrad_International_Hospital_interior_entrance-building.jpg", "Pinaew", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/"],
   ["Bangkok international hospital.jpg", "https://commons.wikimedia.org/wiki/File:Bangkok_international_hospital.jpg", "BDMS", "Public domain"],
+  ["Bangkok cityscape under dark sky.jpg", "https://commons.wikimedia.org/wiki/File:Bangkok_cityscape_under_dark_sky.jpg", "Jakob Owens", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/"],
+  ["Kuala Lumpur, Malaysia, View of KLCC.jpg", "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur,_Malaysia,_View_of_KLCC.jpg", "Vyacheslav Argenberg", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"],
+  ["Bangkok skytrain sunset.jpg", "https://commons.wikimedia.org/wiki/File:Bangkok_skytrain_sunset.jpg", "Diliff", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/"],
+  ["Bangkok at night 01 (MK).jpg", "https://commons.wikimedia.org/wiki/File:Bangkok_at_night_01_(MK).jpg", "Mathias Krumbholz", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/"],
   ["PetronastowersKLCBD.jpg", "https://commons.wikimedia.org/wiki/File:PetronastowersKLCBD.jpg", "Mfrk", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/"],
 ];
 

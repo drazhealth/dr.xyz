@@ -6,7 +6,7 @@ import { isLocale, tr, uiOf, type Locale } from "@/lib/i18n";
 const FEATURED = ["bariatric", "heart", "ortho", "ivf", "check", "cancer"];
 /** Zoom so every portrait shows head and shoulders at the same scale: [zoom, vertical focus]. */
 const ZOOM: Record<string, [number, string]> = { don: [1.75, "16%"], mustafa: [2.3, "22%"], mohammed: [1.85, "16%"] };
-const PLACE: Record<string, string> = { TH: "/images/places/bangkok-city.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
+const PLACE: Record<string, string> = { TH: "/images/places/bangkok-river.webp", MY: "/images/places/kuala-lumpur-klcc.webp", DE: "/images/places/dusseldorf.webp" };
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
@@ -19,34 +19,35 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       <section className="hero">
-        <div className="hero__in">
-          <div className="hero__head reveal">
-            <p className="eyebrow eyebrow--light">{t.heroEyebrow}</p>
+        <div className="hero__copy">
+          <div className="hero__inner reveal">
+            <p className="eyebrow">{t.heroEyebrow}</p>
             <h1 className="hero__title">
               {t.heroTitle} <span>{t.heroAccent}</span>
             </h1>
-          </div>
-          <div className="hero__side reveal" style={{ ["--d" as string]: 1 }}>
             <p className="lead">{t.heroLead}</p>
             <div className="actions">
-              <Link className="btn btn--light" href={L("/enquiry")}>
+              <Link className="btn" href={L("/enquiry")}>
                 {t.heroCta1} <Arrow />
               </Link>
-              <Link className="btn btn--outline-light" href={L("/hospitals")}>
+              <Link className="btn btn--ghost" href={L("/hospitals")}>
                 {t.heroCta2}
               </Link>
             </div>
-            <ul className="checks checks--light">
+            <ul className="checks">
               <li>{t.heroCheck1}</li>
               <li>{t.heroCheck2}</li>
               <li>{t.heroCheck3}</li>
             </ul>
           </div>
         </div>
-        <figure className="hero__pic reveal-img">
-          <Pic src="/images/places/bangkok-night.webp" alt={t.nightAlt} eager sizes="100vw" />
+        <figure className="hero__pic">
+          <Pic src="/images/places/bangkok-bluehour.webp" alt={tr({ ar: "صورة حقيقية لبانكوك ونهر تشاو فرايا عند الغسق", en: "Actual photograph of Bangkok and the Chao Phraya river at dusk" }, locale)} eager sizes="(min-width: 980px) 52vw, 100vw" />
         </figure>
-        <div className="hero__strip">
+      </section>
+
+      <div className="trust">
+        <div className="trust__in">
           <p>{tr({ ar: "مستشفيات رائدة في تايلاند", en: "Leading hospitals in Thailand" }, locale)}</p>
           <ul>
             {hospitals.map((h) => (
@@ -56,7 +57,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             ))}
           </ul>
         </div>
-      </section>
+      </div>
 
       <section className="stats" aria-label={t.statsAria}>
         <div className="stats__in">
@@ -266,7 +267,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </ol>
           <div className="family">
             <figure className="family__media reveal-img">
-              <Pic src="/images/places/bangkok-skyline.webp" alt={tr({ ar: "منظر حقيقي لأفق بانكوك", en: "Actual photograph of the Bangkok skyline" }, locale)} sizes="(min-width: 900px) 45vw, 100vw" />
+              <Pic src="/images/places/bangkok-sunset.webp" alt={tr({ ar: "صورة حقيقية لبانكوك عند الغروب", en: "Actual photograph of Bangkok at sunset" }, locale)} sizes="(min-width: 900px) 45vw, 100vw" />
             </figure>
             <div className="family__copy reveal">
               <p className="eyebrow eyebrow--light">{t.familyEyebrow}</p>
