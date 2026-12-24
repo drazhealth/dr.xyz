@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowRight, BadgeCheck, Building2, CalendarCheck, CircleCheck, FileText, HeartHandshake, Languages, MapPin, MessageCircle, Phone, Plane, ShieldCheck, Users } from "lucide-react";
 import { SpecIcon, WaIcon } from "@/components/Icon";
 import { TeamCard } from "@/components/TeamCard";
-import FinderForm from "@/components/FinderForm";
 import { EnquiryBand, Faq, Pic } from "@/components/ui";
 import { countries, doctors, faqs, journey, ops, portrait, providers, specialties } from "@/lib/content";
 import { isLocale, tr, uiOf, type Locale } from "@/lib/i18n";
@@ -80,7 +79,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       {/* ---------- Hero ---------- */}
       <section className="xhero xhero--bg">
         <div className="xhero__bg" aria-hidden="true">
-          <Pic src="/images/places/bangkok-bluehour.webp" alt="" eager sizes="100vw" />
+          <Pic src="/images/places/bangkok-sunset.webp" alt="" eager sizes="100vw" />
         </div>
         <div className="xwrap xhero__center">
           <div className="xhero__copy reveal">
@@ -112,19 +111,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </div>
         </div>
 
-        {/* quick enquiry bar */}
-        <div className="xwrap">
-          <FinderForm
-            action={L("/enquiry")}
-            title={x("ابدأ بخطوتين", "Start in two steps")}
-            specLabel={t.fSpec}
-            destLabel={t.fDest}
-            placeholder={t.select}
-            submit={t.startEnquiry}
-            specs={specialties.map((s) => ({ value: s.id, label: tr(s.title, locale) }))}
-            dests={[...countries.map((c) => ({ value: c.key, label: tr(c.name, locale) })), { value: "advise", label: t.fAdvise }]}
-          />
-        </div>
       </section>
 
       {/* ---------- Proof ---------- */}

@@ -973,3 +973,32 @@ html[lang="ar"] .enq2__title { line-height: 1.45; }
   .enq2__side .enq2__contact, .enq2__side .enq2__fine { display: none; }
 }
 @media (max-width: 560px) { .ef__grid { grid-template-columns: minmax(0, 1fr); } .ef { padding: 20px 16px; } }
+
+/* hero v5: like the original — photo fades into navy on the text side, side-aligned copy, pill CTAs */
+.xhero--bg { padding: clamp(80px, 9vw, 132px) 0 clamp(36px, 4vw, 56px); background: #0f2347; }
+.xhero--bg .xhero__bg img { opacity: 1; filter: none; object-position: 0% 40%; }
+[dir="rtl"] .xhero--bg .xhero__bg img { object-position: 0% 40%; }
+[dir="ltr"] .xhero--bg .xhero__bg img { object-position: 100% 40%; transform: scaleX(-1); }
+.xhero--bg .xhero__bg::after,
+.xhero--bg .xhero__bg::after { background: linear-gradient(to left, #0f2347 0%, rgb(15 35 71 / 0.97) 34%, rgb(15 35 71 / 0.72) 54%, rgb(15 35 71 / 0.15) 78%, rgb(15 35 71 / 0) 100%), linear-gradient(0deg, rgb(15 35 71 / 0.85), rgb(15 35 71 / 0) 35%); }
+[dir="ltr"] .xhero--bg .xhero__bg::after { background: linear-gradient(to right, #0f2347 0%, rgb(15 35 71 / 0.97) 34%, rgb(15 35 71 / 0.72) 54%, rgb(15 35 71 / 0.15) 78%, rgb(15 35 71 / 0) 100%), linear-gradient(0deg, rgb(15 35 71 / 0.85), rgb(15 35 71 / 0) 35%); }
+.xhero--bg .xhero__center { justify-items: start; text-align: start; }
+.xhero--bg .xhero__copy { justify-items: start; max-width: 620px; }
+.xhero--bg .xhero__title, .xhero--bg .xhero__lead, .xhero--bg .xticks { text-shadow: none; }
+.xhero--bg .xhero__title { font-size: clamp(40px, 4.8vw, 66px); }
+.xhero--bg .xhero__lead { margin-inline: 0; }
+.xhero--bg .xactions { justify-content: flex-start; }
+.xhero--bg .xactions .xbtn { border-radius: 999px; min-height: 56px; padding: 0 32px; font-size: 16.5px; }
+.xhero--bg .xticks { justify-content: flex-start; width: 100%; margin-top: 28px; padding-top: 24px; border-top: 1px solid rgb(255 255 255 / 0.16); }
+.xhero--bg .xticks svg { color: #7cc6ec; }
+@media (max-width: 760px) {
+  .xhero--bg .xhero__bg::after, [dir="ltr"] .xhero--bg .xhero__bg::after { background: linear-gradient(0deg, #0f2347 30%, rgb(15 35 71 / 0.8) 60%, rgb(15 35 71 / 0.45)); }
+  .xhero--bg .xhero__bg img, [dir="ltr"] .xhero--bg .xhero__bg img { object-position: 30% 0%; transform: none; }
+  .xhero--bg .xticks { flex-direction: column; align-items: flex-start; }
+  .xhero--bg .xactions .xbtn { flex: 1 1 100%; }
+}
+/* hero photo: real Bangkok sunset; no mirroring (keeps signage readable) */
+.xhero--bg .xhero__bg img, [dir="rtl"] .xhero--bg .xhero__bg img { object-position: 0% 35%; }
+[dir="ltr"] .xhero--bg .xhero__bg img { object-position: 0% 35%; transform: none; }
+[dir="ltr"] .xhero--bg .xhero__bg::after { background: linear-gradient(to right, #0f2347 0%, rgb(15 35 71 / 0.95) 34%, rgb(15 35 71 / 0.6) 56%, rgb(15 35 71 / 0.1) 80%, rgb(15 35 71 / 0) 100%), linear-gradient(0deg, rgb(15 35 71 / 0.85), rgb(15 35 71 / 0) 35%); }
+[dir="ltr"] .xhero--bg .xhero__bg img { object-position: 100% 35%; }
