@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Building2, CalendarCheck, CircleCheck, FileText, HeartHandshake, Languages, MapPin, MessageCircle, Phone, Plane, ShieldCheck, Users } from "lucide-react";
 import { SpecIcon } from "@/components/Icon";
+import { TeamCard } from "@/components/TeamCard";
 import { EnquiryBand, Faq, Pic } from "@/components/ui";
-import { countries, doctors, faqs, journey, ops, portrait, portraitStyle, providers, specialties } from "@/lib/content";
+import { countries, doctors, faqs, journey, ops, portrait, providers, specialties } from "@/lib/content";
 import { isLocale, tr, uiOf, type Locale } from "@/lib/i18n";
 import { site, wa } from "@/lib/site";
 
@@ -384,20 +385,11 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </div>
             </div>
           </article>
-          <ul className="crew2">
-            {[...doctors.filter((d) => !d.photo.includes("azhar")), ...ops.slice(0, 2)].map((p, i) => {
-              const ph = portrait(p.photo);
-              return (
-                <li key={p.photo} className="reveal" style={{ ["--d" as string]: i % 3 }}>
-                  <span className="crew2__photo">
-                    <img src={ph.src} width={ph.width} height={ph.height} alt="" loading="lazy" style={portraitStyle(p.photo)} />
-                  </span>
-                  <b>{tr(p.name, locale)}</b>
-                  <small>{tr(p.title, locale)}</small>
-                </li>
-              );
-            })}
-          </ul>
+          <div className="tcards">
+            {[...doctors, ...ops.slice(0, 2)].map((p, i) => (
+              <TeamCard key={p.photo} p={p} locale={locale} t={t} i={i} />
+            ))}
+          </div>
         </div>
       </section>
 

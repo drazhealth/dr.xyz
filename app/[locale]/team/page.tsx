@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Arrow, EnquiryBand, Head, PageHero, Pic } from "@/components/ui";
-import { doctors, ops, portrait, portraitStyle, type Person } from "@/lib/content";
-import { tr, type Locale, type UI } from "@/lib/i18n";
+import { TeamCard as PersonCard } from "@/components/TeamCard";
+import { doctors, ops, portrait } from "@/lib/content";
 import { pageOf, titleOf } from "@/lib/page";
 
 type P = { params: Promise<{ locale: string }> };
@@ -18,29 +18,6 @@ const ALBUM: [string, string, string][] = [
   ["fotona-2026", "Fotona Laser Experts Appreciation Night 2026", "أمسية تكريم خبراء ليزر Fotona 2026"],
   ["oxyz-training", "A clinical team training session at OXYZ", "جلسة تدريب للفريق السريري في OXYZ"],
 ];
-
-function PersonCard({ p, locale, t, i }: { p: Person; locale: Locale; t: UI; i: number }) {
-  const ph = portrait(p.photo);
-  return (
-    <article className="tcard reveal" style={{ ["--d" as string]: i % 3 }}>
-      <div className="tcard__photo">
-        <img src={ph.src} width={ph.width} height={ph.height} alt={tr(p.name, locale)} loading="lazy" style={portraitStyle(p.photo)} />
-      </div>
-      <div className="tcard__copy">
-        <span className="tcard__loc">{tr(p.location ?? p.focus, locale)}</span>
-        <h3>{tr(p.name, locale)}</h3>
-        <p className="tcard__title">{tr(p.title, locale)}</p>
-        <p>{tr(p.experience, locale)}</p>
-        {p.role && (
-          <div className="tcard__role">
-            <b>{t.role}</b>
-            <p>{tr(p.role, locale)}</p>
-          </div>
-        )}
-      </div>
-    </article>
-  );
-}
 
 export default async function Team({ params }: P) {
   const { locale, t, L } = await pageOf(params);
