@@ -86,8 +86,8 @@ export const programme = (id: string) => (raw as unknown as { programmeInfo: Rec
 
 /** Per-portrait zoom so every face sits at the same size in a 4:5 frame. [scale, transform-origin Y] */
 const ZOOM: Record<string, [number, string]> = {
-  don: [1.75, "16%"], mustafa: [2.3, "22%"], mohammed: [2.05, "17%"], issa: [1.25, "12%"],
-  aya: [1.6, "18%"], azhar: [1.6, "18%"], khidr: [1.1, "10%"],
+  don: [1.75, "16%"], mustafa: [2.3, "22%"], mohammed: [2.3, "17%"], issa: [1.25, "12%"],
+  aya: [1.35, "14%"], azhar: [1.6, "18%"], khidr: [1.1, "10%"],
 };
 export const portraitStyle = (photo: string) => {
   const [s, y] = ZOOM[photo.replace(/^portrait-/, "").replace(/\.\w+$/, "")] ?? [1, "10%"];

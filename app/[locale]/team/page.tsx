@@ -22,17 +22,17 @@ const ALBUM: [string, string, string][] = [
 function PersonCard({ p, locale, t, i }: { p: Person; locale: Locale; t: UI; i: number }) {
   const ph = portrait(p.photo);
   return (
-    <article className="member reveal" style={{ ["--d" as string]: i % 2 }}>
-      <div className="member__photo">
+    <article className="tcard reveal" style={{ ["--d" as string]: i % 3 }}>
+      <div className="tcard__photo">
         <img src={ph.src} width={ph.width} height={ph.height} alt={tr(p.name, locale)} loading="lazy" style={portraitStyle(p.photo)} />
       </div>
-      <div className="member__copy">
-        <span className="member__loc">{tr(p.location ?? p.focus, locale)}</span>
+      <div className="tcard__copy">
+        <span className="tcard__loc">{tr(p.location ?? p.focus, locale)}</span>
         <h3>{tr(p.name, locale)}</h3>
-        <p className="member__title">{tr(p.title, locale)}</p>
+        <p className="tcard__title">{tr(p.title, locale)}</p>
         <p>{tr(p.experience, locale)}</p>
         {p.role && (
-          <div className="member__role">
+          <div className="tcard__role">
             <b>{t.role}</b>
             <p>{tr(p.role, locale)}</p>
           </div>
@@ -83,7 +83,7 @@ export default async function Team({ params }: P) {
       <section className="section section--tint">
         <div className="wrap">
           <Head title={t.medTitle} lead={t.medLead} />
-          <div className="members">
+          <div className="tcards tcards--4">
             {doctors.map((p, i) => (
               <PersonCard key={i} p={p} locale={locale} t={t} i={i} />
             ))}
@@ -93,7 +93,7 @@ export default async function Team({ params }: P) {
 
       <section className="section wrap">
         <Head title={t.opsTeamTitle} lead={t.opsTeamLead} />
-        <div className="members">
+        <div className="tcards">
           {ops.map((p, i) => (
             <PersonCard key={i} p={p} locale={locale} t={t} i={i} />
           ))}
