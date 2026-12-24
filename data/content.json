@@ -1,0 +1,3588 @@
+{
+ "specialties": {
+  "bariatric": {
+   "group": "medical",
+   "image": "/images/care/atlas-0-0.webp",
+   "title": {
+    "ar": "جراحة السمنة والأيض",
+    "en": "Bariatric & metabolic surgery"
+   },
+   "short": {
+    "ar": "جراحات السمنة ومراجعة ما بعد العمليات",
+    "en": "Bariatric consultations and post-operative review"
+   },
+   "intro": {
+    "ar": "إذا كانت السمنة تؤثر في صحتك أو ترتبط بمشكلات مثل السكري، فقد تحتاج إلى تقييم متكامل يجمع بين الجراحة والتغذية والصحة الأيضية. ننسّق استشارة اختصاصية للمرضى الراغبين في بحث الخيارات أو مراجعة عملية سابقة في تايلند أو ماليزيا، مع طلب تقدير واضح ومعلومات المتابعة قبل السفر.",
+    "en": "When obesity affects your health or is associated with conditions such as diabetes, a multidisciplinary assessment may be appropriate. We coordinate specialist consultations for patients exploring options or reviewing previous surgery in Thailand or Malaysia, requesting an estimate and follow-up information before travel."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "تكميم المعدة",
+      "en": "Sleeve gastrectomy"
+     },
+     "description": {
+      "ar": "استشارة لتقييم ما إذا كان تصغير المعدة خياراً ملائماً لك، ومعرفة الفوائد والمخاطر ومتطلبات التغذية والمتابعة طويلة الأمد.",
+      "en": "Specialist assessment of whether reducing stomach size is appropriate, including benefits, risks, nutritional requirements and long-term follow-up."
+     }
+    },
+    {
+     "title": {
+      "ar": "تحويل مسار المعدة",
+      "en": "Gastric bypass"
+     },
+     "description": {
+      "ar": "مناقشة الخيار مع جراح السمنة بحسب التاريخ الطبي والحالة الأيضية والعمليات السابقة، وليس اختيار الإجراء اعتماداً على السعر وحده.",
+      "en": "Discuss this option with a bariatric surgeon based on medical history, metabolic health and previous surgery rather than price alone."
+     }
+    },
+    {
+     "title": {
+      "ar": "مراجعة عمليات سابقة",
+      "en": "Review of previous surgery"
+     },
+     "description": {
+      "ar": "تنسيق استشارة لمن يعاني من أعراض أو مشكلات بعد عملية سابقة، أو يرغب في رأي طبي ثانٍ بشأن خيارات المتابعة.",
+      "en": "Coordinate a consultation for concerns after a previous procedure or a second opinion about follow-up options."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تقارير العمليات السابقة إن وجدت",
+     "نتائج الفحوصات المتوفرة وتاريخ تغير الوزن",
+     "قائمة الأدوية والحالات الصحية والأمراض المصاحبة"
+    ],
+    "en": [
+     "Previous operative reports, if applicable",
+     "Available test results and weight history",
+     "Medication list, medical conditions and comorbidities"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل الجراحة مناسبة لحالتي، وما البدائل غير الجراحية؟",
+     "ما المخاطر والفحوصات المطلوبة وخطة التغذية والمتابعة؟",
+     "ما المدة التي يوصي بها الطبيب قبل السفر والعودة؟"
+    ],
+    "en": [
+     "Is surgery appropriate for me, and what non-surgical alternatives exist?",
+     "What are the risks, required tests, nutrition and follow-up plans?",
+     "When does my treating physician consider travel and return appropriate?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل يمكن اختيار نوع العملية مسبقاً؟",
+      "en": "Can I choose the procedure beforehand?"
+     },
+     "description": {
+      "ar": "اختيار العملية قرار طبي بعد تقييم الحالة. يمكننا تنسيق الاستشارة اللازمة لمناقشة الخيارات.",
+      "en": "Procedure choice requires clinical assessment; we coordinate the consultation to discuss options."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل تتضمن التكلفة المتابعة؟",
+      "en": "Does the estimate include follow-up?"
+     },
+     "description": {
+      "ar": "نطلب تفاصيل مكتوبة عن مكونات التقدير والفحوصات والإقامة والمتابعة وما يُحتسب منفصلاً.",
+      "en": "We request written details of estimate inclusions, tests, stay, follow-up and separately billed items."
+     }
+    }
+   ],
+   "note": {
+    "ar": "الجراحة ليست مناسبة للجميع، ولا توجد نتيجة مضمونة. لا تغيّر علاجك أو نظامك الغذائي قبل السفر دون توجيه طبي.",
+    "en": "Surgery is not appropriate for everyone, and results are not guaranteed. Do not change treatment or diet for travel without medical guidance."
+   },
+   "sources": [
+    [
+     "NIDDK – Types of weight-loss surgery",
+     "https://www.niddk.nih.gov/health-information/weight-management/bariatric-surgery/types"
+    ]
+   ],
+   "id": "bariatric"
+  },
+  "diabetes": {
+   "group": "medical",
+   "image": "/images/care/atlas-0-1.webp",
+   "title": {
+    "ar": "السكري والصحة الأيضية والأمراض المزمنة",
+    "en": "Diabetes, metabolic health & chronic care"
+   },
+   "short": {
+    "ar": "مراجعة متخصصة للسكري وعوامل الخطر الأيضية",
+    "en": "Specialist review of diabetes and metabolic risk"
+   },
+   "intro": {
+    "ar": "الرعاية المتكاملة للسكري تتجاوز قراءة سكر واحدة. ننسّق مراجعة لدى الاختصاص المناسب لدراسة التحكم بالسكر، والضغط والدهون والمضاعفات المحتملة، والتأكد من أن خطة المتابعة قابلة للاستمرار عند العودة إلى بلدك.",
+    "en": "Integrated diabetes care goes beyond a single glucose reading. We coordinate specialist review of glucose control, blood pressure, lipids and potential complications, with attention to continuing care after returning home."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "مراجعة التحكم بالسكري",
+      "en": "Diabetes management review"
+     },
+     "description": {
+      "ar": "مناقشة نتائج السكر التراكمي والقراءات المنزلية والعلاج الحالي مع الاختصاصي، وتحديد أهداف فردية بحسب الحالة.",
+      "en": "Discuss A1C, home readings and existing treatment with a specialist; individual targets depend on the case."
+     }
+    },
+    {
+     "title": {
+      "ar": "تقييم عوامل الخطر والمضاعفات",
+      "en": "Risk and complication assessment"
+     },
+     "description": {
+      "ar": "استيضاح الحاجة إلى مراجعات الكلى والعينين والقلب والقدمين وغيرها وفق التاريخ المرضي.",
+      "en": "Clarify the need for kidney, eye, cardiac, foot and other evaluations based on medical history."
+     }
+    },
+    {
+     "title": {
+      "ar": "إدارة الصحة الأيضية",
+      "en": "Metabolic health"
+     },
+     "description": {
+      "ar": "تنسيق الاستشارة حول التغذية والنشاط والوزن وعوامل الخطر مع الفريق الطبي، دون وصف حميات أو أدوية عبر الموقع.",
+      "en": "Coordinate clinician-led discussions of nutrition, activity, weight and risk factors; the website does not prescribe diets or medicines."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "نتائج السكر التراكمي وقراءات السكر المتاحة",
+     "الفحوصات والتحاليل السابقة وتقارير المضاعفات",
+     "قائمة الأدوية والجرعات المعتادة"
+    ],
+    "en": [
+     "Available A1C and glucose readings",
+     "Previous tests and complication reports",
+     "Current medications and usual doses"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل يمكن مراجعة النتائج قبل السفر؟",
+     "ما الفحوصات ذات الأولوية لحالتي؟",
+     "كيف أواصل خطة المتابعة بعد العودة؟"
+    ],
+    "en": [
+     "Can my results be reviewed before travel?",
+     "Which tests are priorities for my case?",
+     "How can I continue care after returning home?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل أوقف الأدوية استعداداً للفحوصات؟",
+      "en": "Should I stop medicines before tests?"
+     },
+     "description": {
+      "ar": "لا. اتبع تعليمات طبيبك والجهة التي ستجري الفحص بشأن تناول الأدوية أو الصيام إذا لزم.",
+      "en": "No. Follow your treating clinician’s and testing provider’s instructions about medication or fasting if needed."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل يمكن علاج السكري نهائياً؟",
+      "en": "Can diabetes be cured?"
+     },
+     "description": {
+      "ar": "لا نعد بالشفاء. تختلف الأهداف وخيارات الرعاية حسب نوع السكري والحالة، ويحددها الطبيب.",
+      "en": "We do not promise a cure. Goals and options depend on diabetes type and individual health and are determined by a clinician."
+     }
+    }
+   ],
+   "note": {
+    "ar": "في حال أعراض حادة أو اضطراب الوعي أو ارتفاع أو انخفاض شديد للسكر، اطلب الرعاية العاجلة محلياً.",
+    "en": "For severe symptoms, altered consciousness or severe high or low glucose, seek urgent local care."
+   },
+   "sources": [
+    [
+     "NIDDK – Managing diabetes",
+     "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes"
+    ]
+   ],
+   "id": "diabetes"
+  },
+  "ivf": {
+   "group": "family",
+   "image": "/images/care/atlas-0-2.webp",
+   "title": {
+    "ar": "الخصوبة وأطفال الأنابيب وصحة المرأة",
+    "en": "Fertility, IVF & women’s health"
+   },
+   "short": {
+    "ar": "تنسيق استشارات الخصوبة والصحة الإنجابية بخصوصية",
+    "en": "Confidential fertility and reproductive health consultation"
+   },
+   "intro": {
+    "ar": "نقدّر خصوصية قرار الإنجاب وما يرتبط به من أسئلة عائلية. نساعد الزوجين على تنظيم ملفهما وتنسيق استشارة لدى اختصاصي الخصوبة وصحة المرأة، وطلب معلومات عن الخيارات والتكاليف والمدة قبل تحديد رحلة العلاج.",
+    "en": "We respect the privacy of fertility decisions and family questions. We help couples organise their records, coordinate consultations with fertility and women’s health specialists, and request information about options, costs and timing before travel."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "تقييم أسباب تأخر الإنجاب",
+      "en": "Fertility assessment"
+     },
+     "description": {
+      "ar": "طلب استشارة لتقييم الحالة لدى الزوجين وتحديد الفحوصات التي يراها الاختصاصي مناسبة.",
+      "en": "Request assessment of both partners and investigations the specialist considers appropriate."
+     }
+    },
+    {
+     "title": {
+      "ar": "أطفال الأنابيب والحقن المجهري",
+      "en": "IVF and ICSI"
+     },
+     "description": {
+      "ar": "لفهم خطوات العلاج المحتملة، والفرق بين التلقيح خارج الجسم والحقن المجهري، ومتطلبات كل مرحلة ومخاطرها وفق تقييم الطبيب.",
+      "en": "Understand potential treatment steps, differences between IVF and ICSI, stage-specific requirements and risks after clinician assessment."
+     }
+    },
+    {
+     "title": {
+      "ar": "الرأي الثاني في صحة المرأة",
+      "en": "Women’s health second opinion"
+     },
+     "description": {
+      "ar": "تنسيق مراجعة تقارير النسائية السابقة أو خطط علاج الخصوبة، وفق الحاجة وتوفر الاختصاصي.",
+      "en": "Coordinate review of previous gynaecological reports or fertility treatment plans as appropriate and available."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تحاليل الخصوبة السابقة للزوجين إن توفرت",
+     "تقارير الأشعة أو الإجراءات السابقة",
+     "ملخص محاولات العلاج السابقة وتوقيتها"
+    ],
+    "en": [
+     "Previous fertility tests for both partners, if available",
+     "Imaging or previous procedure reports",
+     "Summary and timing of previous treatment attempts"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "ما المتطلبات الطبية والنظامية لدى المركز والبلد؟",
+     "ما الخطوات المتوقعة وعدد الزيارات وما يشمله التقدير؟",
+     "كيف يعرض الاختصاصي فرص النجاح والمخاطر لحالتي تحديداً؟"
+    ],
+    "en": [
+     "What medical and legal requirements apply at the centre and destination?",
+     "What visits and stages may be needed, and what does the estimate include?",
+     "How will the specialist explain individual success chances and risks?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل توجد ضمانات لنجاح أطفال الأنابيب؟",
+      "en": "Is IVF success guaranteed?"
+     },
+     "description": {
+      "ar": "لا. تختلف النتائج وفق عوامل متعددة، ويشرح اختصاصي الخصوبة الفرص والمخاطر لكل حالة.",
+      "en": "No. Outcomes vary with many factors; the fertility specialist explains case-specific chances and risks."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل التقييم مطلوب للزوجين؟",
+      "en": "Is assessment needed for both partners?"
+     },
+     "description": {
+      "ar": "قد يطلب الاختصاصي معلومات وفحوصات لكليهما. نساعد على استيضاح المطلوب قبل السفر.",
+      "en": "The specialist may request information and tests from both partners. We help clarify these requirements before travel."
+     }
+    }
+   ],
+   "note": {
+    "ar": "نحترم خصوصيتك. إجراءات الإنجاب المساعد تخضع للقوانين المحلية ومتطلبات المركز، وتتوفر فقط وفق التقييم والضوابط المعمول بها.",
+    "en": "We respect your privacy. Assisted reproduction is subject to local law and centre requirements and depends on assessment and applicable regulations."
+   },
+   "sources": [
+    [
+     "HFEA – IVF",
+     "https://www.hfea.gov.uk/treatments/explore-all-treatments/in-vitro-fertilisation-ivf/"
+    ],
+    [
+     "HFEA – Risks of fertility treatment",
+     "https://www.hfea.gov.uk/treatments/explore-all-treatments/risks-of-fertility-treatment/"
+    ]
+   ],
+   "id": "ivf"
+  },
+  "heart": {
+   "group": "medical",
+   "image": "/images/care/atlas-0-3.webp",
+   "title": {
+    "ar": "القلب والأوعية الدموية",
+    "en": "Heart & vascular care"
+   },
+   "short": {
+    "ar": "تقييم القلب والأوعية ومراجعة الخيارات التخصصية",
+    "en": "Cardiovascular assessment and specialist review"
+   },
+   "intro": {
+    "ar": "سواء كنت تبحث عن مراجعة تقرير قلبي سابق أو ترغب في استشارة اختصاصية بشأن حالة مستقرة، نساعدك على تحديد القسم المناسب وطلب مراجعة التقارير والفحوصات المتاحة، مع التخطيط للزيارة وفق توصية الفريق الطبي.",
+    "en": "Whether seeking review of an existing cardiac report or a specialist opinion for a stable condition, we help identify the appropriate department, request record review and coordinate travel in line with clinician guidance."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "استشارة اختصاصي القلب",
+      "en": "Cardiology consultation"
+     },
+     "description": {
+      "ar": "مراجعة التاريخ المرضي وعوامل الخطر والأدوية ومناقشة الفحوصات اللازمة حسب الحالة.",
+      "en": "Review medical history, risk factors and medications, and discuss appropriate investigations."
+     }
+    },
+    {
+     "title": {
+      "ar": "تقييم القلب وتصويره",
+      "en": "Cardiac diagnostics"
+     },
+     "description": {
+      "ar": "قد يدرس الطبيب الحاجة إلى تخطيط القلب أو التصوير بالموجات فوق الصوتية أو فحوصات أخرى؛ لا يلزم الجميع نفس الفحوصات.",
+      "en": "The clinician may consider ECG, echocardiography or other tests; not everyone needs the same investigations."
+     }
+    },
+    {
+     "title": {
+      "ar": "رأي ثانٍ قبل إجراء مقترح",
+      "en": "Second opinion on a proposed procedure"
+     },
+     "description": {
+      "ar": "تنسيق طلب مراجعة الخيارات المقترحة مثل الإجراءات القلبية أو الجراحة لدى الفريق المختص.",
+      "en": "Coordinate review of proposed cardiac procedures or surgery by an appropriate specialist team."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تخطيط القلب والإيكو وتقارير القسطرة أو التصوير السابقة",
+     "ملخص التشخيص والأعراض وتاريخ الإجراءات",
+     "قائمة الأدوية ونتائج التحاليل ذات الصلة"
+    ],
+    "en": [
+     "Previous ECG, echo, catheterisation or imaging reports",
+     "Diagnosis, symptoms and procedure history",
+     "Medication list and relevant laboratory results"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل تُراجع تقاريري قبل السفر؟",
+     "ما الفحوصات المطلوبة وما الغرض منها؟",
+     "هل حالتي مستقرة للسفر، وكيف أتابع بعد العودة؟"
+    ],
+    "en": [
+     "Can my reports be reviewed before travel?",
+     "Which tests are needed and why?",
+     "Is my condition stable enough for travel, and how will I follow up?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل أحتاج جميع فحوصات القلب؟",
+      "en": "Do I need every cardiac test?"
+     },
+     "description": {
+      "ar": "لا. يحدد الاختصاصي الاختبارات الأنسب وفق الأعراض والتاريخ المرضي.",
+      "en": "No. A specialist determines appropriate tests based on symptoms and history."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل يمكن حجز القسطرة مباشرة؟",
+      "en": "Can I book catheterisation directly?"
+     },
+     "description": {
+      "ar": "يستلزم أي إجراء تقييماً طبياً وتأكيد ضرورة الإجراء ومخاطره وموافقته.",
+      "en": "Any procedure requires clinical evaluation, confirmation of indication, risks and consent."
+     }
+    }
+   ],
+   "note": {
+    "ar": "ألم الصدر الحاد أو ضيق النفس المفاجئ أو الإغماء يستلزم رعاية عاجلة محلياً. لا تنتظر ترتيبات سفر.",
+    "en": "Acute chest pain, sudden breathlessness or fainting require urgent local care. Do not wait for travel arrangements."
+   },
+   "sources": [
+    [
+     "American Heart Association – Echocardiogram",
+     "https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/echocardiogram"
+    ],
+    [
+     "American Heart Association – Cardiac catheterization",
+     "https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/cardiac-catheterization"
+    ]
+   ],
+   "id": "heart"
+  },
+  "cancer": {
+   "group": "medical",
+   "image": "/images/care/atlas-1-0.webp",
+   "title": {
+    "ar": "الأورام والرأي الطبي الثاني",
+    "en": "Oncology & second opinion"
+   },
+   "short": {
+    "ar": "مراجعة منظمة للملف والخطة المقترحة",
+    "en": "Structured case and proposed care-plan review"
+   },
+   "intro": {
+    "ar": "في رحلة علاج الأورام، قد ترغب أنت وعائلتك في فهم التشخيص أو طلب رأي إضافي حول الخطة المقترحة. ننسّق الاستفسار لدى اختصاصي الأورام في الجهة المناسبة، ونوضح المتطلبات اللازمة لإرسال الملف بطريقة متفق عليها، دون تعطيل العلاج القائم.",
+    "en": "During cancer care, patients and families may seek clarity about a diagnosis or an additional opinion on a proposed plan. We coordinate enquiries with appropriate oncology specialists and clarify record-sharing requirements without interrupting existing treatment."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "مراجعة التشخيص والتقارير",
+      "en": "Diagnosis and pathology review"
+     },
+     "description": {
+      "ar": "طلب مراجعة نتائج الخزعة والتصوير والتقارير ذات الصلة. قد يطلب المركز الشرائح أو العينات وفق تعليماته.",
+      "en": "Request review of pathology, imaging and relevant records. A centre may request slides or specimens under its own instructions."
+     }
+    },
+    {
+     "title": {
+      "ar": "رأي طبي بشأن الخيارات",
+      "en": "Treatment-plan second opinion"
+     },
+     "description": {
+      "ar": "تنسيق الاستفسار حول إمكانية مراجعة خطة الجراحة أو العلاج الدوائي أو الإشعاعي من قبل الاختصاص المناسب.",
+      "en": "Coordinate an enquiry about specialist review of planned surgery, medication-based treatment or radiotherapy."
+     }
+    },
+    {
+     "title": {
+      "ar": "متابعة ورعاية داعمة",
+      "en": "Follow-up and supportive care"
+     },
+     "description": {
+      "ar": "استيضاح إمكانية متابعة الحالة وخدمات الدعم المناسبة بالتنسيق مع طبيبك المحلي.",
+      "en": "Clarify follow-up and supportive care options in coordination with your local clinician."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تقرير الخزعة والتشخيص",
+     "تقارير التصوير وملخص المراحل إن توفر",
+     "ملخص العلاجات السابقة والحالية"
+    ],
+    "en": [
+     "Pathology and diagnosis reports",
+     "Imaging and staging summary, if available",
+     "Summary of previous and current treatment"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل يمكن مراجعة الملف عن بُعد؟",
+     "هل يلزم إعادة الفحوصات أو مراجعة الشرائح؟",
+     "ما أثر توقيت السفر على العلاج الجاري؟"
+    ],
+    "en": [
+     "Can records be reviewed remotely?",
+     "Are additional tests or slide review required?",
+     "How may travel timing affect ongoing treatment?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل الرأي الثاني يغير الخطة دائماً؟",
+      "en": "Does a second opinion always change treatment?"
+     },
+     "description": {
+      "ar": "قد يؤكد الرأي الثاني الخطة الحالية أو يقترح بدائل؛ يُناقش ذلك مع طبيبك.",
+      "en": "A second opinion may confirm the current plan or suggest alternatives; discuss it with your clinician."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل أوقف العلاج قبل السفر؟",
+      "en": "Should I pause treatment before travel?"
+     },
+     "description": {
+      "ar": "لا تؤجل أو توقف العلاج بانتظار السفر. استشر طبيبك المعالج بشأن أي ترتيب.",
+      "en": "Do not delay or stop treatment while waiting to travel. Consult your treating clinician."
+     }
+    }
+   ],
+   "note": {
+    "ar": "لا نروّج لعلاج تجريبي أو وعد بالشفاء. اختيارات علاج الأورام مسؤولية الطبيب والفريق المعالج.",
+    "en": "We do not promote experimental treatment or promise cures. Oncology decisions belong to the treating clinical team."
+   },
+   "sources": [
+    [
+     "National Cancer Institute – Finding cancer care",
+     "https://www.cancer.gov/about-cancer/managing-care/finding-cancer-care"
+    ],
+    [
+     "NCI – Surgical pathology reports",
+     "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/pathology-reports-fact-sheet"
+    ]
+   ],
+   "id": "cancer"
+  },
+  "ortho": {
+   "group": "medical",
+   "image": "/images/care/atlas-1-1.webp",
+   "title": {
+    "ar": "العظام والعمود الفقري والتأهيل",
+    "en": "Orthopaedics, spine & rehabilitation"
+   },
+   "short": {
+    "ar": "التقييم الحركي ومراجعة الجراحة وخيارات التأهيل",
+    "en": "Mobility assessment, surgery review and rehabilitation"
+   },
+   "intro": {
+    "ar": "عندما يؤثر الألم أو محدودية الحركة في الحياة اليومية، قد تحتاج إلى تقييم متكامل يوضح أسباب المشكلة والخيارات المناسبة. ننسّق المراجعات لدى اختصاصيي العظام والعمود الفقري والتأهيل، مع اهتمام خاص باحتياجات الحركة والمرافق أثناء الرحلة.",
+    "en": "When pain or limited mobility affects daily life, a comprehensive evaluation may clarify causes and options. We coordinate orthopaedic, spine and rehabilitation consultations with attention to mobility and companion needs during travel."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "مشكلات المفاصل",
+      "en": "Joint conditions"
+     },
+     "description": {
+      "ar": "استشارة بشأن آلام الركبة أو الورك أو الكتف، ومناقشة العلاج التحفظي أو خيارات الجراحة عند الحاجة.",
+      "en": "Consult about knee, hip or shoulder symptoms and discuss non-surgical options or surgery when indicated."
+     }
+    },
+    {
+     "title": {
+      "ar": "العمود الفقري",
+      "en": "Spine care"
+     },
+     "description": {
+      "ar": "تنسيق مراجعة الأشعة والتقارير لدى اختصاصي العمود الفقري لتحديد الحاجة إلى فحوصات أو تقييم إضافي.",
+      "en": "Coordinate specialist review of imaging and records to clarify additional assessment needs."
+     }
+    },
+    {
+     "title": {
+      "ar": "العلاج الطبيعي والتأهيل",
+      "en": "Physiotherapy and rehabilitation"
+     },
+     "description": {
+      "ar": "استكشاف برامج التأهيل المناسبة للحالة وأهداف الحركة والمتابعة، تحت إشراف اختصاصي مؤهل.",
+      "en": "Explore suitable rehabilitation, movement goals and follow-up under a qualified professional."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تقارير الأشعة وصورها الرقمية إن أمكن",
+     "ملخص الألم والقيود الحركية",
+     "تقارير العمليات والعلاج الطبيعي السابق"
+    ],
+    "en": [
+     "Imaging reports and digital images if available",
+     "Pain and mobility summary",
+     "Previous surgery and physiotherapy reports"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل توجد بدائل غير جراحية لحالتي؟",
+     "كيف يُخطط للتأهيل، وما مدة الإقامة التي يحددها الطبيب؟",
+     "ما ترتيبات الحركة والتنقل التي قد أحتاجها؟"
+    ],
+    "en": [
+     "Are non-surgical alternatives appropriate?",
+     "How is rehabilitation planned and stay duration determined?",
+     "What mobility or transport arrangements may I need?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل التصوير وحده يكفي؟",
+      "en": "Does imaging alone determine treatment?"
+     },
+     "description": {
+      "ar": "لا؛ يراجع الاختصاصي الأعراض والفحص والتاريخ الطبي مع نتائج الصور.",
+      "en": "No. The specialist considers symptoms, examination and history alongside imaging."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل يجب أن أبدأ التأهيل قبل أو بعد السفر؟",
+      "en": "Should rehabilitation begin before or after travel?"
+     },
+     "description": {
+      "ar": "يحدد المختص التوقيت والبرنامج وفق حالتك وإجراءاتك.",
+      "en": "The specialist determines timing and programme based on your condition and procedures."
+     }
+    }
+   ],
+   "note": {
+    "ar": "فقدان مفاجئ للقوة أو الإحساس أو السيطرة على المثانة والأمعاء مع ألم الظهر يتطلب رعاية عاجلة محلياً.",
+    "en": "Sudden weakness, loss of sensation or bowel/bladder control with back pain requires urgent local care."
+   },
+   "sources": [
+    [
+     "AAOS OrthoInfo – Total joint replacement",
+     "https://orthoinfo.aaos.org/en/treatment/total-joint-replacement/"
+    ]
+   ],
+   "id": "ortho"
+  },
+  "check": {
+   "group": "wellbeing",
+   "image": "/images/care/atlas-1-2.webp",
+   "title": {
+    "ar": "الفحوصات الطبية الشاملة والوقاية",
+    "en": "Comprehensive health assessment & prevention"
+   },
+   "short": {
+    "ar": "تقييم صحي يتناسب مع العمر والتاريخ المرضي",
+    "en": "Health assessment informed by age and medical history"
+   },
+   "intro": {
+    "ar": "الفحص الصحي الجيد ليس قائمة طويلة من التحاليل، بل مراجعة تركز على ما تحتاجه فعلاً. نساعدك على استكشاف خيارات الفحص في تايلند وماليزيا، والاستفسار عن محتواها ومراجعة النتائج مع طبيب مؤهل، وتنسيق المتابعة عند العودة.",
+    "en": "A useful health assessment is not simply a long list of tests; it focuses on what you need. We help explore screening options in Thailand and Malaysia, clarify inclusions, discuss results with a qualified clinician and coordinate follow-up."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "فحص صحي دوري",
+      "en": "Routine check-up"
+     },
+     "description": {
+      "ar": "مراجعة التاريخ الصحي والضغط والمؤشرات الأساسية، واختيار الفحوصات الوقائية بحسب العمر وعوامل الخطورة.",
+      "en": "Review history, blood pressure and baseline indicators, selecting preventive tests based on age and risk."
+     }
+    },
+    {
+     "title": {
+      "ar": "تقييم عوامل الخطر",
+      "en": "Risk-focused assessment"
+     },
+     "description": {
+      "ar": "استفسار عن التقييم المرتبط بالتاريخ العائلي أو الأمراض المزمنة، وفق توجيه الطبيب.",
+      "en": "Ask about risk-focused assessment informed by family history or chronic conditions and clinician guidance."
+     }
+    },
+    {
+     "title": {
+      "ar": "مراجعة النتائج والمتابعة",
+      "en": "Results and follow-up"
+     },
+     "description": {
+      "ar": "تنسيق موعد لمناقشة النتائج والاختبارات التي تستلزم متابعة، مع طلب تقرير طبي واضح عند الانتهاء.",
+      "en": "Coordinate results review and any required further tests, requesting a clear medical report."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "الفحوصات السابقة والتاريخ العائلي",
+     "قائمة الأدوية والحالات الصحية",
+     "أي أعراض أو أسئلة ترغب في مناقشتها مع الطبيب"
+    ],
+    "en": [
+     "Prior tests and family history",
+     "Medication list and medical conditions",
+     "Symptoms or questions for clinician discussion"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "ما الذي يشمله البرنامج ولماذا أحتاج كل فحص؟",
+     "متى تُسلّم النتائج، ومن يشرحها؟",
+     "كيف أتابع النتائج غير الطبيعية في بلدي؟"
+    ],
+    "en": [
+     "What is included and why is each test appropriate?",
+     "When will results be available, and who explains them?",
+     "How can abnormal results be followed up at home?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل الفحوصات الشاملة تعني فحص كل الأمراض؟",
+      "en": "Can a comprehensive check-up detect every disease?"
+     },
+     "description": {
+      "ar": "لا. لكل اختبار استخدام وحدود، ويختار الطبيب الفحوصات وفق عوامل الخطورة.",
+      "en": "No. Tests have limitations and appropriate uses; clinicians choose them based on risk."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل يلزم الصيام؟",
+      "en": "Is fasting required?"
+     },
+     "description": {
+      "ar": "يعتمد على نوع الفحص. نطلب تعليمات المركز قبل الموعد.",
+      "en": "It depends on the tests. We request the centre’s instructions before the appointment."
+     }
+    }
+   ],
+   "note": {
+    "ar": "الفحص الوقائي لا يغني عن مراجعة الطبيب عند ظهور أعراض. لا يحتاج كل شخص إلى تصوير شامل أو فحوصات متقدمة.",
+    "en": "Preventive screening does not replace symptom-driven evaluation. Not everyone needs extensive imaging or advanced tests."
+   },
+   "sources": [
+    [
+     "MedlinePlus – Health checkup",
+     "https://medlineplus.gov/healthcheckup.html"
+    ],
+    [
+     "MedlinePlus – Health screening",
+     "https://medlineplus.gov/healthscreening.html"
+    ]
+   ],
+   "id": "check"
+  },
+  "wellness": {
+   "group": "wellbeing",
+   "image": "/images/care/atlas-2-0.webp",
+   "title": {
+    "ar": "الصحة والعافية وطول العمر الصحي",
+    "en": "Wellness, healthspan & longevity"
+   },
+   "short": {
+    "ar": "الوقاية والصحة الأيضية والنوم والحركة وجودة الحياة",
+    "en": "Prevention, metabolic health, sleep, movement and quality of life"
+   },
+   "intro": {
+    "ar": "نؤمن بأن العافية تبدأ بفهم الحالة الصحية وترتبط بالقدرة على العيش باستقلالية ونشاط. نستفيد من خبرتنا السابقة في تطوير مراكز الصحة والعافية في ماليزيا لنساعد ضيوفنا على تنسيق برامج وقائية وتأهيلية مناسبة في تايلند وماليزيا، تحت إشراف مختصين وبأهداف قابلة للمراجعة مع الطبيب.",
+    "en": "Wellness begins with understanding your health and supporting the ability to live actively and independently. We draw on our previous experience developing wellness centres in Malaysia to coordinate appropriate preventive and rehabilitation programmes in Thailand and Malaysia with qualified professionals and clinician-reviewed goals."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "التقييم الوقائي الشخصي",
+      "en": "Personal preventive assessment"
+     },
+     "description": {
+      "ar": "مراجعة التاريخ الصحي وعوامل الخطورة والفحوصات التي يختارها الطبيب، وترتيب شرح للنتائج والأولويات.",
+      "en": "Review health history, risk factors and clinician-selected investigations, with a results and priorities discussion."
+     }
+    },
+    {
+     "title": {
+      "ar": "الصحة الأيضية والتغذية",
+      "en": "Metabolic health and nutrition"
+     },
+     "description": {
+      "ar": "تقييم مؤشرات الأيض ومناقشة التغذية الصحية وإدارة الحالات المزمنة مع مختصين. لا تُقدم الحميات أو المكملات باعتبارها وصفات للجميع.",
+      "en": "Review metabolic indicators and discuss nutrition and chronic conditions with qualified professionals. Diets and supplements are not one-size-fits-all prescriptions."
+     }
+    },
+    {
+     "title": {
+      "ar": "الحركة والقوة والوظيفة",
+      "en": "Movement, strength and function"
+     },
+     "description": {
+      "ar": "استكشاف تقييم اللياقة الوظيفية والمرونة والتوازن وفق الحالة، مع برنامج نشاط أو تأهيل بإشراف مناسب.",
+      "en": "Explore functional fitness, flexibility and balance assessment with appropriately supervised activity or rehabilitation."
+     }
+    },
+    {
+     "title": {
+      "ar": "النوم والتعافي",
+      "en": "Sleep and recovery"
+     },
+     "description": {
+      "ar": "مراجعة جودة النوم وعوامل الإجهاد اليومي، وطلب إحالة اختصاصية عند الحاجة. تنسيق تجربة إقامة مريحة لا تتعارض مع الرعاية الطبية.",
+      "en": "Review sleep quality and daily stress, with specialist referral when needed, and coordinate comfortable stays that support clinical care."
+     }
+    },
+    {
+     "title": {
+      "ar": "الصحة الوقائية على المدى الطويل",
+      "en": "Long-term healthspan"
+     },
+     "description": {
+      "ar": "تحديد أولويات واقعية للصحة الجسدية والنفسية وجودة الحياة، وطلب خطة متابعة قابلة للاستمرار بعد العودة.",
+      "en": "Clarify realistic physical, mental and quality-of-life priorities and request a sustainable follow-up plan."
+     }
+    },
+    {
+     "title": {
+      "ar": "مراجعة الخيارات المتقدمة",
+      "en": "Review of advanced options"
+     },
+     "description": {
+      "ar": "إذا عرض عليك مركز فحوصات جزيئية أو علاجات متقدمة، ناقش الحاجة والدليل العلمي والترخيص والمخاطر والتكلفة مع الطبيب قبل الموافقة.",
+      "en": "If a centre offers molecular tests or advanced therapies, discuss indication, evidence, regulatory status, risks and costs with a clinician before consent."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تاريخ صحي موجز والفحوصات السابقة",
+     "قائمة الأدوية والمكملات الحالية",
+     "أهداف العافية والقيود الحركية أو متطلبات الدعم"
+    ],
+    "en": [
+     "Brief medical history and previous tests",
+     "Medication and supplement list",
+     "Wellness goals, mobility limitations or support needs"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل البرنامج مناسب لحالتي وما أهدافه الواقعية؟",
+     "من يشرف على كل خدمة وما الدليل على فائدتها؟",
+     "ما الذي يتضمنه التقدير وما خطة المتابعة؟"
+    ],
+    "en": [
+     "Is the programme appropriate and what are realistic goals?",
+     "Who supervises each service and what evidence supports it?",
+     "What does the estimate include and how will follow-up work?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل Longevity يعني إطالة العمر المضمون؟",
+      "en": "Does longevity guarantee a longer life?"
+     },
+     "description": {
+      "ar": "لا. نستخدم المصطلح للدلالة على الصحة والوظيفة وجودة الحياة مع التقدم في العمر. لا يمكن ضمان إطالة العمر أو عكس الشيخوخة.",
+      "en": "No. We use the term to refer to health, function and quality of life as people age; longer life or age reversal cannot be guaranteed."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل أحتاج فحوصات عمر بيولوجي أو حقناً؟",
+      "en": "Do I need biological-age tests or injections?"
+     },
+     "description": {
+      "ar": "ليست متطلبات روتينية لكل شخص. ناقش فائدتها وحدود الأدلة وترخيص أي تدخل مع اختصاصي مؤهل قبل اتخاذ قرار.",
+      "en": "These are not routine requirements for everyone. Discuss benefits, evidence limits and regulatory status with a qualified clinician before deciding."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل برامج العافية بديل للعلاج الطبي؟",
+      "en": "Does wellness replace medical treatment?"
+     },
+     "description": {
+      "ar": "لا؛ هي رعاية داعمة ووقائية، ولا تستبدل الأدوية أو المتابعة اللازمة للحالات الطبية.",
+      "en": "No. It is supportive and preventive care, not a substitute for necessary medicines or clinical follow-up."
+     }
+    }
+   ],
+   "note": {
+    "ar": "لا نعد بعكس الشيخوخة أو تجديد الأعضاء أو إطالة العمر. التدخلات الطبية المتقدمة، ومنها الخلايا الجذعية والإكسوسومات، تتطلب تقييماً دقيقاً للدليل والمخاطر والترخيص؛ لا تُقدَّم هنا كبرامج مضمونة أو علاجات لأغراض طول العمر.",
+    "en": "We do not promise age reversal, organ regeneration or life extension. Advanced medical interventions, including stem cells and exosomes, require careful evaluation of evidence, risks and regulatory status; they are not presented here as proven longevity treatments."
+   },
+   "sources": [
+    [
+     "WHO – Healthy ageing and functional ability",
+     "https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability"
+    ],
+    [
+     "National Institute on Aging – Healthy ageing",
+     "https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging"
+    ],
+    [
+     "FDA – Regenerative medicine consumer information",
+     "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/consumer-alert-regenerative-medicine-products-including-stem-cells-and-exosomes"
+    ]
+   ],
+   "id": "wellness"
+  },
+  "other": {
+   "group": "medical",
+   "image": "/images/care/atlas-1-3.webp",
+   "title": {
+    "ar": "الرأي الطبي الثاني والتخصصات الأخرى",
+    "en": "Second opinion & other specialties"
+   },
+   "short": {
+    "ar": "تنسيق مراجعة مستقلة عندما تحتاج مزيداً من الوضوح",
+    "en": "Coordinate an additional opinion when you need clarity"
+   },
+   "intro": {
+    "ar": "إذا كانت لديك تقارير متباينة أو خطة علاجية ترغب في فهمها بصورة أفضل، نساعدك على تنظيم سؤال واضح وتحديد الاختصاص الذي يمكنه مراجعة الحالة. يشمل مسارنا طلب المراجعات التخصصية في تايلند وماليزيا وألمانيا بحسب توفر الجهة.",
+    "en": "If reports differ or you wish to better understand a proposed treatment plan, we help organise a clear question and identify the relevant specialty. Our pathways include specialist review enquiries in Thailand, Malaysia and Germany subject to provider availability."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "مراجعة تشخيص قائم",
+      "en": "Review an existing diagnosis"
+     },
+     "description": {
+      "ar": "استيضاح ما إذا كان اختصاصي آخر يستطيع مراجعة نتائج الفحوصات والتقارير قبل الزيارة.",
+      "en": "Clarify whether another specialist can examine available results and reports before a visit."
+     }
+    },
+    {
+     "title": {
+      "ar": "مناقشة خطة مقترحة",
+      "en": "Discuss proposed treatment"
+     },
+     "description": {
+      "ar": "طلب رأي إضافي حول الخيارات والمخاطر والمتابعة، بالتنسيق مع الجهة المختصة.",
+      "en": "Request another opinion on options, risks and follow-up from an appropriate provider."
+     }
+    },
+    {
+     "title": {
+      "ar": "تنسيق زيارة متخصصة",
+      "en": "Specialist visit coordination"
+     },
+     "description": {
+      "ar": "استيضاح توفر اختصاص محدد، والمتطلبات والتقدير والمواعيد بناءً على احتياجك.",
+      "en": "Clarify specialty availability, required records, estimates and appointments based on your needs."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "ملخص التشخيص أو السؤال الذي تود طرحه",
+     "التقارير والفحوصات ذات الصلة",
+     "خطة العلاج الحالية أو المقترحة"
+    ],
+    "en": [
+     "Diagnosis summary or your specific question",
+     "Relevant tests and records",
+     "Current or proposed treatment plan"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل يستطيع الاختصاصي مراجعة الملف دون حضوري؟",
+     "ما المعلومات التي يحتاجها قبل المراجعة؟",
+     "هل يتوفر تقرير مكتوب لمناقشته مع طبيبي؟"
+    ],
+    "en": [
+     "Can the specialist review records without my presence?",
+     "What information is needed for review?",
+     "Is a written report available to discuss with my local clinician?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل توجد مراجعة عن بعد في جميع الحالات؟",
+      "en": "Is remote review available for every case?"
+     },
+     "description": {
+      "ar": "لا. يعتمد ذلك على الجهة الطبية وطبيعة الحالة والحاجة إلى فحص مباشر.",
+      "en": "No. Availability depends on the provider, case and clinical examination needs."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل أرسل تقاريري في الموقع؟",
+      "en": "Should I upload medical records here?"
+     },
+     "description": {
+      "ar": "ابدأ بطلب عام. ننسّق قناة مشاركة مناسبة بالتوافق معك والجهة الطبية.",
+      "en": "Start with a general enquiry. We agree on an appropriate sharing channel with you and the provider."
+     }
+    }
+   ],
+   "note": {
+    "ar": "لا تستبدل الرأي الثاني بالرعاية العاجلة أو توقف العلاج القائم من تلقاء نفسك.",
+    "en": "Do not use a second opinion as a substitute for urgent care or stop existing treatment on your own."
+   },
+   "sources": [
+    [
+     "National Cancer Institute – Second opinion definition",
+     "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/second-opinion"
+    ],
+    [
+     "CDC – Medical tourism",
+     "https://wwwnc.cdc.gov/travel/page/medical-tourism"
+    ]
+   ],
+   "id": "other"
+  },
+  "neuro": {
+   "group": "medical",
+   "image": "/images/care/atlas-3-0.webp",
+   "title": {
+    "ar": "الأعصاب والدماغ والجهاز العصبي",
+    "en": "Neurology & nervous system"
+   },
+   "short": {
+    "ar": "استشارة عصبية ومراجعة التقارير والتصوير",
+    "en": "Neurological consultation and record review"
+   },
+   "intro": {
+    "ar": "ننسّق طلبات المراجعة لدى اختصاصيي الأعصاب للمرضى الذين يرغبون في تقييم أعراض مستقرة أو فهم تشخيص سابق أو مناقشة خيارات المتابعة، مع استيضاح الحاجة إلى التقارير والصور قبل السفر.",
+    "en": "We coordinate neurological review enquiries for patients with stable symptoms who wish to understand a previous diagnosis or discuss follow-up, clarifying records and imaging requirements before travel."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "التقييم العصبي",
+      "en": "Neurological assessment"
+     },
+     "description": {
+      "ar": "مناقشة التاريخ المرضي والفحص العصبي والاختبارات التي يحددها اختصاصي الأعصاب.",
+      "en": "Discuss neurological history, examination and investigations determined by the specialist."
+     }
+    },
+    {
+     "title": {
+      "ar": "مراجعة التقارير العصبية",
+      "en": "Neuroimaging and records review"
+     },
+     "description": {
+      "ar": "تنسيق مراجعة تقارير التصوير أو تخطيط الأعصاب والفحوصات السابقة عند الحاجة.",
+      "en": "Coordinate review of neuroimaging, nerve studies and previous investigations where indicated."
+     }
+    },
+    {
+     "title": {
+      "ar": "التأهيل والمتابعة",
+      "en": "Rehabilitation and follow-up"
+     },
+     "description": {
+      "ar": "استيضاح خيارات الرعاية الداعمة والتأهيل بالتعاون مع الفريق المعالج.",
+      "en": "Clarify supportive care and rehabilitation options with the clinical team."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تقارير تصوير الدماغ أو العمود الفقري إن وجدت",
+     "ملخص الأعراض والتشخيصات السابقة",
+     "قائمة الأدوية وتقارير الفحوصات العصبية"
+    ],
+    "en": [
+     "Brain or spine imaging reports if available",
+     "Symptom and diagnosis summary",
+     "Medication list and neurological investigations"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل يلزم الفحص المباشر قبل اتخاذ القرار؟",
+     "ما التقارير المطلوبة للاختصاصي؟",
+     "كيف تتم المتابعة في بلدي؟"
+    ],
+    "en": [
+     "Is an in-person examination required?",
+     "What records does the specialist need?",
+     "How will care continue at home?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل كل حالة تحتاج تصويراً؟",
+      "en": "Does every case require imaging?"
+     },
+     "description": {
+      "ar": "لا؛ يعتمد ذلك على الفحص والأعراض وتقدير الاختصاصي.",
+      "en": "No; this depends on symptoms, examination and specialist judgement."
+     }
+    }
+   ],
+   "note": {
+    "ar": "الضعف المفاجئ في الوجه أو الذراع، اضطراب الكلام أو فقد الوعي يتطلب طوارئ محلية فوراً.",
+    "en": "Sudden facial or arm weakness, speech difficulty or loss of consciousness requires immediate local emergency care."
+   },
+   "sources": [
+    [
+     "MedlinePlus – Neurological exam",
+     "https://medlineplus.gov/lab-tests/neurological-exam/"
+    ]
+   ],
+   "id": "neuro"
+  },
+  "urology": {
+   "group": "medical",
+   "image": "/images/care/atlas-3-1.webp",
+   "title": {
+    "ar": "الكلى والمسالك البولية وصحة الرجل",
+    "en": "Kidney, urology & men’s health"
+   },
+   "short": {
+    "ar": "تنسيق المراجعة التخصصية للكلى والمسالك",
+    "en": "Coordinate kidney and urological specialist review"
+   },
+   "intro": {
+    "ar": "ننسّق الاستفسارات لدى الاختصاص المناسب لمشكلات الكلى والمسالك البولية وصحة الرجل، مع مراعاة الخصوصية وتوضيح متطلبات التقييم والفحوصات اللازمة قبل ترتيب الزيارة.",
+    "en": "We coordinate appropriate specialist enquiries for kidney, urinary tract and men’s health concerns, respecting privacy and clarifying assessment and testing requirements before a visit."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "الكلى ووظائفها",
+      "en": "Kidney function"
+     },
+     "description": {
+      "ar": "مراجعة نتائج وظائف الكلى والبول والتصوير مع الاختصاص المناسب وتحديد المتابعة.",
+      "en": "Review kidney function, urine tests and imaging with the relevant specialist and clarify follow-up."
+     }
+    },
+    {
+     "title": {
+      "ar": "المسالك البولية والحصوات",
+      "en": "Urology and stones"
+     },
+     "description": {
+      "ar": "استشارة بشأن مشكلات المسالك أو الحصوات ومناقشة الحاجة إلى تقييم إضافي أو إجراء.",
+      "en": "Consult regarding urinary tract concerns or stones and discuss further assessment or procedures."
+     }
+    },
+    {
+     "title": {
+      "ar": "صحة الرجل",
+      "en": "Men’s health"
+     },
+     "description": {
+      "ar": "تنسيق استفسار سري في مشكلات الخصوبة أو البروستاتا أو الصحة البولية بحسب الحاجة.",
+      "en": "Coordinate a confidential enquiry for fertility, prostate or urinary health concerns as appropriate."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تحاليل وظائف الكلى والبول السابقة",
+     "تقارير الأشعة والإجراءات إن توفر",
+     "قائمة الأدوية والحالات الصحية المصاحبة"
+    ],
+    "en": [
+     "Previous kidney function and urine tests",
+     "Imaging and procedure reports if available",
+     "Medications and coexisting conditions"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "أي اختصاص مناسب لحالتي؟",
+     "هل يمكن مراجعة التحاليل قبل السفر؟",
+     "هل يتطلب الأمر زيارة واحدة أم متابعة إضافية؟"
+    ],
+    "en": [
+     "Which specialist is appropriate?",
+     "Can laboratory results be reviewed before travel?",
+     "Might additional visits or follow-up be needed?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل يمكن ضمان إجراء طبي محدد؟",
+      "en": "Can a particular procedure be guaranteed?"
+     },
+     "description": {
+      "ar": "لا، يحدد الطبيب الحاجة إلى الإجراء وملاءمته بعد التقييم.",
+      "en": "No; indication and suitability are determined after clinical evaluation."
+     }
+    }
+   ],
+   "note": {
+    "ar": "عند ألم شديد أو حمى مع أعراض بولية أو تعذر التبول، اطلب تقييماً عاجلاً محلياً.",
+    "en": "For severe pain, fever with urinary symptoms or inability to urinate, seek urgent local evaluation."
+   },
+   "sources": [
+    [
+     "NIDDK – Urologic diseases",
+     "https://www.niddk.nih.gov/health-information/urologic-diseases"
+    ]
+   ],
+   "id": "urology"
+  },
+  "derma": {
+   "group": "wellbeing",
+   "image": "/images/care/atlas-6-1.webp",
+   "title": {
+    "ar": "الجلدية وصحة البشرة والتجميل الطبي",
+    "en": "Dermatology, skin health & medical aesthetics"
+   },
+   "short": {
+    "ar": "تقييم الجلد والشعر وخيارات التجميل بإشراف طبي",
+    "en": "Skin, hair and clinician-supervised aesthetic consultations"
+   },
+   "intro": {
+    "ar": "تبدأ العناية الطبية بالبشرة من التشخيص وفهم نوع المشكلة، لا من اختيار إجراء تجميلي مسبقاً. ننسّق استشارات لدى اختصاصيي الجلدية، ونساعد على استيضاح خيارات العلاج أو التجميل الطبي ومخاطرها وتكلفتها.",
+    "en": "Medical skin care starts with diagnosis and understanding the concern rather than selecting a cosmetic procedure in advance. We coordinate dermatology consultations and clarify care and medical-aesthetic options, risks and costs."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "أمراض الجلد والشعر",
+      "en": "Skin and hair conditions"
+     },
+     "description": {
+      "ar": "استشارة لتقييم المشكلات الجلدية وفروة الرأس والشعر وفق التاريخ الصحي والفحص.",
+      "en": "Consultation to assess skin, scalp and hair concerns based on history and examination."
+     }
+    },
+    {
+     "title": {
+      "ar": "تقييم التصبغات والندبات",
+      "en": "Pigmentation and scars"
+     },
+     "description": {
+      "ar": "مناقشة الخيارات التي يراها الطبيب ملائمة لنوع البشرة والمشكلة.",
+      "en": "Discuss options appropriate to the skin type and concern as determined by a clinician."
+     }
+    },
+    {
+     "title": {
+      "ar": "التجميل الطبي",
+      "en": "Medical aesthetics"
+     },
+     "description": {
+      "ar": "استفسار عن الإجراءات المرخصة لدى جهات مؤهلة، مع توضيح البدائل والمخاطر وفترة التعافي.",
+      "en": "Enquire about regulated procedures with qualified providers, including alternatives, risks and recovery."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "ملخص المشكلة وعلاجاتها السابقة",
+     "الأدوية والحساسيات والمنتجات المستخدمة",
+     "تقارير أو تشخيصات سابقة إن وجدت"
+    ],
+    "en": [
+     "Concern and previous treatment summary",
+     "Medications, allergies and products used",
+     "Previous diagnosis or records if available"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل أحتاج تشخيصاً قبل الإجراء؟",
+     "ما مخاطر الإجراء بالنسبة لنوع بشرتي؟",
+     "ما العناية والمتابعة اللازمة بعد الزيارة؟"
+    ],
+    "en": [
+     "Do I need a diagnosis before considering a procedure?",
+     "What are the procedure risks for my skin type?",
+     "What care and follow-up are needed after the visit?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل النتائج التجميلية مضمونة؟",
+      "en": "Are aesthetic results guaranteed?"
+     },
+     "description": {
+      "ar": "لا. تتفاوت النتائج، ويحدد الطبيب توقعات واقعية ومخاطر فردية.",
+      "en": "No. Outcomes vary and the clinician should explain realistic expectations and individual risks."
+     }
+    }
+   ],
+   "note": {
+    "ar": "لا نوصي بإجراء تجميلي بناءً على الصور وحدها، ولا نَعِد بنتائج أو تغييرات مضمونة.",
+    "en": "We do not recommend aesthetic procedures from photos alone or promise outcomes."
+   },
+   "sources": [
+    [
+     "American Academy of Dermatology – What is a dermatologist?",
+     "https://www.aad.org/public/fad/what-is-a-derm"
+    ]
+   ],
+   "id": "derma"
+  },
+  "dental": {
+   "group": "medical",
+   "image": "/images/care/atlas-6-2.webp",
+   "title": {
+    "ar": "طب الأسنان وصحة الفم",
+    "en": "Dentistry & oral health"
+   },
+   "short": {
+    "ar": "فحص الأسنان ومراجعة الخيارات الترميمية",
+    "en": "Dental consultation and restorative options"
+   },
+   "intro": {
+    "ar": "نساعدك على استكشاف خدمات طب الأسنان في الوجهة العلاجية، من الفحص إلى مراجعة الخيارات الترميمية، والتأكد من فهم عدد الزيارات المحتملة وتكاليف المراحل والمتابعة قبل السفر.",
+    "en": "We help explore dental services at the destination, from examination to restorative options, with clarity about possible visits, staged costs and follow-up before travel."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "التقييم الشامل",
+      "en": "Dental assessment"
+     },
+     "description": {
+      "ar": "تنسيق زيارة لتقييم صحة الأسنان واللثة ومراجعة الأشعة وفق رأي طبيب الأسنان.",
+      "en": "Coordinate evaluation of teeth and gums and imaging review as indicated by the dentist."
+     }
+    },
+    {
+     "title": {
+      "ar": "الترميم والتيجان",
+      "en": "Restorations and crowns"
+     },
+     "description": {
+      "ar": "مناقشة الخيارات المناسبة لترميم الأسنان بعد الفحص، ومكونات التقدير.",
+      "en": "Discuss suitable restorative options after examination and clarify estimate inclusions."
+     }
+    },
+    {
+     "title": {
+      "ar": "استشارات الزراعة",
+      "en": "Implant consultation"
+     },
+     "description": {
+      "ar": "استيضاح ملاءمة زراعة الأسنان والفحوصات والمدة والمراحل المطلوبة.",
+      "en": "Clarify implant suitability, required investigations, timing and stages."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "صور أو تقارير أشعة الأسنان المتوفرة",
+     "تاريخ علاجات الأسنان السابقة",
+     "الحالات الصحية والأدوية ذات الصلة"
+    ],
+    "en": [
+     "Available dental imaging and reports",
+     "Previous dental treatment history",
+     "Relevant health conditions and medication list"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "ما البدائل وما الفائدة والمخاطر؟",
+     "هل يتطلب العلاج أكثر من زيارة أو فترة شفاء؟",
+     "ما الذي يشمله السعر وكيف تتم المتابعة؟"
+    ],
+    "en": [
+     "What are the alternatives, benefits and risks?",
+     "Is more than one visit or a healing period needed?",
+     "What is included in the estimate and how will follow-up work?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل يمكن إنهاء كل الإجراءات في زيارة واحدة؟",
+      "en": "Can all treatment be completed in one visit?"
+     },
+     "description": {
+      "ar": "ليس بالضرورة. بعض الإجراءات تحتاج مراحل أو فترة شفاء؛ يحدد طبيب الأسنان الخطة.",
+      "en": "Not necessarily. Some procedures require stages or healing; the dentist determines the plan."
+     }
+    }
+   ],
+   "note": {
+    "ar": "الألم شديد مع تورم أو حمى أو صعوبة بلع يستلزم رعاية عاجلة محلياً.",
+    "en": "Severe pain with swelling, fever or difficulty swallowing requires urgent local care."
+   },
+   "sources": [
+    [
+     "American Dental Association – Implants",
+     "https://www.mouthhealthy.org/all-topics-a-z/implants"
+    ],
+    [
+     "ADA – Crowns",
+     "https://www.mouthhealthy.org/all-topics-a-z/crowns/"
+    ]
+   ],
+   "id": "dental"
+  },
+  "eye": {
+   "group": "medical",
+   "image": "/images/care/atlas-4-0.webp",
+   "title": {
+    "ar": "طب العيون وصحة البصر",
+    "en": "Eye care & vision"
+   },
+   "short": {
+    "ar": "الفحص البصري والتقييم التخصصي للعين",
+    "en": "Vision assessment and ophthalmology review"
+   },
+   "intro": {
+    "ar": "صحة البصر تستحق تقييماً دقيقاً. ننسّق استفسارات المرضى الراغبين بفحص العيون أو مراجعة مشكلة سابقة أو طلب رأي طبي بشأن إجراء مقترح، ونستوضح الفحوصات والموعد والمتابعة المطلوبة.",
+    "en": "Vision care deserves careful assessment. We coordinate enquiries for eye examinations, review of existing conditions or a second opinion on proposed procedures, clarifying tests, appointments and follow-up."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "فحص العيون الشامل",
+      "en": "Comprehensive eye examination"
+     },
+     "description": {
+      "ar": "الاستفسار عن تقييم الرؤية وضغط العين وفحص العين وفق الحاجة.",
+      "en": "Enquire about vision, eye pressure and appropriate ocular examination."
+     }
+    },
+    {
+     "title": {
+      "ar": "مراجعة أمراض العين",
+      "en": "Eye condition review"
+     },
+     "description": {
+      "ar": "تنسيق استشارة بشأن مشكلات الشبكية أو المياه البيضاء أو الزرقاء وفق تقييم الطبيب.",
+      "en": "Coordinate specialist consultation for retinal concerns, cataract or glaucoma, as assessed by the physician."
+     }
+    },
+    {
+     "title": {
+      "ar": "رأي ثانٍ بشأن إجراء",
+      "en": "Procedure second opinion"
+     },
+     "description": {
+      "ar": "مراجعة تقارير الفحوصات وتوضيح الخيارات والمخاطر والمتابعة قبل قرار السفر.",
+      "en": "Review test records and clarify options, risks and follow-up before travel."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تقارير وفحوصات العيون السابقة",
+     "قائمة الأدوية والقطرات المستعملة",
+     "التشخيصات والعمليات السابقة"
+    ],
+    "en": [
+     "Previous eye tests and reports",
+     "Medicines and eye drops used",
+     "Diagnoses and previous surgery"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "ما الفحوصات المطلوبة لحالتي؟",
+     "هل يمكن مراجعة التقارير قبل الزيارة؟",
+     "ماذا يتطلب التعافي والمتابعة بعد أي إجراء؟"
+    ],
+    "en": [
+     "Which investigations are required for my case?",
+     "Can records be reviewed before the visit?",
+     "What recovery and follow-up may be required?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل يمكن اختيار الجراحة مباشرةً؟",
+      "en": "Can an eye operation be chosen directly?"
+     },
+     "description": {
+      "ar": "لا؛ التشخيص والفحص يحددان ملاءمة أي إجراء.",
+      "en": "No; examination and diagnosis determine procedure suitability."
+     }
+    }
+   ],
+   "note": {
+    "ar": "فقدان البصر المفاجئ أو ألم العين الحاد يتطلب رعاية عاجلة محلياً.",
+    "en": "Sudden vision loss or severe eye pain requires urgent local care."
+   },
+   "sources": [
+    [
+     "National Eye Institute – Eye exam",
+     "https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/get-dilated-eye-exam"
+    ]
+   ],
+   "id": "eye"
+  },
+  "gi": {
+   "group": "medical",
+   "image": "/images/care/atlas-4-1.webp",
+   "title": {
+    "ar": "الجهاز الهضمي والكبد",
+    "en": "Gastroenterology & liver care"
+   },
+   "short": {
+    "ar": "مراجعة متخصصة للهضم والكبد والفحوصات السابقة",
+    "en": "Specialist digestive and liver assessment"
+   },
+   "intro": {
+    "ar": "إذا كنت تبحث عن مراجعة متخصصة لمشكلات الجهاز الهضمي أو الكبد أو نتائج فحوصات سابقة، نساعدك على تنسيق الاستشارة لدى الاختصاص المناسب، واستيضاح الحاجة إلى فحوصات أو مناظير حسب التقييم.",
+    "en": "If you are seeking specialist review of digestive or liver concerns or previous test results, we help coordinate the appropriate consultation and clarify whether further testing or endoscopy is indicated."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "المعدة والأمعاء",
+      "en": "Stomach and intestinal concerns"
+     },
+     "description": {
+      "ar": "استشارة لمراجعة الأعراض والتاريخ الغذائي والصحي والفحوصات السابقة.",
+      "en": "Consultation to review symptoms, health and dietary history, and previous investigations."
+     }
+    },
+    {
+     "title": {
+      "ar": "مراجعة الكبد والقنوات الصفراوية",
+      "en": "Liver and biliary review"
+     },
+     "description": {
+      "ar": "استيضاح القسم المختص لمراجعة تحاليل الكبد أو التصوير وفق الحالة.",
+      "en": "Clarify appropriate specialist review of liver tests or imaging according to the case."
+     }
+    },
+    {
+     "title": {
+      "ar": "استشارات المناظير",
+      "en": "Endoscopy consultation"
+     },
+     "description": {
+      "ar": "مناقشة ضرورة الإجراء والتحضير والتخدير والمخاطر مع الجهة المعالجة قبل الحجز.",
+      "en": "Discuss procedure indication, preparation, sedation and risks with the treating provider before booking."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "تقارير المناظير والخزعات السابقة إن وجدت",
+     "تحاليل الدم وتصوير البطن المتاح",
+     "ملخص الأعراض والأدوية والحالات المزمنة"
+    ],
+    "en": [
+     "Previous endoscopy and biopsy reports if available",
+     "Available blood tests and abdominal imaging",
+     "Symptoms, medications and chronic conditions"
+    ]
+   },
+   "questions": {
+    "ar": [
+     "هل يلزم إجراء منظار أم توجد خيارات أخرى؟",
+     "ما تعليمات التحضير والأدوية؟",
+     "متى تُسلّم نتائج الفحوصات ومن يشرحها؟"
+    ],
+    "en": [
+     "Is endoscopy indicated or are other options available?",
+     "What preparation and medication instructions apply?",
+     "When are results available and who explains them?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل يلزم الصيام لكل فحص؟",
+      "en": "Is fasting needed for every test?"
+     },
+     "description": {
+      "ar": "يعتمد على نوع الفحص، ويتعين اتباع التعليمات الخاصة من الجهة الطبية.",
+      "en": "It depends on the test; follow provider-specific instructions."
+     }
+    }
+   ],
+   "note": {
+    "ar": "النزف، القيء الدموي، الألم الشديد أو تدهور الحالة يتطلب رعاية عاجلة محلياً.",
+    "en": "Bleeding, vomiting blood, severe pain or deterioration requires urgent local care."
+   },
+   "sources": [
+    [
+     "NIDDK – Upper GI endoscopy",
+     "https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy"
+    ]
+   ],
+   "id": "gi"
+  },
+  "aesthetic": {
+   "group": "wellbeing",
+   "image": "/images/care/atlas-6-0.webp",
+   "title": {
+    "ar": "الجراحة التجميلية والترميمية في تايلند",
+    "en": "Plastic & reconstructive surgery in Thailand"
+   },
+   "short": {
+    "ar": "استشارات جراحية مدروسة للوجه والجسم لدى جرّاح مختص",
+    "en": "Informed surgical consultation for face and body"
+   },
+   "intro": {
+    "ar": "يبدأ قرار إجراء الجراحة التجميلية بمناقشة أهدافك الواقعية وصحتك العامة مع جرّاح مؤهل، وليس بعرض تجاري. نساعدك على استكشاف المؤسسات التخصصية في تايلند وطلب مراجعة أولية وتقدير واضح، والتأكد من خطة التعافي والمتابعة قبل السفر.",
+    "en": "Cosmetic surgery decisions start with a qualified surgeon discussing your goals, realistic expectations and health, rather than a package price. We help you explore specialists in Thailand, request review and an estimate, and clarify recovery and follow-up before travel."
+   },
+   "options": [
+    {
+     "title": {
+      "ar": "جراحات الوجه والأنف",
+      "en": "Facial and nasal surgery"
+     },
+     "description": {
+      "ar": "استشارة بشأن الخيارات التجميلية أو الترميمية للأنف والجفون والوجه، وتوضيح حدود النتائج والمخاطر.",
+      "en": "Consultation on cosmetic or reconstructive facial, nasal and eyelid options, including limitations and risks."
+     }
+    },
+    {
+     "title": {
+      "ar": "جراحات الجسم والثدي",
+      "en": "Body and breast surgery"
+     },
+     "description": {
+      "ar": "تقييم فردي للخيارات الجراحية والبدائل، بما في ذلك الحالات بعد تغيّر الوزن أو عمليات سابقة.",
+      "en": "Individual review of surgical options and alternatives, including after weight changes or previous procedures."
+     }
+    },
+    {
+     "title": {
+      "ar": "الجراحة الترميمية",
+      "en": "Reconstructive surgery"
+     },
+     "description": {
+      "ar": "طلب مراجعة التقارير والتاريخ الجراحي مع اختصاصي الترميم لتحديد ما يمكن تقييمه قبل السفر.",
+      "en": "Review of records and surgical history with a reconstructive specialist to clarify what can be assessed before travelling."
+     }
+    },
+    {
+     "title": {
+      "ar": "خطة التعافي والمتابعة",
+      "en": "Recovery and follow-up"
+     },
+     "description": {
+      "ar": "استوضح مكان الجراحة والتخدير والمتابعة ومتى يكون السفر آمناً لحالتك، ومن يتولى الرعاية إذا حدثت مضاعفات.",
+      "en": "Clarify the facility, anaesthesia, follow-up, when travel may be safe for you, and who manages potential complications."
+     }
+    }
+   ],
+   "records": {
+    "ar": [
+     "ملخص التاريخ الصحي والأدوية والحساسيات؛ شارك السجلات عبر قناة خاصة متفق عليها فقط.",
+     "تقارير أي جراحات سابقة في المنطقة المعنية.",
+     "أهدافك وأسئلتك، ومدة الإقامة المتاحة دون الالتزام بحجز مبكر."
+    ],
+    "en": [
+     "Medical history, medicines and allergies; share records only through an agreed private channel.",
+     "Reports of prior relevant procedures.",
+     "Your goals, questions and available length of stay without committing to early bookings."
+    ]
+   },
+   "questions": {
+    "ar": [
+     "ما مؤهلات الجرّاح وخبرته في الإجراء المحدد؟",
+     "ما النتائج الواقعية والمخاطر والبدائل المتاحة؟",
+     "ماذا يشمل التقدير وكيف تُدار المضاعفات والمتابعة وموعد العودة؟"
+    ],
+    "en": [
+     "What are the surgeon’s qualifications and experience with this procedure?",
+     "What results are realistic, and what are the risks and alternatives?",
+     "What is included in the estimate, and how are complications, follow-up and return travel managed?"
+    ]
+   },
+   "faq": [
+    {
+     "title": {
+      "ar": "هل يمكن تحديد السعر قبل تقييم الطبيب؟",
+      "en": "Can costs be confirmed before assessment?"
+     },
+     "description": {
+      "ar": "قد يقدم المختص تقديراً أولياً، لكن التكلفة والخطة تتغير بعد التقييم. اطلب تفاصيل مكتوبة عن التخدير والإقامة والمتابعة.",
+      "en": "A provider may offer a preliminary estimate, but costs and plans can change after assessment. Request written details of anaesthesia, stay and follow-up."
+     }
+    },
+    {
+     "title": {
+      "ar": "هل أستطيع الجمع بين العملية والعطلة؟",
+      "en": "Can surgery be combined with a holiday?"
+     },
+     "description": {
+      "ar": "التعافي ليس عطلة اعتيادية؛ قد يزيد السفر والنشاط المبكر من المخاطر. ناقش توقيت العودة والأنشطة مع الجرّاح.",
+      "en": "Recovery is not an ordinary holiday; early travel and activity can increase risks. Discuss return timing and activities with your surgeon."
+     }
+    }
+   ],
+   "note": {
+    "ar": "أي إجراء جراحي يحمل مخاطر، وقد يزيد السفر بعد الجراحة احتمال الجلطات. لا ترتب العودة قبل تحديد خطة التعافي مع الطبيب.",
+    "en": "Every surgical procedure carries risks, and travel after surgery may increase clot risk. Agree a recovery plan with your clinician before booking return flights."
+   },
+   "sources": [
+    [
+     "CDC – Medical tourism",
+     "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+    ],
+    [
+     "ASPS – Questions to ask your plastic surgeon",
+     "https://www.plasticsurgery.org/patient-safety?sub=Questions+to+ask+your+plastic+surgeon"
+    ]
+   ],
+   "id": "aesthetic"
+  }
+ },
+ "THAI_PROVIDERS": [
+  {
+   "id": "bumrungrad",
+   "kind": "hospital",
+   "city": "Bangkok",
+   "district": {
+    "ar": "سوكومفيت · نانا",
+    "en": "Sukhumvit · Nana"
+   },
+   "name": {
+    "ar": "مستشفى بامرنجراد الدولي",
+    "en": "Bumrungrad International Hospital"
+   },
+   "en": "Bumrungrad International Hospital",
+   "summary": {
+    "ar": "رعاية متعددة التخصصات للمرضى الدوليين تشمل الاستشارات القلبية والجراحة العصبية والتشخيص والتأهيل، مع خدمات تنسيق المرضى.",
+    "en": "International multidisciplinary care, including cardiology, neurosurgery, diagnostics and rehabilitation, with patient coordination services."
+   },
+   "tags": {
+    "ar": [
+     "القلب والأوعية",
+     "الأعصاب والجراحة",
+     "التشخيص والتأهيل"
+    ],
+    "en": [
+     "Cardiovascular",
+     "Neurosurgery",
+     "Diagnostics & rehabilitation"
+    ]
+   },
+   "source": "https://www.bumrungrad.com/en/patient-services/patient-services-overview",
+   "photo": "bumrungrad.jpg",
+   "service": ""
+  },
+  {
+   "id": "bangkok",
+   "kind": "hospital",
+   "city": "Bangkok",
+   "district": {
+    "ar": "سوي سونفيجاي · بانكوك",
+    "en": "Soi Soonvijai · Bangkok"
+   },
+   "name": {
+    "ar": "مجمع مستشفيات بانكوك",
+    "en": "Bangkok Hospital Headquarters"
+   },
+   "en": "Bangkok Hospital Headquarters",
+   "summary": {
+    "ar": "مجمع للرعاية التخصصية يضم مستشفى بانكوك للقلب ومستشفى واتانوسوت للأورام ومستشفى بانكوك الدولي، إلى جانب خدمات التأهيل.",
+    "en": "A specialist hospital campus including Bangkok Heart Hospital, Wattanosoth Cancer Hospital and Bangkok International Hospital, with rehabilitation services."
+   },
+   "tags": {
+    "ar": [
+     "القلب",
+     "الأورام",
+     "رعاية تخصصية وتأهيل"
+    ],
+    "en": [
+     "Cardiology",
+     "Oncology",
+     "Specialist care & rehabilitation"
+    ]
+   },
+   "source": "https://www.bangkokhospital.com/en/bangkok/about-us/our-story",
+   "photo": "bangkok-hospital.jpg",
+   "photoLabel": {
+    "ar": "صورة مستشفى بانكوك الدولي ضمن المجمع",
+    "en": "Photo of Bangkok International Hospital on the campus"
+   },
+   "service": ""
+  },
+  {
+   "id": "samitivej",
+   "kind": "hospital",
+   "city": "Bangkok",
+   "district": {
+    "ar": "سوكومفيت 49 · بانكوك",
+    "en": "Sukhumvit 49 · Bangkok"
+   },
+   "name": {
+    "ar": "مستشفى ساميتيفيج سوكومفيت",
+    "en": "Samitivej Sukhumvit Hospital"
+   },
+   "en": "Samitivej Sukhumvit Hospital",
+   "summary": {
+    "ar": "رعاية صحية متعددة التخصصات، ومنها خدمات صحة المرأة والتوليد وتقييم العائلة والأطفال عبر الأقسام المعنية.",
+    "en": "Multidisciplinary care, including women’s health, maternity and relevant family and paediatric services."
+   },
+   "tags": {
+    "ar": [
+     "صحة المرأة",
+     "الأم والطفل",
+     "استشارات تخصصية"
+    ],
+    "en": [
+     "Women’s health",
+     "Maternity & children",
+     "Specialist consultations"
+    ]
+   },
+   "source": "https://www.samitivejhospitals.com/en/our-centers/women-s-health-center",
+   "service": ""
+  },
+  {
+   "id": "medpark",
+   "kind": "hospital",
+   "city": "Bangkok",
+   "district": {
+    "ar": "شارع راما الرابع · بانكوك",
+    "en": "Rama IV · Bangkok"
+   },
+   "name": {
+    "ar": "مستشفى ميدبارك",
+    "en": "MedPark Hospital"
+   },
+   "en": "MedPark Hospital",
+   "summary": {
+    "ar": "مستشفى متعدد التخصصات يوفّر الفحوصات الوقائية وتقييم عوامل الخطورة والإحالة إلى الاختصاص المناسب عند الحاجة.",
+    "en": "Multidisciplinary hospital offering preventive screening, risk assessment and referral to relevant specialist services."
+   },
+   "tags": {
+    "ar": [
+     "الفحوصات الطبية",
+     "الوقاية",
+     "المراجعات التخصصية"
+    ],
+    "en": [
+     "Health screening",
+     "Prevention",
+     "Specialist reviews"
+    ]
+   },
+   "source": "https://www.medparkhospital.com/en-US/center-and-specialty/health-screening-center",
+   "service": ""
+  },
+  {
+   "id": "vejthani",
+   "kind": "hospital",
+   "city": "Bangkok",
+   "district": {
+    "ar": "بانغ كابي · بانكوك",
+    "en": "Bang Kapi · Bangkok"
+   },
+   "name": {
+    "ar": "مستشفى فيجثاني الدولي",
+    "en": "Vejthani International Hospital"
+   },
+   "en": "Vejthani International Hospital",
+   "summary": {
+    "ar": "يضم مراكز متخصصة للعظام والمفاصل والعمود الفقري، مع تقييم جراحي وغير جراحي وتأهيل حسب الحالة.",
+    "en": "Specialist orthopaedic, joint and spine care, including surgical and non-surgical assessment and rehabilitation."
+   },
+   "tags": {
+    "ar": [
+     "العظام والمفاصل",
+     "العمود الفقري",
+     "التأهيل"
+    ],
+    "en": [
+     "Orthopaedics",
+     "Spine",
+     "Rehabilitation"
+    ]
+   },
+   "source": "https://www.vejthani.com/medical-service/center-clinics/orthopedics-center/",
+   "service": "ortho"
+  },
+  {
+   "id": "bnh",
+   "kind": "hospital",
+   "city": "Bangkok",
+   "district": {
+    "ar": "سيلوم · بانكوك",
+    "en": "Silom · Bangkok"
+   },
+   "name": {
+    "ar": "مستشفى BNH",
+    "en": "BNH Hospital"
+   },
+   "en": "BNH Hospital",
+   "summary": {
+    "ar": "تخصصات تشمل العمود الفقري وصحة المرأة وأمراض الجهاز الهضمي والتصوير التشخيصي.",
+    "en": "Specialties include spine care, women’s health, digestive care and diagnostic imaging."
+   },
+   "tags": {
+    "ar": [
+     "العمود الفقري",
+     "صحة المرأة",
+     "الجهاز الهضمي"
+    ],
+    "en": [
+     "Spine",
+     "Women’s health",
+     "Digestive care"
+    ]
+   },
+   "source": "https://www.bnhhospital.com/medical-services-centers",
+   "service": ""
+  },
+  {
+   "id": "phuket",
+   "kind": "hospital",
+   "city": "Phuket",
+   "district": {
+    "ar": "بوكيت · جنوب تايلند",
+    "en": "Phuket · Southern Thailand"
+   },
+   "name": {
+    "ar": "مستشفى بانكوك بوكيت",
+    "en": "Bangkok Hospital Phuket"
+   },
+   "en": "Bangkok Hospital Phuket",
+   "summary": {
+    "ar": "خيار إضافي خارج العاصمة يضم أقساماً تخصصية وخدمات للمرضى الدوليين. تُنسّق الزيارة وفق الحالة والتوفر.",
+    "en": "An additional option outside the capital with specialist departments and international patient services, subject to review and availability."
+   },
+   "tags": {
+    "ar": [
+     "تخصصات متعددة",
+     "المرضى الدوليون",
+     "الفحوصات"
+    ],
+    "en": [
+     "Multidisciplinary care",
+     "International patients",
+     "Screening"
+    ]
+   },
+   "source": "https://www.bangkokhospital.com/en/phuket/visit/facilities-bpk",
+   "service": ""
+  },
+  {
+   "id": "yanhee",
+   "kind": "aesthetic",
+   "city": "Bangkok",
+   "district": {
+    "ar": "بانغ بلات · بانكوك",
+    "en": "Bang Phlat · Bangkok"
+   },
+   "name": {
+    "ar": "مستشفى يانهي الدولي",
+    "en": "Yanhee International Hospital"
+   },
+   "en": "Yanhee International Hospital",
+   "summary": {
+    "ar": "مستشفى يقدم الجراحة التجميلية والترميمية، وخدمات الجلدية والتجميل والأسنان ضمن نطاق خدماته الصحية.",
+    "en": "A hospital offering cosmetic and reconstructive surgery, skin and beauty services and dental care."
+   },
+   "tags": {
+    "ar": [
+     "جراحة تجميلية",
+     "ترميم",
+     "الجلدية والأسنان"
+    ],
+    "en": [
+     "Plastic surgery",
+     "Reconstruction",
+     "Skin & dentistry"
+    ]
+   },
+   "source": "https://www.yanhee.net/about-us/",
+   "service": "aesthetic"
+  },
+  {
+   "id": "masterpiece",
+   "kind": "aesthetic",
+   "city": "Bangkok",
+   "district": {
+    "ar": "دوسيت · بانكوك",
+    "en": "Dusit · Bangkok"
+   },
+   "name": {
+    "ar": "مستشفى ماستربيس",
+    "en": "Masterpiece Hospital"
+   },
+   "en": "Masterpiece Hospital",
+   "summary": {
+    "ar": "يركّز على الاستشارات الجراحية للوجه والأنف والجسم وزراعة الشعر، ضمن خدمات التجميل المنشورة رسمياً.",
+    "en": "Focuses on consultations for face, nose and body surgery and hair transplantation, as listed by the hospital."
+   },
+   "tags": {
+    "ar": [
+     "الوجه والأنف",
+     "الجسم",
+     "زراعة الشعر"
+    ],
+    "en": [
+     "Face & nose",
+     "Body surgery",
+     "Hair transplantation"
+    ]
+   },
+   "source": "https://www.masterpiecehospital.com/en/",
+   "service": "aesthetic"
+  },
+  {
+   "id": "kamol",
+   "kind": "aesthetic",
+   "city": "Bangkok",
+   "district": {
+    "ar": "بانكوك · مستشفى تخصصي",
+    "en": "Bangkok · Specialty hospital"
+   },
+   "name": {
+    "ar": "مستشفى كامول للتجميل",
+    "en": "Kamol Cosmetic Hospital"
+   },
+   "en": "Kamol Cosmetic Hospital",
+   "summary": {
+    "ar": "مستشفى تخصصي يضم خدمات جراحات الوجه والجسم والثدي، وتقييم الخيارات الجراحية الفردية.",
+    "en": "A specialty hospital offering facial, body and breast surgery and assessment of individual surgical options."
+   },
+   "tags": {
+    "ar": [
+     "جراحة الوجه",
+     "جراحة الجسم",
+     "استشارة جراحية"
+    ],
+    "en": [
+     "Facial surgery",
+     "Body surgery",
+     "Surgical consultation"
+    ]
+   },
+   "source": "https://kamolhospital.com/?lang=en",
+   "service": "aesthetic"
+  },
+  {
+   "id": "bkkplastic",
+   "kind": "aesthetic",
+   "city": "Bangkok",
+   "district": {
+    "ar": "مجمع مستشفيات بانكوك",
+    "en": "Bangkok Hospital campus"
+   },
+   "name": {
+    "ar": "مركز بانكوك للجراحة التجميلية والترميمية",
+    "en": "Bangkok Plastic Surgery & Reconstruction Center"
+   },
+   "en": "Bangkok Plastic Surgery & Reconstruction Center",
+   "summary": {
+    "ar": "مركز ضمن مستشفى بانكوك يقدم استشارات تجميل الوجه والجسم وجراحات الترميم، ومناقشة الخيارات والمخاطر.",
+    "en": "A Bangkok Hospital centre offering facial and body cosmetic consultations and reconstruction, including discussion of options and risks."
+   },
+   "tags": {
+    "ar": [
+     "تجميل الوجه",
+     "الترميم",
+     "تقييم جراحي"
+    ],
+    "en": [
+     "Facial aesthetics",
+     "Reconstruction",
+     "Surgical assessment"
+    ]
+   },
+   "source": "https://www.bangkokhospital.com/en/bangkok/center-clinic/surgery/bangkok-plastic-surgery-and-reconstruction-center/overview?goto=centerContact",
+   "service": "aesthetic"
+  },
+  {
+   "id": "bnhbeauty",
+   "kind": "aesthetic",
+   "city": "Bangkok",
+   "district": {
+    "ar": "مستشفى BNH · سيلوم",
+    "en": "BNH Hospital · Silom"
+   },
+   "name": {
+    "ar": "مركز الجلدية والتجميل BNH",
+    "en": "BNH Dermatology & Beauty Centre"
+   },
+   "en": "BNH Dermatology & Beauty Centre",
+   "summary": {
+    "ar": "خيار لطلب استشارة اختصاصية في الجلد وصحة البشرة والتجميل الطبي ضمن مستشفى BNH.",
+    "en": "An option for specialist skin health and medical aesthetics consultations within BNH Hospital."
+   },
+   "tags": {
+    "ar": [
+     "صحة الجلد",
+     "تقييم البشرة",
+     "تجميل طبي"
+    ],
+    "en": [
+     "Dermatology",
+     "Skin assessment",
+     "Medical aesthetics"
+    ]
+   },
+   "source": "https://www.bnhhospital.com/medical-services-centers",
+   "service": "derma"
+  },
+  {
+   "id": "bidc",
+   "kind": "aesthetic",
+   "city": "Bangkok",
+   "district": {
+    "ar": "بانكوك · مركز أسنان",
+    "en": "Bangkok · Dental centre"
+   },
+   "name": {
+    "ar": "مركز بانكوك الدولي للأسنان",
+    "en": "Bangkok International Dental Center (BIDC)"
+   },
+   "en": "Bangkok International Dental Center (BIDC)",
+   "summary": {
+    "ar": "مركز أسنان يقدم طب الأسنان التجميلي والترميمي، وتقييم زراعة الأسنان وتصميم الابتسامة وفق الحالة.",
+    "en": "A dental centre offering cosmetic and restorative dentistry, assessment for implants and smile design."
+   },
+   "tags": {
+    "ar": [
+     "تجميل الأسنان",
+     "زراعة الأسنان",
+     "ترميم الأسنان"
+    ],
+    "en": [
+     "Cosmetic dentistry",
+     "Implants",
+     "Restorative dentistry"
+    ]
+   },
+   "source": "https://bangkokdentalcenter.com/dental-services/",
+   "service": "dental"
+  },
+  {
+   "id": "bdmswellness",
+   "kind": "wellness",
+   "city": "Bangkok",
+   "district": {
+    "ar": "وايرلس رود · بانكوك",
+    "en": "Wireless Road · Bangkok"
+   },
+   "name": {
+    "ar": "عيادة BDMS للصحة والعافية",
+    "en": "BDMS Wellness Clinic"
+   },
+   "en": "BDMS Wellness Clinic",
+   "summary": {
+    "ar": "تقييم وقائي وصحي مع الطبيب يشمل مراجعة التاريخ الصحي وعوامل الخطورة ونمط الحياة واختيار الفحوصات المناسبة.",
+    "en": "Physician-led preventive health assessment, including history, risk and lifestyle review and appropriate screening."
+   },
+   "tags": {
+    "ar": [
+     "طب وقائي",
+     "فحوصات صحية",
+     "صحة طويلة الأمد"
+    ],
+    "en": [
+     "Prevention",
+     "Health screening",
+     "Long-term health"
+    ]
+   },
+   "source": "https://www.bdmswellness.com/en/clinics/prevention-and-wellness-clinic",
+   "service": "wellness"
+  },
+  {
+   "id": "vitallife",
+   "kind": "wellness",
+   "city": "Bangkok",
+   "district": {
+    "ar": "سوكومفيت 1 · بانكوك",
+    "en": "Sukhumvit 1 · Bangkok"
+   },
+   "name": {
+    "ar": "مركز VitalLife العلمي للعافية",
+    "en": "VitalLife Scientific Wellness Center"
+   },
+   "en": "VitalLife Scientific Wellness Center",
+   "summary": {
+    "ar": "مركز مرتبط ببامرنجراد يوفّر استشارات الطب الوقائي والتقييمات الصحية الفردية. تُناقش ملاءمة أي فحوصات أو تدخلات مع الطبيب.",
+    "en": "A Bumrungrad-affiliated centre offering preventive consultations and individual health assessments; discuss suitability of tests and interventions with a clinician."
+   },
+   "tags": {
+    "ar": [
+     "الطب الوقائي",
+     "التقييم الصحي",
+     "العافية"
+    ],
+    "en": [
+     "Preventive medicine",
+     "Health assessment",
+     "Wellness"
+    ]
+   },
+   "source": "https://www.bumrungrad.com/en/centers/vitallife-scientific-wellness-center-bangkok-thailand",
+   "service": "wellness"
+  }
+ ],
+ "countryData": [
+  {
+   "key": "TH",
+   "flag": "🇹🇭",
+   "name": {
+    "en": "Thailand",
+    "ar": "تايلند"
+   },
+   "city": {
+    "en": "Bangkok",
+    "ar": "بانكوك"
+   },
+   "tag": {
+    "en": "Primary destination",
+    "ar": "وجهتنا الرئيسية"
+   },
+   "desc": {
+    "en": "Our Bangkok presence supports local provider communication, enquiry follow-up, appointments and patient and family needs, subject to availability and agreement.",
+    "ar": "حضورنا في بانكوك يتيح لفريقنا متابعة الاستفسارات والتواصل مع الجهات الصحية محلياً، وتنسيق المواعيد واحتياجات المريض وعائلته حسب التوفر والاتفاق."
+   },
+   "list": [
+    {
+     "en": "Comprehensive checks and specialist reviews",
+     "ar": "فحوصات شاملة وتقييمات تخصصية"
+    },
+    {
+     "en": "Bariatric, metabolic, cardiac and orthopaedic care",
+     "ar": "جراحة السمنة والأيض والقلب والعظام"
+    },
+    {
+     "en": "Appointments, interpretation and travel arrangements as needed",
+     "ar": "ترتيب المواعيد والترجمة والإقامة وفق الحاجة"
+    }
+   ]
+  },
+  {
+   "key": "MY",
+   "flag": "🇲🇾",
+   "name": {
+    "en": "Malaysia",
+    "ar": "ماليزيا"
+   },
+   "city": {
+    "en": "Kuala Lumpur",
+    "ar": "كوالالمبور"
+   },
+   "tag": {
+    "en": "Built on our healthcare experience",
+    "ar": "امتداد لخبرتنا في الرعاية الصحية"
+   },
+   "desc": {
+    "en": "Our founder’s more than a decade in healthcare and wellness, including operating and expanding centres in Malaysia, supports our understanding of its healthcare sector and coordination of consultation and care.",
+    "ar": "أكثر من عقد من خبرة المؤسس في الصحة والعافية، بما فيها إدارة وتوسيع مراكز في ماليزيا، يدعم معرفتنا بالقطاع الصحي هناك وتنسيق خيارات الاستشارة والرعاية."
+   },
+   "list": [
+    {
+     "en": "Bariatric and gastrointestinal care",
+     "ar": "جراحة السمنة والجهاز الهضمي"
+    },
+    {
+     "en": "Chronic conditions and check-ups",
+     "ar": "الأمراض المزمنة والفحوصات"
+    },
+    {
+     "en": "Medical review and follow-up",
+     "ar": "رأي طبي ومتابعة"
+    }
+   ]
+  },
+  {
+   "key": "DE",
+   "flag": "🇩🇪",
+   "name": {
+    "en": "Germany",
+    "ar": "ألمانيا"
+   },
+   "city": {
+    "en": "Düsseldorf",
+    "ar": "دوسلدورف"
+   },
+   "tag": {
+    "en": "Specialist second opinion",
+    "ar": "رأي طبي متخصص"
+   },
+   "desc": {
+    "en": "We draw on professional relationships and previous medical education experience in Germany to coordinate second-opinion and specialist-review enquiries, subject to provider availability.",
+    "ar": "نستفيد من علاقاتنا المهنية وخبرتنا السابقة في برامج التدريب الطبي في ألمانيا لتنسيق طلبات الرأي الطبي الثاني والمراجعات التخصصية، وفق توفر الجهات المعنية."
+   },
+   "list": [
+    {
+     "en": "Second opinions",
+     "ar": "الرأي الطبي الثاني"
+    },
+    {
+     "en": "Specialist review of complex cases",
+     "ar": "مراجعة الحالات المعقدة حسب الاختصاص"
+    },
+    {
+     "en": "Records checklist before travel",
+     "ar": "تحديد التقارير المطلوبة قبل السفر"
+    }
+   ]
+  }
+ ],
+ "services": [
+  [
+   "bariatric",
+   "＋",
+   {
+    "en": "Bariatric & metabolic surgery",
+    "ar": "جراحة السمنة والأيض"
+   },
+   {
+    "en": "Bariatric consultations and post-operative review",
+    "ar": "جراحات السمنة ومراجعة ما بعد العمليات"
+   }
+  ],
+  [
+   "diabetes",
+   "＋",
+   {
+    "en": "Diabetes, metabolic health & chronic care",
+    "ar": "السكري والصحة الأيضية والأمراض المزمنة"
+   },
+   {
+    "en": "Specialist review of diabetes and metabolic risk",
+    "ar": "مراجعة متخصصة للسكري وعوامل الخطر الأيضية"
+   }
+  ],
+  [
+   "ivf",
+   "＋",
+   {
+    "en": "Fertility, IVF & women’s health",
+    "ar": "الخصوبة وأطفال الأنابيب وصحة المرأة"
+   },
+   {
+    "en": "Confidential fertility and reproductive health consultation",
+    "ar": "تنسيق استشارات الخصوبة والصحة الإنجابية بخصوصية"
+   }
+  ],
+  [
+   "heart",
+   "＋",
+   {
+    "en": "Heart & vascular care",
+    "ar": "القلب والأوعية الدموية"
+   },
+   {
+    "en": "Cardiovascular assessment and specialist review",
+    "ar": "تقييم القلب والأوعية ومراجعة الخيارات التخصصية"
+   }
+  ],
+  [
+   "cancer",
+   "＋",
+   {
+    "en": "Oncology & second opinion",
+    "ar": "الأورام والرأي الطبي الثاني"
+   },
+   {
+    "en": "Structured case and proposed care-plan review",
+    "ar": "مراجعة منظمة للملف والخطة المقترحة"
+   }
+  ],
+  [
+   "ortho",
+   "＋",
+   {
+    "en": "Orthopaedics, spine & rehabilitation",
+    "ar": "العظام والعمود الفقري والتأهيل"
+   },
+   {
+    "en": "Mobility assessment, surgery review and rehabilitation",
+    "ar": "التقييم الحركي ومراجعة الجراحة وخيارات التأهيل"
+   }
+  ],
+  [
+   "check",
+   "＋",
+   {
+    "en": "Comprehensive health assessment & prevention",
+    "ar": "الفحوصات الطبية الشاملة والوقاية"
+   },
+   {
+    "en": "Health assessment informed by age and medical history",
+    "ar": "تقييم صحي يتناسب مع العمر والتاريخ المرضي"
+   }
+  ],
+  [
+   "wellness",
+   "＋",
+   {
+    "en": "Wellness, healthspan & longevity",
+    "ar": "الصحة والعافية وطول العمر الصحي"
+   },
+   {
+    "en": "Prevention, metabolic health, sleep, movement and quality of life",
+    "ar": "الوقاية والصحة الأيضية والنوم والحركة وجودة الحياة"
+   }
+  ],
+  [
+   "other",
+   "＋",
+   {
+    "en": "Second opinion & other specialties",
+    "ar": "الرأي الطبي الثاني والتخصصات الأخرى"
+   },
+   {
+    "en": "Coordinate an additional opinion when you need clarity",
+    "ar": "تنسيق مراجعة مستقلة عندما تحتاج مزيداً من الوضوح"
+   }
+  ],
+  [
+   "neuro",
+   "＋",
+   {
+    "en": "Neurology & nervous system",
+    "ar": "الأعصاب والدماغ والجهاز العصبي"
+   },
+   {
+    "en": "Neurological consultation and record review",
+    "ar": "استشارة عصبية ومراجعة التقارير والتصوير"
+   }
+  ],
+  [
+   "urology",
+   "＋",
+   {
+    "en": "Kidney, urology & men’s health",
+    "ar": "الكلى والمسالك البولية وصحة الرجل"
+   },
+   {
+    "en": "Coordinate kidney and urological specialist review",
+    "ar": "تنسيق المراجعة التخصصية للكلى والمسالك"
+   }
+  ],
+  [
+   "derma",
+   "＋",
+   {
+    "en": "Dermatology, skin health & medical aesthetics",
+    "ar": "الجلدية وصحة البشرة والتجميل الطبي"
+   },
+   {
+    "en": "Skin, hair and clinician-supervised aesthetic consultations",
+    "ar": "تقييم الجلد والشعر وخيارات التجميل بإشراف طبي"
+   }
+  ],
+  [
+   "dental",
+   "＋",
+   {
+    "en": "Dentistry & oral health",
+    "ar": "طب الأسنان وصحة الفم"
+   },
+   {
+    "en": "Dental consultation and restorative options",
+    "ar": "فحص الأسنان ومراجعة الخيارات الترميمية"
+   }
+  ],
+  [
+   "eye",
+   "＋",
+   {
+    "en": "Eye care & vision",
+    "ar": "طب العيون وصحة البصر"
+   },
+   {
+    "en": "Vision assessment and ophthalmology review",
+    "ar": "الفحص البصري والتقييم التخصصي للعين"
+   }
+  ],
+  [
+   "gi",
+   "＋",
+   {
+    "en": "Gastroenterology & liver care",
+    "ar": "الجهاز الهضمي والكبد"
+   },
+   {
+    "en": "Specialist digestive and liver assessment",
+    "ar": "مراجعة متخصصة للهضم والكبد والفحوصات السابقة"
+   }
+  ],
+  [
+   "aesthetic",
+   "＋",
+   {
+    "en": "Plastic & reconstructive surgery in Thailand",
+    "ar": "الجراحة التجميلية والترميمية في تايلند"
+   },
+   {
+    "en": "Informed surgical consultation for face and body",
+    "ar": "استشارات جراحية مدروسة للوجه والجسم لدى جرّاح مختص"
+   }
+  ]
+ ],
+ "categories": [
+  [
+   "all",
+   {
+    "en": "All specialties",
+    "ar": "جميع الاختصاصات"
+   }
+  ],
+  [
+   "medical",
+   {
+    "en": "Specialist care",
+    "ar": "العلاج التخصصي"
+   }
+  ],
+  [
+   "family",
+   {
+    "en": "Women & family",
+    "ar": "المرأة والأسرة"
+   }
+  ],
+  [
+   "wellbeing",
+   {
+    "en": "Screening & wellness",
+    "ar": "الفحوصات والعافية"
+   }
+  ]
+ ],
+ "purposeChoices": [
+  [
+   "first",
+   {
+    "en": "Initial consultation",
+    "ar": "استشارة أولية"
+   }
+  ],
+  [
+   "second",
+   {
+    "en": "Second opinion",
+    "ar": "رأي طبي ثانٍ"
+   }
+  ],
+  [
+   "estimate",
+   {
+    "en": "Treatment cost estimate",
+    "ar": "تقدير تكلفة العلاج"
+   }
+  ],
+  [
+   "visit",
+   {
+    "en": "Arrange a medical visit",
+    "ar": "ترتيب زيارة علاجية"
+   }
+  ]
+ ],
+ "travelChoices": [
+  [
+   "soon",
+   {
+    "en": "As soon as appropriate",
+    "ar": "في أقرب وقت مناسب"
+   }
+  ],
+  [
+   "month",
+   {
+    "en": "Within a month",
+    "ar": "خلال شهر"
+   }
+  ],
+  [
+   "three",
+   {
+    "en": "Within three months",
+    "ar": "خلال 3 أشهر"
+   }
+  ],
+  [
+   "unsure",
+   {
+    "en": "Not decided yet",
+    "ar": "لم أحدد بعد"
+   }
+  ]
+ ],
+ "companionChoices": [
+  [
+   "yes",
+   {
+    "en": "With a companion or family",
+    "ar": "مع مرافق أو أفراد العائلة"
+   }
+  ],
+  [
+   "no",
+   {
+    "en": "Travelling alone",
+    "ar": "أسافر بمفردي"
+   }
+  ],
+  [
+   "unsure",
+   {
+    "en": "Not decided yet",
+    "ar": "لم أحدد بعد"
+   }
+  ]
+ ],
+ "supportChoices": [
+  [
+   "translation",
+   {
+    "en": "Arabic interpretation",
+    "ar": "طلب مترجم عربي"
+   }
+  ],
+  [
+   "hotel",
+   {
+    "en": "Accommodation coordination",
+    "ar": "تنسيق الإقامة"
+   }
+  ],
+  [
+   "transport",
+   {
+    "en": "Transport coordination",
+    "ar": "تنسيق التنقلات"
+   }
+  ],
+  [
+   "accompany",
+   {
+    "en": "Companion and family arrangements",
+    "ar": "احتياجات المرافق والعائلة"
+   }
+  ],
+  [
+   "followup",
+   {
+    "en": "Follow-up coordination after return",
+    "ar": "تنسيق المتابعة بعد العودة"
+   }
+  ]
+ ],
+ "planStages": [
+  {
+   "en": "Destination & specialty",
+   "ar": "وجهتك واختصاصك"
+  },
+  {
+   "en": "Visit objective",
+   "ar": "هدف الزيارة"
+  },
+  {
+   "en": "Travel support",
+   "ar": "احتياجات الرحلة"
+  }
+ ],
+ "doctors": [
+  {
+   "photo": "portrait-mustafa.jpg",
+   "name": {
+    "en": "Dr. Mustafa Mohammed Taher Al-Khafaji",
+    "ar": "د. مصطفى محمد طاهر الخفاجي"
+   },
+   "title": {
+    "en": "Upper gastrointestinal & bariatric surgery",
+    "ar": "اختصاص جراحة الجهاز الهضمي العلوي وجراحات السمنة والأيض"
+   },
+   "location": {
+    "en": "Malaysia · Kuala Lumpur",
+    "ar": "ماليزيا · كوالالمبور"
+   },
+   "experience": {
+    "en": "Practises at CENGILD in Kuala Lumpur, with expertise in bariatric and upper gastrointestinal consultations and post-operative review.",
+    "ar": "يمارس اختصاصه في مركز CENGILD الطبي في كوالالمبور، وتشمل خبرته الاستشارات المتعلقة بجراحات السمنة والجهاز الهضمي العلوي ومراجعة الحالات بعد العمليات."
+   },
+   "role": {
+    "en": "Supports preparation for surgical consultations, including identifying relevant records and questions for discussion with a specialist.",
+    "ar": "يدعم تحضير المريض للاستشارة الجراحية، وتحديد التقارير والأسئلة التي تُعرض على الاختصاصي قبل مناقشة الخيارات العلاجية."
+   }
+  },
+  {
+   "photo": "portrait-mohammed.jpg",
+   "name": {
+    "en": "Dr. Mohammed Abdul Jabbar Abdalqader",
+    "ar": "د. محمد عبد الجبار عبد القادر"
+   },
+   "title": {
+    "en": "Community Medicine & Public Health | Academic expertise",
+    "ar": "طب المجتمع والصحة العامة | خبرة أكاديمية"
+   },
+   "location": {
+    "en": "Malaysia · University of Cyberjaya",
+    "ar": "ماليزيا · جامعة سايبرجايا"
+   },
+   "experience": {
+    "en": "Heads Community Medicine at the University of Cyberjaya in Malaysia, combining public health academic expertise with an understanding of patient and family needs in prevention and chronic conditions.",
+    "ar": "يرأس قسم طب المجتمع في جامعة سايبرجايا في ماليزيا. يجمع بين الخبرة الأكاديمية في الصحة العامة وفهم احتياجات المرضى والعائلات في الوقاية والأمراض المزمنة."
+   },
+   "role": {
+    "en": "Supports organisation of health information for specialist review and clarity of follow-up with the treating clinician.",
+    "ar": "يسهم في تنظيم المعلومات الصحية اللازمة للمراجعة وتعزيز وضوح المتابعة بالتنسيق مع الطبيب المعالج."
+   }
+  },
+  {
+   "photo": "portrait-azhar.jpg",
+   "name": {
+    "en": "Dr. Azhar Abdulkaddum Al-Adhub",
+    "ar": "د. أزهار عبد الكاظم العضب"
+   },
+   "title": {
+    "en": "Obstetrics, Gynaecology & Women’s Health",
+    "ar": "اختصاص النسائية والتوليد وصحة المرأة"
+   },
+   "location": {
+    "en": "Iraq",
+    "ar": "العراق"
+   },
+   "experience": {
+    "en": "Co-founder of Al-Hadarat Hospital and owner of Royal Clinics in Iraq, combining clinical women’s health expertise with healthcare institution experience.",
+    "ar": "شريكة مؤسسة لمستشفى الحضارات وصاحبة عيادات Royal Clinics في العراق، وتجمع بين الخبرة السريرية في صحة المرأة والخبرة في العمل المؤسسي الصحي."
+   },
+   "role": {
+    "en": "Supports women and families preparing for women’s health, fertility and IVF consultations and identifying information requested by medical providers.",
+    "ar": "تدعم المرأة والعائلة في التحضير لاستشارات صحة المرأة والخصوبة وأطفال الأنابيب، وتحديد المعلومات التي تحتاجها الجهة الطبية المختصة."
+   }
+  },
+  {
+   "photo": "portrait-khidr.jpg",
+   "name": {
+    "en": "Dr. Khidr Al-Saadawi",
+    "ar": "د. خضر السعداوي"
+   },
+   "title": {
+    "en": "Specialist review & second-opinion coordination in Germany",
+    "ar": "تنسيق المراجعات الطبية والرأي الطبي الثاني في ألمانيا"
+   },
+   "location": {
+    "en": "Germany",
+    "ar": "ألمانيا"
+   },
+   "experience": {
+    "en": "Supports professional coordination of specialist-review enquiries in Germany and clarification of second-opinion requirements.",
+    "ar": "يدعم التنسيق المهني لاستكشاف إمكانية مراجعة الحالات لدى الاختصاصيين في ألمانيا، وتحديد المتطلبات اللازمة لطلب الرأي الطبي الثاني."
+   },
+   "role": {
+    "en": "Helps organise patient and local-clinician questions and records for review, clarifying what may be discussed before travel.",
+    "ar": "يساعد في تنظيم أسئلة المريض وطبيبه المحلي ومتطلبات الملف قبل طلب المراجعة، لتوضيح ما يمكن بحثه قبل السفر."
+   }
+  }
+ ],
+ "ops": [
+  {
+   "photo": "portrait-ahmed.jpg",
+   "name": {
+    "en": "Ahmed Mugdad",
+    "ar": "أحمد مقداد"
+   },
+   "title": {
+    "en": "International Patient Services & Family Outreach Lead",
+    "ar": "مسؤول تطوير خدمات المرضى الدوليين والتواصل مع العائلات"
+   },
+   "focus": {
+    "en": "Patient enquiries & family follow-up",
+    "ar": "استقبال الاستفسارات ومتابعة العائلات"
+   },
+   "experience": {
+    "en": "Previously led a healthcare sales team in Kuala Lumpur. Handles international patient enquiries, identifies practical needs, directs requests to relevant care coordinators and follows up with families.",
+    "ar": "يمتلك خبرة في قيادة فرق المبيعات الصحية في كوالالمبور. يتولى استقبال طلبات المرضى الدوليين وفهم احتياجاتهم العملية وتوجيه الاستفسارات إلى منسقي الرعاية المعنيين، ومتابعة التواصل مع العائلات."
+   }
+  },
+  {
+   "photo": "portrait-abdallah.jpg",
+   "name": {
+    "en": "Abdallah Alshami",
+    "ar": "عبد الله الشامي"
+   },
+   "title": {
+    "en": "Healthcare Communications & Physician Relations Lead",
+    "ar": "مسؤول تطوير التواصل الصحي والعلاقات المهنية مع الأطباء"
+   },
+   "focus": {
+    "en": "Arabic-market engagement",
+    "ar": "التواصل مع الأسواق العربية"
+   },
+   "experience": {
+    "en": "Develops Arabic- and English-language healthcare communications, campaigns introducing Southeast Asian care options and professional relationships with referring clinicians in the Middle East.",
+    "ar": "يتولى تطوير التواصل الصحي بالعربية والإنجليزية، وإعداد حملات للتعريف بخيارات الرعاية في جنوب شرق آسيا، وتطوير العلاقات المهنية مع الأطباء المحيلين في الشرق الأوسط."
+   }
+  },
+  {
+   "photo": "portrait-issa.jpg",
+   "name": {
+    "en": "Issa Saad",
+    "ar": "عيسى سعد"
+   },
+   "title": {
+    "en": "Digital Health Education & Media Production Lead",
+    "ar": "مسؤول الإنتاج الإعلامي والتثقيف الصحي الرقمي"
+   },
+   "focus": {
+    "en": "Medical video content",
+    "ar": "المحتوى الطبي المرئي"
+   },
+   "experience": {
+    "en": "Oversees visual and educational content production and social channels, working with clinicians to turn common patient questions into clear content for consultation preparation.",
+    "ar": "يشرف على إنتاج المحتوى المرئي والتوعوي وإدارة قنوات التواصل، ويعمل مع الأطباء على تحويل الأسئلة المتكررة لدى المرضى إلى محتوى واضح يساعد العائلة على التحضير للاستشارة."
+   }
+  },
+  {
+   "photo": "portrait-aya.jpg",
+   "name": {
+    "en": "Aya Alsawaf",
+    "ar": "آية الصواف"
+   },
+   "title": {
+    "en": "Healthcare Communication & Visual Information Specialist",
+    "ar": "اختصاصية تصميم التواصل الصحي والمعلومات البصرية"
+   },
+   "focus": {
+    "en": "Patient guides & visual education",
+    "ar": "أدلة المريض والتثقيف البصري"
+   },
+   "experience": {
+    "en": "Draws on pharmacy studies at Damascus University to develop Arabic patient guides and visual healthcare information that help families understand steps and requirements.",
+    "ar": "توظف خلفيتها الدراسية في الصيدلة بجامعة دمشق في تطوير أدلة المريض العربية والتصميم البصري للمعلومات الصحية، بما يسهّل على العائلة فهم الخطوات والمتطلبات."
+   }
+  },
+  {
+   "photo": "portrait-abdi.jpg",
+   "name": {
+    "en": "Abdiwahab Adam Osman",
+    "ar": "عبدي وهاب آدم عثمان"
+   },
+   "title": {
+    "en": "Digital Solutions, AI & Patient Experience Lead",
+    "ar": "مسؤول تطوير الحلول الرقمية والذكاء الاصطناعي وتجربة المريض"
+   },
+   "focus": {
+    "en": "Digital patient experience",
+    "ar": "تطوير تجربة المريض الرقمية"
+   },
+   "experience": {
+    "en": "Develops web applications, digital solutions and AI tools to support access to healthcare information. His previous experience includes improving online visibility for over 200 clinics and centres, according to the team profile.",
+    "ar": "يطوّر تطبيقات الويب والحلول الرقمية وأدوات الذكاء الاصطناعي لدعم الوصول إلى المعلومات الصحية. تشمل خبرته السابقة تحسين الظهور الرقمي لأكثر من 200 عيادة ومركز صحي، وفق الملف التعريفي للفريق."
+   }
+  }
+ ],
+ "journey": [
+  [
+   {
+    "en": "Start with our team",
+    "ar": "ابدأ بالتواصل مع فريقنا"
+   },
+   {
+    "en": "Choose a specialty and destination; make an initial enquiry without sensitive records.",
+    "ar": "اختَر التخصص والوجهة، وأرسل طلب تواصل أولي من دون بيانات طبية حساسة."
+   }
+  ],
+  [
+   {
+    "en": "Request a medical review before travel",
+    "ar": "طلب مراجعة طبية قبل السفر"
+   },
+   {
+    "en": "With consent, we arrange private record transfer and a specialist review.",
+    "ar": "نرتب طريقة خاصة لمشاركة التقارير بعد موافقتك، ونطلب رأي الجهة الطبية المختصة."
+   }
+  ],
+  [
+   {
+    "en": "Arrange the visit and estimate",
+    "ar": "ترتيب الزيارة والتقدير"
+   },
+   {
+    "en": "Review the provider’s estimate and inclusions; we coordinate appointments and logistics as agreed.",
+    "ar": "اطّلع على تقدير الجهة المعالجة وما يشمله، وننسق المواعيد والاحتياجات اللوجستية حسب الاتفاق."
+   }
+  ],
+  [
+   {
+    "en": "Coordinate follow-up after your return",
+    "ar": "تنسيق المتابعة بعد العودة"
+   },
+   {
+    "en": "With your permission, we help communicate the visit summary and follow-up to your local doctor.",
+    "ar": "بموافقتك، نساعد في وصول ملخص الزيارة وتعليمات المتابعة لطبيبك المحلي."
+   }
+  ]
+ ],
+ "faqs": [
+  [
+   {
+    "en": "Do I need to travel before getting an opinion?",
+    "ar": "هل يجب أن أسافر قبل الحصول على رأي طبي؟"
+   },
+   {
+    "en": "You can request an initial review first. A clinician determines what can be assessed remotely and what needs an in-person visit.",
+    "ar": "لا يلزم حجز السفر أولاً. يمكن طلب مراجعة أولية للتقارير، ويحدد الطبيب المختص ما يمكن تقييمه عن بُعد وما يتطلب زيارة."
+   }
+  ],
+  [
+   {
+    "en": "How much does treatment and travel cost?",
+    "ar": "كم تكلف الرحلة والعلاج؟"
+   },
+   {
+    "en": "Costs depend on the case, provider, tests and plan. We request a written estimate and clarify inclusions before travel decisions.",
+    "ar": "تختلف التكلفة حسب الحالة والمستشفى والفحوصات والبرنامج. نطلب تقديراً مكتوباً من الجهة المعالجة ونوضح ما يشمله قبل اتخاذ قرار السفر."
+   }
+  ],
+  [
+   {
+    "en": "Can I choose another country?",
+    "ar": "هل يمكنني اختيار دولة أخرى؟"
+   },
+   {
+    "en": "Yes. Choose Thailand, Malaysia, Germany or ask us to help compare pathways. Clinical decisions remain with you and the clinician.",
+    "ar": "نعم، يمكنك اختيار تايلند أو ماليزيا أو ألمانيا أو طلب مساعدتنا لمقارنة المسارات. القرار الطبي النهائي يعود للطبيب والمريض."
+   }
+  ],
+  [
+   {
+    "en": "How do I send medical reports?",
+    "ar": "كيف أرسل التقارير الطبية؟"
+   },
+   {
+    "en": "Do not upload reports or passport details in the initial form. Our team will arrange a private channel and share necessary information with consent.",
+    "ar": "لا ترفع تقارير أو جواز سفر في النموذج الأولي. يتواصل فريق التنسيق معك لترتيب قناة خاصة، وبعد موافقتك تُشارك المعلومات اللازمة فقط."
+   }
+  ],
+  [
+   {
+    "en": "Is Arabic interpretation available?",
+    "ar": "هل يوجد مترجم عربي؟"
+   },
+   {
+    "en": "We help request Arabic interpretation and coordinate companion needs; availability and costs are confirmed before the visit.",
+    "ar": "نساعد في طلب الترجمة العربية من الجهة المعالجة وتنسيق احتياجات المرافقين، ونؤكد التوفر والتكلفة قبل الزيارة."
+   }
+  ],
+  [
+   {
+    "en": "Does Dr.xyz deliver treatment itself?",
+    "ar": "هل تقدّم Dr.xyz العلاج بنفسها؟"
+   },
+   {
+    "en": "We coordinate international care and help patients plan and follow up. Diagnosis and treatment are the responsibility of qualified providers. We are not an emergency service.",
+    "ar": "دورنا التنسيق الدولي ومساعدة المريض في التخطيط والمتابعة. التشخيص والقرار والعلاج مسؤولية الطبيب والجهة الصحية المؤهلة، وليست خدمة طوارئ."
+   }
+  ],
+  [
+   {
+    "en": "What if costs change after arrival?",
+    "ar": "ماذا لو تغيرت التكلفة بعد الوصول؟"
+   },
+   {
+    "en": "Costs may change if a clinician needs additional investigations or procedures. Request an explanation and updated estimate before approving any additional service.",
+    "ar": "قد تتغير التكلفة إذا احتاج الطبيب إلى فحوصات أو إجراءات إضافية. اطلب شرحاً وتقديراً محدثاً من الجهة المعالجة قبل الموافقة على أي خدمة إضافية."
+   }
+  ],
+  [
+   {
+    "en": "Can you help my companions?",
+    "ar": "هل تساعدون المرافقين معي؟"
+   },
+   {
+    "en": "We help request coordination of practical needs such as accommodation, transport and interpretation, subject to agreement and availability. Separate fees and services should be clarified before booking.",
+    "ar": "نساعد في طلب تنسيق الاحتياجات العملية مثل الإقامة والتنقل والترجمة بحسب الاتفاق والتوفر. نوضح أي رسوم أو خدمات منفصلة قبل الحجز."
+   }
+  ],
+  [
+   {
+    "en": "Should I arrange travel before the hospital responds?",
+    "ar": "هل يجب ترتيب السفر قبل الحصول على رد المستشفى؟"
+   },
+   {
+    "en": "You can start the review enquiry from home. Confirm appointments, documents and expected costs with the provider before committing to travel bookings.",
+    "ar": "يمكنك بدء طلب المراجعة من بلدك وننصح بتأكيد الموعد والوثائق والتكاليف المتوقعة مع الجهة المعالجة قبل الالتزام بحجوزات السفر."
+   }
+  ]
+ ],
+ "labelMap": {
+  "name": {
+   "en": "Name",
+   "ar": "الاسم"
+  },
+  "relation": {
+   "en": "Enquiry for",
+   "ar": "الطلب لمن"
+  },
+  "residence": {
+   "en": "Residence",
+   "ar": "بلد الإقامة"
+  },
+  "language": {
+   "en": "Language",
+   "ar": "اللغة"
+  },
+  "contact-time": {
+   "en": "Contact time",
+   "ar": "وقت التواصل"
+  },
+  "destination": {
+   "en": "Destination",
+   "ar": "الوجهة"
+  },
+  "service": {
+   "en": "Specialty",
+   "ar": "الاختصاص"
+  },
+  "provider": {
+   "en": "Preferred provider",
+   "ar": "المؤسسة الصحية المفضلة"
+  },
+  "purpose": {
+   "en": "Purpose",
+   "ar": "الهدف"
+  },
+  "travel": {
+   "en": "Travel time",
+   "ar": "وقت السفر"
+  },
+  "companion": {
+   "en": "Companion",
+   "ar": "مرافق"
+  }
+ },
+ "careSteps": [
+  [
+   {
+    "en": "Before travel",
+    "ar": "قبل السفر"
+   },
+   {
+    "en": "Clarify the specialty, required records, appointment availability and written estimate with inclusions.",
+    "ar": "نستوضح اختصاص الجهة المعالجة والتقارير والموعد المتوقع، ونطلب تقديراً مكتوباً وما يشمله."
+   }
+  ],
+  [
+   {
+    "en": "During your visit",
+    "ar": "أثناء الزيارة"
+   },
+   {
+    "en": "Coordinate arrival, communication, interpretation and accommodation as confirmed; your clinician determines the care plan.",
+    "ar": "ننسّق احتياجات الوصول والتواصل والترجمة والإقامة وفق ما تم تأكيده، بينما يحدد الطبيب خطة الرعاية."
+   }
+  ],
+  [
+   {
+    "en": "After the visit",
+    "ar": "بعد الزيارة"
+   },
+   {
+    "en": "Help request a visit summary and follow-up instructions for discussion with your local clinician.",
+    "ar": "نساعدك في طلب ملخص الزيارة وتعليمات المتابعة، لتناقشها مع طبيبك المحلي."
+   }
+  ]
+ ],
+ "DRXYZ_WELLNESS_PILLARS": [
+  {
+   "image": "/images/care/atlas-2-0.webp",
+   "title": {
+    "ar": "تقييم الصحة والوقاية",
+    "en": "Preventive health"
+   },
+   "description": {
+    "ar": "صورة عامة عن صحتك وعوامل الخطورة مع فحوصات يحددها الطبيب.",
+    "en": "A clinician-led understanding of health, risk factors and appropriate checks."
+   }
+  },
+  {
+   "image": "/images/care/atlas-2-2.webp",
+   "title": {
+    "ar": "التغذية والصحة الأيضية",
+    "en": "Nutrition & metabolism"
+   },
+   "description": {
+    "ar": "حوار متخصص حول التغذية وعوامل الأيض وخطة متابعة قابلة للاستمرار.",
+    "en": "Professional discussion of nutrition, metabolic factors and sustainable follow-up."
+   }
+  },
+  {
+   "image": "/images/care/atlas-2-1.webp",
+   "title": {
+    "ar": "القوة والحركة والتوازن",
+    "en": "Strength & mobility"
+   },
+   "description": {
+    "ar": "استكشاف تقييم الوظيفة الجسدية والنشاط المناسب للحالة تحت إشراف مختص.",
+    "en": "Explore functional assessment and appropriate supervised activity."
+   }
+  },
+  {
+   "image": "/images/care/atlas-2-3.webp",
+   "title": {
+    "ar": "النوم والتعافي وجودة الحياة",
+    "en": "Sleep, recovery & quality of life"
+   },
+   "description": {
+    "ar": "نمط حياة متوازن وتجربة عافية داعمة مع تقييم احتياجات النوم والاسترخاء.",
+    "en": "A balanced lifestyle and supportive wellness experience with attention to sleep and relaxation."
+   }
+  },
+  {
+   "image": "/images/care/atlas-4-3.webp",
+   "title": {
+    "ar": "طول العمر الصحي",
+    "en": "Healthspan & healthy ageing"
+   },
+   "description": {
+    "ar": "التركيز على الاستقلالية والقدرة الوظيفية والعافية مع التقدم في العمر، دون وعود بعكس الشيخوخة.",
+    "en": "Focus on independence, functional ability and wellbeing as you age, without age-reversal promises."
+   }
+  }
+ ],
+ "aestheticPaths": [
+  {
+   "image": "/images/care/atlas-6-0.webp",
+   "title": {
+    "ar": "الجراحة التجميلية والترميمية",
+    "en": "Plastic & reconstructive surgery"
+   },
+   "desc": {
+    "ar": "استشارات الوجه والأنف والجسم، ومراجعة الجراحات السابقة أو الخيارات الترميمية مع الجرّاح.",
+    "en": "Face, nose and body consultations, review of prior procedures and reconstructive options with a surgeon."
+   },
+   "id": "aesthetic"
+  },
+  {
+   "image": "/images/care/atlas-6-1.webp",
+   "title": {
+    "ar": "الجلدية والليزر وصحة البشرة",
+    "en": "Dermatology, lasers & skin health"
+   },
+   "desc": {
+    "ar": "تقييم نوع البشرة ومشكلات التصبغات والندبات، ومناقشة ملاءمة الإجراءات تحت إشراف طبي.",
+    "en": "Assess skin type, pigmentation and scars, and discuss suitability of clinician-supervised options."
+   },
+   "id": "derma"
+  },
+  {
+   "image": "/images/care/atlas-6-2.webp",
+   "title": {
+    "ar": "تجميل الأسنان والابتسامة",
+    "en": "Aesthetic dentistry & smile care"
+   },
+   "desc": {
+    "ar": "طب الأسنان التجميلي والترميمي، واستشارات الزراعة وتصميم الابتسامة وفق صحة الأسنان واللثة.",
+    "en": "Cosmetic and restorative dentistry, implant and smile-design consultations based on dental and gum health."
+   },
+   "id": "dental"
+  },
+  {
+   "image": "/images/care/atlas-6-3.webp",
+   "title": {
+    "ar": "تقييم الشعر وفروة الرأس",
+    "en": "Hair & scalp assessment"
+   },
+   "desc": {
+    "ar": "استشارة لتحديد أسباب تساقط الشعر ومناقشة خيارات العلاج أو الزراعة عند ملاءمتها.",
+    "en": "Assess causes of hair loss and discuss treatment or transplantation when suitable."
+   },
+   "id": "derma"
+  }
+ ],
+ "programmeInfo": {
+  "bariatric": {
+   "group": "medical",
+   "intro": {
+    "en": "When obesity affects your health or is associated with conditions such as diabetes, a multidisciplinary assessment may be appropriate. We coordinate specialist consultations for patients exploring options or reviewing previous surgery in Thailand or Malaysia, requesting an estimate and follow-up information before travel.",
+    "ar": "إذا كانت السمنة تؤثر في صحتك أو ترتبط بمشكلات مثل السكري، فقد تحتاج إلى تقييم متكامل يجمع بين الجراحة والتغذية والصحة الأيضية. ننسّق استشارة اختصاصية للمرضى الراغبين في بحث الخيارات أو مراجعة عملية سابقة في تايلند أو ماليزيا، مع طلب تقدير واضح ومعلومات المتابعة قبل السفر."
+   },
+   "scope": [
+    {
+     "en": "Sleeve gastrectomy",
+     "ar": "تكميم المعدة"
+    },
+    {
+     "en": "Gastric bypass",
+     "ar": "تحويل مسار المعدة"
+    },
+    {
+     "en": "Review of previous surgery",
+     "ar": "مراجعة عمليات سابقة"
+    }
+   ],
+   "prep": {
+    "en": "Surgery is not appropriate for everyone, and results are not guaranteed. Do not change treatment or diet for travel without medical guidance.",
+    "ar": "الجراحة ليست مناسبة للجميع، ولا توجد نتيجة مضمونة. لا تغيّر علاجك أو نظامك الغذائي قبل السفر دون توجيه طبي."
+   }
+  },
+  "diabetes": {
+   "group": "medical",
+   "intro": {
+    "en": "Integrated diabetes care goes beyond a single glucose reading. We coordinate specialist review of glucose control, blood pressure, lipids and potential complications, with attention to continuing care after returning home.",
+    "ar": "الرعاية المتكاملة للسكري تتجاوز قراءة سكر واحدة. ننسّق مراجعة لدى الاختصاص المناسب لدراسة التحكم بالسكر، والضغط والدهون والمضاعفات المحتملة، والتأكد من أن خطة المتابعة قابلة للاستمرار عند العودة إلى بلدك."
+   },
+   "scope": [
+    {
+     "en": "Diabetes management review",
+     "ar": "مراجعة التحكم بالسكري"
+    },
+    {
+     "en": "Risk and complication assessment",
+     "ar": "تقييم عوامل الخطر والمضاعفات"
+    },
+    {
+     "en": "Metabolic health",
+     "ar": "إدارة الصحة الأيضية"
+    }
+   ],
+   "prep": {
+    "en": "For severe symptoms, altered consciousness or severe high or low glucose, seek urgent local care.",
+    "ar": "في حال أعراض حادة أو اضطراب الوعي أو ارتفاع أو انخفاض شديد للسكر، اطلب الرعاية العاجلة محلياً."
+   }
+  },
+  "ivf": {
+   "group": "family",
+   "intro": {
+    "en": "We respect the privacy of fertility decisions and family questions. We help couples organise their records, coordinate consultations with fertility and women’s health specialists, and request information about options, costs and timing before travel.",
+    "ar": "نقدّر خصوصية قرار الإنجاب وما يرتبط به من أسئلة عائلية. نساعد الزوجين على تنظيم ملفهما وتنسيق استشارة لدى اختصاصي الخصوبة وصحة المرأة، وطلب معلومات عن الخيارات والتكاليف والمدة قبل تحديد رحلة العلاج."
+   },
+   "scope": [
+    {
+     "en": "Fertility assessment",
+     "ar": "تقييم أسباب تأخر الإنجاب"
+    },
+    {
+     "en": "IVF and ICSI",
+     "ar": "أطفال الأنابيب والحقن المجهري"
+    },
+    {
+     "en": "Women’s health second opinion",
+     "ar": "الرأي الثاني في صحة المرأة"
+    }
+   ],
+   "prep": {
+    "en": "We respect your privacy. Assisted reproduction is subject to local law and centre requirements and depends on assessment and applicable regulations.",
+    "ar": "نحترم خصوصيتك. إجراءات الإنجاب المساعد تخضع للقوانين المحلية ومتطلبات المركز، وتتوفر فقط وفق التقييم والضوابط المعمول بها."
+   }
+  },
+  "heart": {
+   "group": "medical",
+   "intro": {
+    "en": "Whether seeking review of an existing cardiac report or a specialist opinion for a stable condition, we help identify the appropriate department, request record review and coordinate travel in line with clinician guidance.",
+    "ar": "سواء كنت تبحث عن مراجعة تقرير قلبي سابق أو ترغب في استشارة اختصاصية بشأن حالة مستقرة، نساعدك على تحديد القسم المناسب وطلب مراجعة التقارير والفحوصات المتاحة، مع التخطيط للزيارة وفق توصية الفريق الطبي."
+   },
+   "scope": [
+    {
+     "en": "Cardiology consultation",
+     "ar": "استشارة اختصاصي القلب"
+    },
+    {
+     "en": "Cardiac diagnostics",
+     "ar": "تقييم القلب وتصويره"
+    },
+    {
+     "en": "Second opinion on a proposed procedure",
+     "ar": "رأي ثانٍ قبل إجراء مقترح"
+    }
+   ],
+   "prep": {
+    "en": "Acute chest pain, sudden breathlessness or fainting require urgent local care. Do not wait for travel arrangements.",
+    "ar": "ألم الصدر الحاد أو ضيق النفس المفاجئ أو الإغماء يستلزم رعاية عاجلة محلياً. لا تنتظر ترتيبات سفر."
+   }
+  },
+  "cancer": {
+   "group": "medical",
+   "intro": {
+    "en": "During cancer care, patients and families may seek clarity about a diagnosis or an additional opinion on a proposed plan. We coordinate enquiries with appropriate oncology specialists and clarify record-sharing requirements without interrupting existing treatment.",
+    "ar": "في رحلة علاج الأورام، قد ترغب أنت وعائلتك في فهم التشخيص أو طلب رأي إضافي حول الخطة المقترحة. ننسّق الاستفسار لدى اختصاصي الأورام في الجهة المناسبة، ونوضح المتطلبات اللازمة لإرسال الملف بطريقة متفق عليها، دون تعطيل العلاج القائم."
+   },
+   "scope": [
+    {
+     "en": "Diagnosis and pathology review",
+     "ar": "مراجعة التشخيص والتقارير"
+    },
+    {
+     "en": "Treatment-plan second opinion",
+     "ar": "رأي طبي بشأن الخيارات"
+    },
+    {
+     "en": "Follow-up and supportive care",
+     "ar": "متابعة ورعاية داعمة"
+    }
+   ],
+   "prep": {
+    "en": "We do not promote experimental treatment or promise cures. Oncology decisions belong to the treating clinical team.",
+    "ar": "لا نروّج لعلاج تجريبي أو وعد بالشفاء. اختيارات علاج الأورام مسؤولية الطبيب والفريق المعالج."
+   }
+  },
+  "ortho": {
+   "group": "medical",
+   "intro": {
+    "en": "When pain or limited mobility affects daily life, a comprehensive evaluation may clarify causes and options. We coordinate orthopaedic, spine and rehabilitation consultations with attention to mobility and companion needs during travel.",
+    "ar": "عندما يؤثر الألم أو محدودية الحركة في الحياة اليومية، قد تحتاج إلى تقييم متكامل يوضح أسباب المشكلة والخيارات المناسبة. ننسّق المراجعات لدى اختصاصيي العظام والعمود الفقري والتأهيل، مع اهتمام خاص باحتياجات الحركة والمرافق أثناء الرحلة."
+   },
+   "scope": [
+    {
+     "en": "Joint conditions",
+     "ar": "مشكلات المفاصل"
+    },
+    {
+     "en": "Spine care",
+     "ar": "العمود الفقري"
+    },
+    {
+     "en": "Physiotherapy and rehabilitation",
+     "ar": "العلاج الطبيعي والتأهيل"
+    }
+   ],
+   "prep": {
+    "en": "Sudden weakness, loss of sensation or bowel/bladder control with back pain requires urgent local care.",
+    "ar": "فقدان مفاجئ للقوة أو الإحساس أو السيطرة على المثانة والأمعاء مع ألم الظهر يتطلب رعاية عاجلة محلياً."
+   }
+  },
+  "check": {
+   "group": "wellbeing",
+   "intro": {
+    "en": "A useful health assessment is not simply a long list of tests; it focuses on what you need. We help explore screening options in Thailand and Malaysia, clarify inclusions, discuss results with a qualified clinician and coordinate follow-up.",
+    "ar": "الفحص الصحي الجيد ليس قائمة طويلة من التحاليل، بل مراجعة تركز على ما تحتاجه فعلاً. نساعدك على استكشاف خيارات الفحص في تايلند وماليزيا، والاستفسار عن محتواها ومراجعة النتائج مع طبيب مؤهل، وتنسيق المتابعة عند العودة."
+   },
+   "scope": [
+    {
+     "en": "Routine check-up",
+     "ar": "فحص صحي دوري"
+    },
+    {
+     "en": "Risk-focused assessment",
+     "ar": "تقييم عوامل الخطر"
+    },
+    {
+     "en": "Results and follow-up",
+     "ar": "مراجعة النتائج والمتابعة"
+    }
+   ],
+   "prep": {
+    "en": "Preventive screening does not replace symptom-driven evaluation. Not everyone needs extensive imaging or advanced tests.",
+    "ar": "الفحص الوقائي لا يغني عن مراجعة الطبيب عند ظهور أعراض. لا يحتاج كل شخص إلى تصوير شامل أو فحوصات متقدمة."
+   }
+  },
+  "wellness": {
+   "group": "wellbeing",
+   "intro": {
+    "en": "Wellness begins with understanding your health and supporting the ability to live actively and independently. We draw on our previous experience developing wellness centres in Malaysia to coordinate appropriate preventive and rehabilitation programmes in Thailand and Malaysia with qualified professionals and clinician-reviewed goals.",
+    "ar": "نؤمن بأن العافية تبدأ بفهم الحالة الصحية وترتبط بالقدرة على العيش باستقلالية ونشاط. نستفيد من خبرتنا السابقة في تطوير مراكز الصحة والعافية في ماليزيا لنساعد ضيوفنا على تنسيق برامج وقائية وتأهيلية مناسبة في تايلند وماليزيا، تحت إشراف مختصين وبأهداف قابلة للمراجعة مع الطبيب."
+   },
+   "scope": [
+    {
+     "en": "Personal preventive assessment",
+     "ar": "التقييم الوقائي الشخصي"
+    },
+    {
+     "en": "Metabolic health and nutrition",
+     "ar": "الصحة الأيضية والتغذية"
+    },
+    {
+     "en": "Movement, strength and function",
+     "ar": "الحركة والقوة والوظيفة"
+    },
+    {
+     "en": "Sleep and recovery",
+     "ar": "النوم والتعافي"
+    },
+    {
+     "en": "Long-term healthspan",
+     "ar": "الصحة الوقائية على المدى الطويل"
+    },
+    {
+     "en": "Review of advanced options",
+     "ar": "مراجعة الخيارات المتقدمة"
+    }
+   ],
+   "prep": {
+    "en": "We do not promise age reversal, organ regeneration or life extension. Advanced medical interventions, including stem cells and exosomes, require careful evaluation of evidence, risks and regulatory status; they are not presented here as proven longevity treatments.",
+    "ar": "لا نعد بعكس الشيخوخة أو تجديد الأعضاء أو إطالة العمر. التدخلات الطبية المتقدمة، ومنها الخلايا الجذعية والإكسوسومات، تتطلب تقييماً دقيقاً للدليل والمخاطر والترخيص؛ لا تُقدَّم هنا كبرامج مضمونة أو علاجات لأغراض طول العمر."
+   }
+  },
+  "other": {
+   "group": "medical",
+   "intro": {
+    "en": "If reports differ or you wish to better understand a proposed treatment plan, we help organise a clear question and identify the relevant specialty. Our pathways include specialist review enquiries in Thailand, Malaysia and Germany subject to provider availability.",
+    "ar": "إذا كانت لديك تقارير متباينة أو خطة علاجية ترغب في فهمها بصورة أفضل، نساعدك على تنظيم سؤال واضح وتحديد الاختصاص الذي يمكنه مراجعة الحالة. يشمل مسارنا طلب المراجعات التخصصية في تايلند وماليزيا وألمانيا بحسب توفر الجهة."
+   },
+   "scope": [
+    {
+     "en": "Review an existing diagnosis",
+     "ar": "مراجعة تشخيص قائم"
+    },
+    {
+     "en": "Discuss proposed treatment",
+     "ar": "مناقشة خطة مقترحة"
+    },
+    {
+     "en": "Specialist visit coordination",
+     "ar": "تنسيق زيارة متخصصة"
+    }
+   ],
+   "prep": {
+    "en": "Do not use a second opinion as a substitute for urgent care or stop existing treatment on your own.",
+    "ar": "لا تستبدل الرأي الثاني بالرعاية العاجلة أو توقف العلاج القائم من تلقاء نفسك."
+   }
+  },
+  "neuro": {
+   "group": "medical",
+   "intro": {
+    "en": "We coordinate neurological review enquiries for patients with stable symptoms who wish to understand a previous diagnosis or discuss follow-up, clarifying records and imaging requirements before travel.",
+    "ar": "ننسّق طلبات المراجعة لدى اختصاصيي الأعصاب للمرضى الذين يرغبون في تقييم أعراض مستقرة أو فهم تشخيص سابق أو مناقشة خيارات المتابعة، مع استيضاح الحاجة إلى التقارير والصور قبل السفر."
+   },
+   "scope": [
+    {
+     "en": "Neurological assessment",
+     "ar": "التقييم العصبي"
+    },
+    {
+     "en": "Neuroimaging and records review",
+     "ar": "مراجعة التقارير العصبية"
+    },
+    {
+     "en": "Rehabilitation and follow-up",
+     "ar": "التأهيل والمتابعة"
+    }
+   ],
+   "prep": {
+    "en": "Sudden facial or arm weakness, speech difficulty or loss of consciousness requires immediate local emergency care.",
+    "ar": "الضعف المفاجئ في الوجه أو الذراع، اضطراب الكلام أو فقد الوعي يتطلب طوارئ محلية فوراً."
+   }
+  },
+  "urology": {
+   "group": "medical",
+   "intro": {
+    "en": "We coordinate appropriate specialist enquiries for kidney, urinary tract and men’s health concerns, respecting privacy and clarifying assessment and testing requirements before a visit.",
+    "ar": "ننسّق الاستفسارات لدى الاختصاص المناسب لمشكلات الكلى والمسالك البولية وصحة الرجل، مع مراعاة الخصوصية وتوضيح متطلبات التقييم والفحوصات اللازمة قبل ترتيب الزيارة."
+   },
+   "scope": [
+    {
+     "en": "Kidney function",
+     "ar": "الكلى ووظائفها"
+    },
+    {
+     "en": "Urology and stones",
+     "ar": "المسالك البولية والحصوات"
+    },
+    {
+     "en": "Men’s health",
+     "ar": "صحة الرجل"
+    }
+   ],
+   "prep": {
+    "en": "For severe pain, fever with urinary symptoms or inability to urinate, seek urgent local evaluation.",
+    "ar": "عند ألم شديد أو حمى مع أعراض بولية أو تعذر التبول، اطلب تقييماً عاجلاً محلياً."
+   }
+  },
+  "derma": {
+   "group": "wellbeing",
+   "intro": {
+    "en": "Medical skin care starts with diagnosis and understanding the concern rather than selecting a cosmetic procedure in advance. We coordinate dermatology consultations and clarify care and medical-aesthetic options, risks and costs.",
+    "ar": "تبدأ العناية الطبية بالبشرة من التشخيص وفهم نوع المشكلة، لا من اختيار إجراء تجميلي مسبقاً. ننسّق استشارات لدى اختصاصيي الجلدية، ونساعد على استيضاح خيارات العلاج أو التجميل الطبي ومخاطرها وتكلفتها."
+   },
+   "scope": [
+    {
+     "en": "Skin and hair conditions",
+     "ar": "أمراض الجلد والشعر"
+    },
+    {
+     "en": "Pigmentation and scars",
+     "ar": "تقييم التصبغات والندبات"
+    },
+    {
+     "en": "Medical aesthetics",
+     "ar": "التجميل الطبي"
+    }
+   ],
+   "prep": {
+    "en": "We do not recommend aesthetic procedures from photos alone or promise outcomes.",
+    "ar": "لا نوصي بإجراء تجميلي بناءً على الصور وحدها، ولا نَعِد بنتائج أو تغييرات مضمونة."
+   }
+  },
+  "dental": {
+   "group": "medical",
+   "intro": {
+    "en": "We help explore dental services at the destination, from examination to restorative options, with clarity about possible visits, staged costs and follow-up before travel.",
+    "ar": "نساعدك على استكشاف خدمات طب الأسنان في الوجهة العلاجية، من الفحص إلى مراجعة الخيارات الترميمية، والتأكد من فهم عدد الزيارات المحتملة وتكاليف المراحل والمتابعة قبل السفر."
+   },
+   "scope": [
+    {
+     "en": "Dental assessment",
+     "ar": "التقييم الشامل"
+    },
+    {
+     "en": "Restorations and crowns",
+     "ar": "الترميم والتيجان"
+    },
+    {
+     "en": "Implant consultation",
+     "ar": "استشارات الزراعة"
+    }
+   ],
+   "prep": {
+    "en": "Severe pain with swelling, fever or difficulty swallowing requires urgent local care.",
+    "ar": "الألم شديد مع تورم أو حمى أو صعوبة بلع يستلزم رعاية عاجلة محلياً."
+   }
+  },
+  "eye": {
+   "group": "medical",
+   "intro": {
+    "en": "Vision care deserves careful assessment. We coordinate enquiries for eye examinations, review of existing conditions or a second opinion on proposed procedures, clarifying tests, appointments and follow-up.",
+    "ar": "صحة البصر تستحق تقييماً دقيقاً. ننسّق استفسارات المرضى الراغبين بفحص العيون أو مراجعة مشكلة سابقة أو طلب رأي طبي بشأن إجراء مقترح، ونستوضح الفحوصات والموعد والمتابعة المطلوبة."
+   },
+   "scope": [
+    {
+     "en": "Comprehensive eye examination",
+     "ar": "فحص العيون الشامل"
+    },
+    {
+     "en": "Eye condition review",
+     "ar": "مراجعة أمراض العين"
+    },
+    {
+     "en": "Procedure second opinion",
+     "ar": "رأي ثانٍ بشأن إجراء"
+    }
+   ],
+   "prep": {
+    "en": "Sudden vision loss or severe eye pain requires urgent local care.",
+    "ar": "فقدان البصر المفاجئ أو ألم العين الحاد يتطلب رعاية عاجلة محلياً."
+   }
+  },
+  "gi": {
+   "group": "medical",
+   "intro": {
+    "en": "If you are seeking specialist review of digestive or liver concerns or previous test results, we help coordinate the appropriate consultation and clarify whether further testing or endoscopy is indicated.",
+    "ar": "إذا كنت تبحث عن مراجعة متخصصة لمشكلات الجهاز الهضمي أو الكبد أو نتائج فحوصات سابقة، نساعدك على تنسيق الاستشارة لدى الاختصاص المناسب، واستيضاح الحاجة إلى فحوصات أو مناظير حسب التقييم."
+   },
+   "scope": [
+    {
+     "en": "Stomach and intestinal concerns",
+     "ar": "المعدة والأمعاء"
+    },
+    {
+     "en": "Liver and biliary review",
+     "ar": "مراجعة الكبد والقنوات الصفراوية"
+    },
+    {
+     "en": "Endoscopy consultation",
+     "ar": "استشارات المناظير"
+    }
+   ],
+   "prep": {
+    "en": "Bleeding, vomiting blood, severe pain or deterioration requires urgent local care.",
+    "ar": "النزف، القيء الدموي، الألم الشديد أو تدهور الحالة يتطلب رعاية عاجلة محلياً."
+   }
+  },
+  "aesthetic": {
+   "group": "wellbeing",
+   "intro": {
+    "en": "Cosmetic surgery decisions start with a qualified surgeon discussing your goals, realistic expectations and health, rather than a package price. We help you explore specialists in Thailand, request review and an estimate, and clarify recovery and follow-up before travel.",
+    "ar": "يبدأ قرار إجراء الجراحة التجميلية بمناقشة أهدافك الواقعية وصحتك العامة مع جرّاح مؤهل، وليس بعرض تجاري. نساعدك على استكشاف المؤسسات التخصصية في تايلند وطلب مراجعة أولية وتقدير واضح، والتأكد من خطة التعافي والمتابعة قبل السفر."
+   },
+   "scope": [
+    {
+     "en": "Facial and nasal surgery",
+     "ar": "جراحات الوجه والأنف"
+    },
+    {
+     "en": "Body and breast surgery",
+     "ar": "جراحات الجسم والثدي"
+    },
+    {
+     "en": "Reconstructive surgery",
+     "ar": "الجراحة الترميمية"
+    },
+    {
+     "en": "Recovery and follow-up",
+     "ar": "خطة التعافي والمتابعة"
+    }
+   ],
+   "prep": {
+    "en": "Every surgical procedure carries risks, and travel after surgery may increase clot risk. Agree a recovery plan with your clinician before booking return flights.",
+    "ar": "أي إجراء جراحي يحمل مخاطر، وقد يزيد السفر بعد الجراحة احتمال الجلطات. لا ترتب العودة قبل تحديد خطة التعافي مع الطبيب."
+   }
+  }
+ }
+}

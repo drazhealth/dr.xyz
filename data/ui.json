@@ -1,0 +1,1398 @@
+{
+"meta": {
+"ar": "Dr.xyz Global Healthcare | خبرة دولية في تنسيق الرعاية الطبية",
+"en": "Dr.xyz Global Healthcare | International patient care coordination"
+},
+"exploreSpecialty": {
+"ar": "استكشف الاختصاص",
+"en": "Explore specialty"
+},
+"specEyebrow": {
+"ar": "الرعاية الطبية التخصصية",
+"en": "Specialist medical care"
+},
+"specTitle": {
+"ar": "تخصصات طبية وخيارات رعاية تناسب احتياجاتك.",
+"en": "Specialist care and pathways suited to your needs."
+},
+"specLead": {
+"ar": "اكتشف نطاق كل اختصاص، وما تحتاج إلى تحضيره للاستشارة، والأسئلة المهمة قبل اختيار الجهة المعالجة. ننسّق طلب مراجعتك في تايلند وماليزيا أو الرأي الطبي الثاني في ألمانيا.",
+"en": "Explore each specialty, records to prepare and key questions before choosing a provider. We coordinate review enquiries in Thailand and Malaysia or second opinions in Germany."
+},
+"specFilter": {
+"ar": "تصفية التخصصات",
+"en": "Filter specialties"
+},
+"specImgNote": {
+"ar": "الصور العامة لا تمثّل أطباء أو مستشفيات بأسمائها.",
+"en": "General imagery does not depict named clinicians or hospitals."
+},
+"wellEyebrow": {
+"ar": "الصحة الوقائية والعافية وطول العمر الصحي",
+"en": "Wellness, preventive health & healthspan"
+},
+"wellTitle": {
+"ar": "استثمر في جودة حياتك، لا في سنوات عمرك وحدها.",
+"en": "Invest in the quality of your years, not only their number."
+},
+"wellLead": {
+"ar": "أكثر من عقد من الخبرة في قطاع الصحة والعافية في ماليزيا، بما فيه تطوير وإدارة المراكز، قبل تأسيس Dr.xyz. نساعدك في استكشاف برامج علمية تستند إلى الوقاية، والصحة الأيضية، والقدرة الجسدية، والنوم وجودة الحياة، بالتعاون مع الجهات الصحية المؤهلة حسب التوفر.",
+"en": "More than a decade of prior healthcare and wellness experience in Malaysia, including centre development and operations. We help you explore evidence-informed programmes spanning prevention, metabolic health, physical function, sleep and quality of life with qualified providers, subject to availability."
+},
+"wellCta1": {
+"ar": "اكتشف مسارات العافية وطول العمر الصحي",
+"en": "Explore wellness & healthspan pathways"
+},
+"wellCta2": {
+"ar": "اطلب تنسيق تقييم صحي",
+"en": "Request a health assessment"
+},
+"wellImgAlt": {
+"ar": "العافية والحركة في تايلند",
+"en": "Wellness and mobility in Thailand"
+},
+"wellCentreAlt": {
+"ar": "مركز الصحة والعافية من خبرة الفريق السابقة في ماليزيا",
+"en": "Wellness centre from the team’s previous experience in Malaysia"
+},
+"opsEyebrow": {
+"ar": "خبرة تشغيلية من أرض الواقع",
+"en": "Real operational experience"
+},
+"opsTitle": {
+"ar": "نفهم منظومة مراكز الصحة والعافية من الداخل.",
+"en": "We understand wellness centre operations from within."
+},
+"opsText": {
+"ar": "قاد المؤسس سابقاً افتتاح أربعة مراكز OXYZ في ماليزيا، وتطوير فرق خدمة المرضى والتواصل المهني مع الأطباء. نستثمر هذه المعرفة في تنسيق الاستفسارات والبحث عن برامج ملائمة، دون الادعاء بأن تلك المراكز مملوكة حالياً لـ Dr.xyz.",
+"en": "The founder previously led four OXYZ centre openings in Malaysia and developed patient services teams and clinician relationships. We draw on that knowledge for coordination and programme enquiries, without implying current Dr.xyz ownership of those centres."
+},
+"careBefore": {
+"ar": "قبل السفر",
+"en": "Before travel"
+},
+"careBeforeText": {
+"ar": "نستوضح اختصاص الجهة المعالجة والتقارير والموعد المتوقع، ونطلب تقديراً مكتوباً وما يشمله.",
+"en": "Clarify the specialty, required records, appointment availability and written estimate with inclusions."
+},
+"careDuring": {
+"ar": "أثناء الزيارة",
+"en": "During your visit"
+},
+"careDuringText": {
+"ar": "ننسّق احتياجات الوصول والتواصل والترجمة والإقامة وفق ما تم تأكيده، بينما يحدد الطبيب خطة الرعاية.",
+"en": "Coordinate arrival, communication, interpretation and accommodation as confirmed; your clinician determines the care plan."
+},
+"careAfter": {
+"ar": "بعد الزيارة",
+"en": "After the visit"
+},
+"careAfterText": {
+"ar": "نساعدك في طلب ملخص الزيارة وتعليمات المتابعة، لتناقشها مع طبيبك المحلي.",
+"en": "Help request a visit summary and follow-up instructions for discussion with your local clinician."
+},
+"breadcrumb": {
+"ar": "مسار التنقل",
+"en": "Breadcrumb"
+},
+"home": {
+"ar": "الرئيسية",
+"en": "Home"
+},
+"specialties": {
+"ar": "التخصصات",
+"en": "Specialties"
+},
+"specPageEyebrow": {
+"ar": "تنسيق الرعاية الدولية · Dr.xyz",
+"en": "International care coordination · Dr.xyz"
+},
+"ctaRequest": {
+"ar": "اطلب تنسيق الاستشارة",
+"en": "Request consultation coordination"
+},
+"ctaPlan": {
+"ar": "خطّط لرحلتك",
+"en": "Plan your journey"
+},
+"specPageBadges": {
+"ar": "تواصل بالعربية · تنسيق من بانكوك · متابعة حسب الاتفاق",
+"en": "Arabic communication · Bangkok coordination · Follow-up as agreed"
+},
+"scopeEyebrow": {
+"ar": "نطاق الاستشارة",
+"en": "Scope of consultation"
+},
+"scopeTitle": {
+"ar": "خيارات يمكن استكشافها مع الطبيب المختص.",
+"en": "Options to explore with your specialist."
+},
+"scopeNote": {
+"ar": "تختلف ملاءمة كل خيار بحسب تقييم الطبيب واحتياجاتك والجهة الصحية التي ستراجعها.",
+"en": "Suitability depends on clinical assessment, your needs and the provider you consult."
+},
+"plasticEyebrow": {
+"ar": "خيارات مراكز الجراحة التجميلية في تايلند",
+"en": "Plastic surgery providers in Thailand"
+},
+"plasticTitle": {
+"ar": "اطلب استشارة وتقديراً من الجهة المختصة.",
+"en": "Request a specialist consultation and estimate."
+},
+"integratedEyebrow": {
+"ar": "منهج العافية المتكاملة",
+"en": "Integrated wellness approach"
+},
+"pathwaysTitle": {
+"ar": "خمسة مسارات نحو عمر صحي أفضل.",
+"en": "Five pathways towards a healthier life."
+},
+"pathwaysNote": {
+"ar": "نركّز على الصحة والوظيفة والوقاية وجودة الحياة بدلاً من وعود إيقاف الشيخوخة أو عكسها.",
+"en": "We focus on health, function, prevention and quality of life rather than promises of stopping or reversing ageing."
+},
+"prepEyebrow": {
+"ar": "التهيئة للاستشارة",
+"en": "Preparing for your consultation"
+},
+"prepTitle": {
+"ar": "حضّر المعلومات المناسبة قبل سفرك.",
+"en": "Prepare the right information before travelling."
+},
+"prepNote": {
+"ar": "تأكد من التقارير والفحوصات المطلوبة مع الجهة الصحية قبل السفر. لا ترسل السجلات الطبية في النموذج العام.",
+"en": "Confirm required records and tests with the provider before travelling. Do not send medical records through the general enquiry form."
+},
+"questionsTitle": {
+"ar": "أسئلة مهمة تناقشها مع الطبيب",
+"en": "Important questions for your clinician"
+},
+"coordEyebrow": {
+"ar": "تنسيق رحلتك العلاجية",
+"en": "Medical travel coordination"
+},
+"coordTitle": {
+"ar": "كيف ندعم المريض وعائلته؟",
+"en": "How do we support patients and families?"
+},
+"specFaqTitle": {
+"ar": "أسئلة شائعة قبل الاستشارة.",
+"en": "Questions before your consultation."
+},
+"eduNote": {
+"ar": "المعلومات للتثقيف والتحضير للاستشارة وليست تشخيصاً أو توصية علاجية. القرار الطبي لدى الطبيب المعالج، ويختلف التوفر والتكلفة وفق التقييم والجهة.",
+"en": "This is educational information for consultation preparation, not diagnosis or treatment advice. Clinical decisions belong to the treating clinician; availability and costs depend on assessment and provider."
+},
+"sourcesTitle": {
+"ar": "المراجع الطبية ومعلومات سلامة السفر",
+"en": "Clinical information & travel safety sources"
+},
+"otherTitle": {
+"ar": "تخصصات أخرى قد تهمك.",
+"en": "Other specialties to explore."
+},
+"allSpecialties": {
+"ar": "جميع التخصصات",
+"en": "All specialties"
+},
+"thailand": {
+"ar": "تايلند",
+"en": "Thailand"
+},
+"bangkok": {
+"ar": "بانكوك",
+"en": "Bangkok"
+},
+"malaysia": {
+"ar": "ماليزيا",
+"en": "Malaysia"
+},
+"kualaLumpur": {
+"ar": "كوالالمبور",
+"en": "Kuala Lumpur"
+},
+"germany": {
+"ar": "ألمانيا",
+"en": "Germany"
+},
+"dusseldorf": {
+"ar": "دوسلدورف",
+"en": "Düsseldorf"
+},
+"iraq": {
+"ar": "العراق",
+"en": "Iraq"
+},
+"select": {
+"ar": "اختر من القائمة",
+"en": "Select an option"
+},
+"role": {
+"ar": "دوره في دعم رحلتك",
+"en": "Role in supporting your journey"
+},
+"startEnquiry": {
+"ar": "ابدأ طلبك",
+"en": "Start your enquiry"
+},
+"requestConsult": {
+"ar": "اطلب تنسيق استشارتك",
+"en": "Request consultation coordination"
+},
+"heroAlt": {
+"ar": "استشارة عائلة عربية مع طبيبة في بانكوك",
+"en": "Arab family consultation in Bangkok"
+},
+"heroEyebrow": {
+"ar": "بانكوك، تايلند · Dr.xyz Global Healthcare",
+"en": "Bangkok, Thailand · Dr.xyz Global Healthcare"
+},
+"heroTitle": {
+"ar": "رعاية طبية في تايلند.",
+"en": "Medical care in Thailand."
+},
+"heroAccent": {
+"ar": "بخبرة دولية، واهتمام بك.",
+"en": "International expertise, focused on you."
+},
+"heroLead": {
+"ar": "نرافق المريض العراقي والخليجي للوصول إلى الرعاية التخصصية والجراحة التجميلية وبرامج الصحة والعافية في تايلند. فريقنا في بانكوك ينسّق طلبات المراجعة، والمواعيد والتقديرات والترجمة والمتابعة، بخبرة مهنية ممتدة في ماليزيا وألمانيا.",
+"en": "We support patients from Iraq and the Gulf in exploring specialist care, plastic surgery and wellness programmes in Thailand. Our Bangkok team coordinates review enquiries, appointments, estimates, interpretation and follow-up, drawing on experience in Malaysia and Germany."
+},
+"heroCta1": {
+"ar": "ابدأ رحلتك العلاجية",
+"en": "Start your care enquiry"
+},
+"heroCta2": {
+"ar": "استكشف المستشفيات",
+"en": "Explore hospitals"
+},
+"heroCheck1": {
+"ar": "تنسيق محلي من بانكوك",
+"en": "Local Bangkok coordination"
+},
+"heroCheck2": {
+"ar": "تواصل عربي مباشر",
+"en": "Direct Arabic support"
+},
+"heroCheck3": {
+"ar": "مراجعة قبل السفر",
+"en": "Pre-travel review"
+},
+"pathsEyebrow": {
+"ar": "تايلند · وجهتنا الرئيسية",
+"en": "Thailand · Our primary destination"
+},
+"pathsTitle": {
+"ar": "رعاية متخصصة، بمعايير تناسب احتياجك.",
+"en": "Specialist care, shaped around your needs."
+},
+"pathsLead": {
+"ar": "اختر مسار الرعاية الذي تبحث عنه. نساعدك في الوصول إلى الجهة المختصة ومناقشة التقييم الطبي ومتطلبات السفر.",
+"en": "Choose your care pathway. We help you connect with relevant providers, clarify medical review and prepare for travel."
+},
+"explorePathway": {
+"ar": "استكشف المسار",
+"en": "Explore pathway"
+},
+"actualPhoto": {
+"ar": "صورة حقيقية للمستشفى",
+"en": "Actual hospital photograph"
+},
+"requestCoord": {
+"ar": "اطلب تنسيق استشارة",
+"en": "Request coordination"
+},
+"official": {
+"ar": "الموقع الرسمي",
+"en": "Official website"
+},
+"disclaimer": {
+"ar": "المؤسسات المعروضة خيارات للتنسيق وليست قائمة شراكات تعاقدية مؤكدة أو ترتيباً للأفضلية. الخدمات وفق المعلومات المنشورة في المواقع الرسمية؛ يجب تأكيد الاختصاص والطبيب والتوفر والتكلفة قبل السفر.",
+"en": "Listed facilities are coordination options, not a confirmed partner network or ranking. Services are based on official provider information; confirm the specialty, clinician, availability and cost before travel."
+},
+"envAria": {
+"ar": "بيئات الرعاية الصحية الحديثة",
+"en": "Modern healthcare environments"
+},
+"envTitle": {
+"ar": "بيئات الرعاية في تايلند",
+"en": "Healthcare environments in Thailand"
+},
+"envLead": {
+"ar": "نساعدك في الاستفسار عن مرافق التشخيص والإقامة والعيادات التي تحتاج إليها قبل السفر.",
+"en": "We help you ask about diagnostics, patient accommodation and specialist clinics before travelling."
+},
+"env1": {
+"ar": "الاستقبال وخدمات المرضى",
+"en": "Reception & patient services"
+},
+"env2": {
+"ar": "التشخيص والتصوير الطبي",
+"en": "Diagnostics & medical imaging"
+},
+"env3": {
+"ar": "غرف المرضى والإقامة",
+"en": "Patient rooms & accommodation"
+},
+"env4": {
+"ar": "العيادات التخصصية",
+"en": "Specialist clinics"
+},
+"envNote": {
+"ar": "صور عامة لبيئات الرعاية؛ مرافق المؤسسات تختلف حسب الجهة والتخصص.",
+"en": "General healthcare imagery; actual facilities vary by provider and specialty."
+},
+"hospImgAlt": {
+"ar": "استقبال المرضى الدوليين في منشأة طبية حديثة",
+"en": "International patient reception in a modern medical facility"
+},
+"hospEyebrow": {
+"ar": "المؤسسات الطبية في تايلند",
+"en": "Healthcare institutions in Thailand"
+},
+"hospTitle": {
+"ar": "استكشف أبرز المستشفيات الدولية في تايلند.",
+"en": "Explore prominent international hospitals in Thailand."
+},
+"hospLead": {
+"ar": "من بانكوك إلى بوكيت، نساعدك على تحديد الخيارات الملائمة لاختصاصك، وطلب مراجعة لدى الجهة الطبية، ومقارنة المعلومات قبل حجز السفر. نبدأ من احتياج المريض، لا من اسم المستشفى وحده.",
+"en": "From Bangkok to Phuket, we help identify options aligned with your specialty, request a provider review and compare information before booking travel. We start with patient needs rather than hospital name alone."
+},
+"exploreSpecialties": {
+"ar": "استكشف التخصصات",
+"en": "Explore specialties"
+},
+"helpChoose": {
+"ar": "اطلب المساعدة في الاختيار",
+"en": "Get help choosing"
+},
+"filterCity": {
+"ar": "تصفية المستشفيات بحسب المدينة",
+"en": "Filter hospitals by city"
+},
+"allHospitals": {
+"ar": "جميع المستشفيات",
+"en": "All hospitals"
+},
+"phuket": {
+"ar": "بوكيت",
+"en": "Phuket"
+},
+"searchLabel": {
+"ar": "ابحث باسم المستشفى أو الاختصاص",
+"en": "Search hospital or specialty"
+},
+"searchPh": {
+"ar": "مثلاً: العظام أو MedPark",
+"en": "e.g. orthopaedics or MedPark"
+},
+"noMatch": {
+"ar": "لم نجد مستشفى مطابقاً. غيّر البحث أو اختر جميع المستشفيات.",
+"en": "No matching hospital. Change your search or select all hospitals."
+},
+"aesEyebrow": {
+"ar": "الجراحة التجميلية والتجميل الطبي في تايلند",
+"en": "Plastic surgery & medical aesthetics in Thailand"
+},
+"aesTitle": {
+"ar": "جمالٌ مدروس، ورعاية تبدأ باستشارة طبية.",
+"en": "Informed aesthetics, starting with a medical consultation."
+},
+"aesLead": {
+"ar": "ننسّق طلبات الاستشارة مع الجهات المتخصصة في بانكوك وفق أهدافك واحتياجاتك الطبية، مع التركيز على مؤهلات الطبيب وخيارات العلاج الواقعية وتخطيط التعافي.",
+"en": "We coordinate enquiries with specialist Bangkok facilities based on your goals and medical needs, emphasising clinician qualifications, realistic options and recovery planning."
+},
+"aesProvidersTitle": {
+"ar": "مستشفيات ومراكز التجميل المتخصصة",
+"en": "Specialist aesthetic hospitals & centres"
+},
+"aesProvidersLead": {
+"ar": "خيارات معروفة في بانكوك؛ نوضح مسار الاستشارة ونساعدك على السؤال عن التقدير والمتابعة.",
+"en": "Prominent Bangkok options; we help clarify consultation pathways, estimates and follow-up."
+},
+"aesBeforeTitle": {
+"ar": "قبل اتخاذ قرار إجراء تجميلي",
+"en": "Before a cosmetic procedure"
+},
+"aesBeforeText": {
+"ar": "ناقش مؤهلات الطبيب والمخاطر والبدائل والتخدير والنتائج الواقعية وخطة التعافي. لا تحجز العودة قبل مراجعة توقيت السفر الآمن مع الجرّاح؛ فالسفر والجراحة قد يزيدان خطر الجلطات.",
+"en": "Discuss clinician qualifications, risks, alternatives, anaesthesia, realistic outcomes and recovery. Confirm safe timing for return travel with your surgeon; surgery and travel may increase blood-clot risk."
+},
+"cdc": {
+"ar": "إرشادات السفر الطبي",
+"en": "Medical travel guidance (CDC)"
+},
+"wbEyebrow": {
+"ar": "برامج العافية في بانكوك",
+"en": "Wellness in Bangkok"
+},
+"wbTitle": {
+"ar": "مراكز الصحة الوقائية وطول العمر الصحي",
+"en": "Preventive health & healthspan centres"
+},
+"wbLead": {
+"ar": "نساعد على استكشاف التقييم الوقائي والبرامج الطبية الملائمة، وفق توصية الطبيب والجهة المختصة.",
+"en": "We help explore preventive assessments and appropriate programmes, subject to clinician advice and provider confirmation."
+},
+"skip": {
+"ar": "انتقل إلى المحتوى",
+"en": "Skip to content"
+},
+"topbar": {
+"ar": "تنسيق طبي دولي للمرضى العرب وعائلاتهم",
+"en": "International medical travel coordination for Arab patients and families"
+},
+"mainNav": {
+"ar": "القائمة الرئيسية",
+"en": "Main navigation"
+},
+"navHospitals": {
+"ar": "مستشفيات تايلند",
+"en": "Thailand hospitals"
+},
+"navSpecialties": {
+"ar": "الاختصاصات",
+"en": "Specialties"
+},
+"navAesthetics": {
+"ar": "التجميل",
+"en": "Aesthetics"
+},
+"navWellness": {
+"ar": "الصحة والعافية",
+"en": "Wellness"
+},
+"navPlan": {
+"ar": "خطط رحلتك",
+"en": "Plan your journey"
+},
+"navTeam": {
+"ar": "فريقنا",
+"en": "Our team"
+},
+"menu": {
+"ar": "القائمة",
+"en": "Menu"
+},
+"statsAria": {
+"ar": "خبراتنا بالأرقام",
+"en": "Our experience in numbers"
+},
+"stat1": {
+"ar": "عاماً من الخبرة الدولية للمؤسس",
+"en": "Years of founder’s international experience"
+},
+"stat2": {
+"ar": "مراكز للصحة والعافية قاد المؤسس افتتاحها في ماليزيا سابقاً",
+"en": "Previous health & wellness centre openings in Malaysia"
+},
+"stat3": {
+"ar": "طبيباً عراقياً ضمن شبكة العلاقات المهنية للمؤسس",
+"en": "Iraqi physicians in the founder’s professional network"
+},
+"stat4": {
+"ar": "مريض سنوياً في مراكز OXYZ خلال الخبرة السابقة",
+"en": "Patients annually at OXYZ centres during previous experience"
+},
+"statsNote": {
+"ar": "الأرقام وفق الملف التعريفي للشركة، ديسمبر 2026؛ وتعكس خبرات سابقة وشبكة علاقات مهنية، لا عدد مرضى Dr.xyz أو الأطباء العاملين لديها.",
+"en": "Figures from the company profile, December 2026; they describe previous experience and professional relationships, not Dr.xyz patient volumes or employed physicians."
+},
+"compassTitle": {
+"ar": "بوصلة رحلتك العلاجية",
+"en": "Your personal care compass"
+},
+"compassLead": {
+"ar": "خطوتك الأولى نحو قرار أكثر وضوحاً. حدّد الاختصاص والوجهة وهدف الزيارة، لتحصل على خريطة تنسيق مخصصة وقائمة بما تحتاج إلى استيضاحه قبل السفر، من دون إدخال اسمك أو تقاريرك الطبية.",
+"en": "Your first step towards a more informed decision. Select the specialty, destination and purpose to receive a tailored coordination roadmap and pre-travel checklist, without entering your name or medical records."
+},
+"privacyTitle": {
+"ar": "خصوصيتك محفوظة في هذه الخطوة",
+"en": "Privacy at this stage"
+},
+"privacyText": {
+"ar": "تُعد الخريطة على جهازك، ولا يُرسل شيء حتى تقرر التواصل.",
+"en": "The roadmap is created on your device. Nothing is sent until you choose to contact us."
+},
+"planStages": {
+"ar": "مراحل تخطيط الرحلة",
+"en": "Planning stages"
+},
+"planQ1": {
+"ar": "ما نوع الرعاية التي تبحث عنها؟",
+"en": "What kind of care are you looking for?"
+},
+"planQ1Note": {
+"ar": "لم تحدد الدولة بعد؟ اختر المساعدة في الاختيار.",
+"en": "Not sure about the country? Select help choosing."
+},
+"specialty": {
+"ar": "الاختصاص",
+"en": "Specialty"
+},
+"destination": {
+"ar": "الوجهة",
+"en": "Destination"
+},
+"compare": {
+"ar": "أرغب في المقارنة بين الوجهات",
+"en": "Help me compare destinations"
+},
+"continue1": {
+"ar": "متابعة تحديد الهدف",
+"en": "Continue to visit objective"
+},
+"planQ2": {
+"ar": "ما الذي تود الحصول عليه قبل السفر؟",
+"en": "What would you like before travelling?"
+},
+"planQ2Note": {
+"ar": "لا نطلب تفاصيل الحالة أو التقارير، فقط اختر هدفك العام.",
+"en": "No diagnosis or records needed; select your general objective."
+},
+"travelTimeQ": {
+"ar": "موعد السفر المتوقع",
+"en": "Expected travel time"
+},
+"companionQ": {
+"ar": "هل يسافر معك مرافق؟",
+"en": "Will you travel with a companion?"
+},
+"back": {
+"ar": "السابق",
+"en": "Back"
+},
+"continue2": {
+"ar": "متابعة احتياجات الرحلة",
+"en": "Continue to travel support"
+},
+"planQ3": {
+"ar": "كيف يمكننا دعمك وعائلتك؟",
+"en": "How can we support you and your family?"
+},
+"planQ3Note": {
+"ar": "اختر الخدمات التي ترغب في الاستفسار عن توفرها وتكلفتها، أو اتركها فارغة.",
+"en": "Choose the services you would like to ask about, or leave this section blank."
+},
+"createRoadmap": {
+"ar": "أنشئ خريطتي المبدئية",
+"en": "Create my preliminary roadmap"
+},
+"skylineAlt": {
+"ar": "صورة بانكوك الحقيقية",
+"en": "Actual Bangkok skyline photograph"
+},
+"journeyStarts": {
+"ar": "رحلتك تبدأ من هنا",
+"en": "Your journey starts here"
+},
+"notSelected": {
+"ar": "لم يحدد",
+"en": "Not selected"
+},
+"objective": {
+"ar": "الهدف",
+"en": "Objective"
+},
+"summaryNote": {
+"ar": "ستحصل على خطوات وأسئلة عملية تطابق اختياراتك. الخريطة ليست وصفة علاجية أو موعداً مؤكداً.",
+"en": "You will receive practical steps and questions matching your choices. It is not a treatment prescription or confirmed appointment."
+},
+"roadmapTitle": {
+"ar": "خريطة تنسيق رحلتك المبدئية",
+"en": "Your preliminary care coordination roadmap"
+},
+"roadmapLead": {
+"ar": "مبنية على اختياراتك، لتستخدمها في النقاش مع منسق الرعاية وطبيبك قبل اتخاذ قرار السفر.",
+"en": "Based on your selections, for discussion with your coordinator and clinician before making travel decisions."
+},
+"compareTitle": {
+"ar": "وقبل أن تختار الوجهة، هذه خيارات يمكنك استكشافها",
+"en": "Before choosing a destination, explore these pathways"
+},
+"compareNote": {
+"ar": "المقارنة أولية؛ اطلب تأكيد التخصص والتقدير والتوفر مع الجهة المعالجة.",
+"en": "This is a preliminary comparison; ask the provider to confirm the specialty, estimate and availability."
+},
+"checklistTitle": {
+"ar": "قائمة تأكيدات قبل الحجز",
+"en": "Your pre-booking checklist"
+},
+"checklistNote": {
+"ar": "ضع علامة على كل بند بعد تأكيده مع مزود الخدمة.",
+"en": "Mark each item after confirming it with the provider."
+},
+"roadmapNote": {
+"ar": "تنبيه: هذه خريطة تنسيق أولية وليست تشخيصاً أو خطة علاج أو عرض أسعار؛ جميع التقييمات والمواعيد والتكاليف والخدمات تحتاج إلى تأكيد الجهات المعالجة ومقدمي الخدمات.",
+"en": "Note: this is a preliminary coordination roadmap, not a diagnosis, treatment plan or quotation. Assessments, appointments, costs and services require provider confirmation."
+},
+"roadmapEnquiry": {
+"ar": "استخدم الخريطة لبدء الطلب",
+"en": "Use this roadmap to start an enquiry"
+},
+"print": {
+"ar": "طباعة أو حفظ PDF",
+"en": "Print or save PDF"
+},
+"edit": {
+"ar": "تعديل الاختيارات",
+"en": "Edit choices"
+},
+"approachEyebrow": {
+"ar": "نهج Dr.xyz",
+"en": "The Dr.xyz approach"
+},
+"approachTitle": {
+"ar": "ما يميّزنا هو خبرتنا داخل قطاع الرعاية الصحية.",
+"en": "Our distinction is experience within healthcare itself."
+},
+"approachLead": {
+"ar": "نجمع بين المعرفة العلمية، والخبرة في إدارة المراكز الصحية، والعلاقات المهنية مع الأطباء، وفهم احتياجات العائلة العربية. هذه الخبرات تجعل التنسيق أكثر ارتباطاً بالاحتياج الطبي للمريض، وليس بخدمات السفر وحدها.",
+"en": "We combine scientific knowledge, experience managing healthcare centres, professional physician relationships and an understanding of Arab families. That allows coordination to be centred on patient needs, not only travel services."
+},
+"approachImgAlt": {
+"ar": "فريق OXYZ في ماليزيا ضمن الخبرة السابقة لدون آدامز",
+"en": "Don Adams with the former OXYZ Malaysia team"
+},
+"approachCaption": {
+"ar": "من خبرتنا السابقة في ماليزيا",
+"en": "From our previous experience in Malaysia"
+},
+"approachCardTitle": {
+"ar": "خبرة من داخل المراكز الصحية، لا من خارجها.",
+"en": "Experience from within healthcare centres."
+},
+"approachCardText": {
+"ar": "قاد شريكنا المؤسس افتتاح أربعة فروع لمراكز OXYZ للصحة والعافية في ماليزيا، وأشرف على تطوير فرق خدمات المرضى والتدريب والتوسع. كما شارك في تنظيم برامج تعليمية ولقاءات مهنية للأطباء في ماليزيا وألمانيا. نستثمر هذه الخبرة اليوم في فهم متطلبات المؤسسات الصحية والتنسيق معها بوضوح.",
+"en": "Our co-founder previously led four OXYZ health and wellness centre openings in Malaysia, overseeing patient-service team development, training and expansion. He also contributed to medical education programmes and professional meetings in Malaysia and Germany. That experience informs how we understand and coordinate with healthcare institutions today."
+},
+"meetTeam": {
+"ar": "تعرّف على الخبرات والفريق",
+"en": "Meet our team and expertise"
+},
+"approach1": {
+"ar": "علاقات مهنية تربطك بالجهة المناسبة",
+"en": "Professional relationships that support access"
+},
+"approach1Text": {
+"ar": "نستفيد من العلاقات المهنية التي بناها فريقنا في العراق وماليزيا وألمانيا، ومن حضورنا في بانكوك، لتسهيل الاستفسار لدى الاختصاصات والجهات الصحية الملائمة.",
+"en": "We draw on professional relationships built in Iraq, Malaysia and Germany, together with our Bangkok presence, to facilitate enquiries with appropriate healthcare specialties and providers."
+},
+"approach2": {
+"ar": "قرار مبني على معلومات واضحة",
+"en": "Informed decisions before travel"
+},
+"approach2Text": {
+"ar": "نسعى إلى استيضاح إمكانية المراجعة قبل السفر، ومتطلبات الملف، وتقدير التكلفة المكتوب وما يشمله. ليتخذ المريض قراره بعد فهم الخيارات، لا تحت ضغط الحجز.",
+"en": "We help clarify pre-travel review availability, record requirements and written cost estimates, so patients can make informed decisions without booking pressure."
+},
+"approach3": {
+"ar": "رعاية تحترم خصوصية العائلة",
+"en": "Respect for patient and family privacy"
+},
+"approach3Text": {
+"ar": "نتعامل مع احتياجات المريض وعائلته باللغة العربية، ونراعي السرية عند تنسيق مشاركة التقارير. لا نطلب مستندات طبية في نموذج التواصل الأولي.",
+"en": "We support patients and families in Arabic and respect confidentiality when coordinating records. No medical records are requested in the initial enquiry."
+},
+"destEyebrow": {
+"ar": "وجهات العلاج",
+"en": "Treatment destinations"
+},
+"destTitle": {
+"ar": "تايلند أولاً، وخبرة تمتد إلى ماليزيا وألمانيا.",
+"en": "Thailand first, with experience extending to Malaysia and Germany."
+},
+"destLead": {
+"ar": "تايلند هي وجهتنا الرئيسية، وماليزيا امتداد لخبرتنا في القطاع الصحي، وألمانيا خيار للمراجعات التخصصية والرأي الطبي الثاني. نساعدك على استكشاف المسار الملائم لاحتياجك وتفضيلاتك وميزانيتك.",
+"en": "Thailand is our primary destination, Malaysia builds on our healthcare experience, and Germany offers specialist-review and second-opinion pathways. We help you explore options aligned with your needs, preferences and budget."
+},
+"altTH": {
+"ar": "نهر تشاو فرايا في بانكوك",
+"en": "Chao Phraya River, Bangkok"
+},
+"altMY": {
+"ar": "أبراج بتروناس في كوالالمبور",
+"en": "Petronas Towers in Kuala Lumpur"
+},
+"altDE": {
+"ar": "أفق مدينة دوسلدورف في ألمانيا",
+"en": "Düsseldorf skyline, Germany"
+},
+"exploreCareIn": {
+"ar": "استكشف خيارات",
+"en": "Explore care in"
+},
+"teamEyebrow": {
+"ar": "فريق Dr.xyz Global Healthcare",
+"en": "The Dr.xyz Global Healthcare team"
+},
+"teamTitle": {
+"ar": "فريق متعدد التخصصات، بخبرة دولية وفهم لاحتياجات المريض العربي.",
+"en": "A multidisciplinary team with international experience and an understanding of Arab patients."
+},
+"teamLead": {
+"ar": "تتكامل خبراتنا الطبية والإدارية والرقمية لتسهيل رحلة المريض. ولكل عضو في الفريق دور واضح: دعم التحضير للاستشارة، تطوير العلاقات الصحية، التواصل مع العائلة، أو تحسين تجربة الوصول إلى الخدمات.",
+"en": "Our medical, operational and digital expertise works together to support the patient journey. Each team member has a distinct role: consultation preparation, healthcare relations, family outreach or improving access to information and services."
+},
+"donEyebrow": {
+"ar": "القيادة التنفيذية والعلاقات الدولية · بانكوك",
+"en": "Executive leadership & international partnerships · Bangkok"
+},
+"donTitle": {
+"ar": "الشريك المؤسس | قيادة الشراكات الصحية الدولية وتطوير الأعمال",
+"en": "Co-founder | International Healthcare Partnerships & Business Development"
+},
+"donBio": {
+"ar": "يمتلك خبرة تتجاوز 15 عاماً في الأعمال الدولية، منها أكثر من عقد في قطاع الصحة والعافية. قاد سابقاً افتتاح أربعة فروع لمراكز OXYZ في ماليزيا وتطوير فرق خدمات المرضى، وشارك في تنظيم برامج تدريب ولقاءات علمية للأطباء في ماليزيا وألمانيا. حاصل على ماجستير في التكنولوجيا الحيوية، وتابع دراسات عليا في العلوم الصحية. يجمع بين خلفية علمية وخبرة تشغيلية وشبكة علاقات مهنية في العراق وجنوب شرق آسيا وأوروبا.",
+"en": "He brings more than 15 years of international business experience, including over a decade in health and wellness. Previously led four OXYZ centre openings in Malaysia, developed patient-service teams, and contributed to medical training and scientific meetings in Malaysia and Germany. He holds an MSc in Biotechnology and pursued postgraduate Health Sciences studies. His work combines scientific training, operational experience and professional relationships in Iraq, Southeast Asia and Europe."
+},
+"donF1": {
+"ar": "عاماً في الأعمال الدولية",
+"en": "Years in international business"
+},
+"donF2": {
+"ar": "مراكز قاد افتتاحها في ماليزيا سابقاً",
+"en": "Previous centre openings in Malaysia"
+},
+"donF3": {
+"ar": "لغات: العربية والإنجليزية والصينية والهولندية",
+"en": "Languages: Arabic, English, Mandarin and Dutch"
+},
+"donRole": {
+"ar": "يقود تطوير العلاقات مع المؤسسات الصحية وتنسيق التعاون بين الفرق الدولية، بما يدعم انتقال المريض بين طبيبه المحلي والجهة التي يتلقى لديها الرعاية.",
+"en": "He leads healthcare relationship development and cross-border team coordination, supporting communication between a patient’s local clinician and destination provider."
+},
+"medTitle": {
+"ar": "الخبرات الطبية والتنسيق التخصصي",
+"en": "Medical expertise & specialist coordination"
+},
+"medLead": {
+"ar": "خبرات في جراحة السمنة والجهاز الهضمي، والصحة العامة، وصحة المرأة، وتنسيق الرأي الطبي الثاني؛ لدعم التحضير للاستشارة والربط بالاختصاص الملائم.",
+"en": "Expertise in bariatric and gastrointestinal surgery, public health, women’s health and second-opinion coordination supports consultation preparation and access to the relevant specialty."
+},
+"opsTeamTitle": {
+"ar": "فريق إدارة تجربة المريض والتواصل الصحي والتقنية",
+"en": "Patient experience, healthcare communications & technology"
+},
+"opsTeamLead": {
+"ar": "فريق متخصص في استقبال استفسارات العائلات، والتواصل المهني مع الأطباء، وإنتاج المحتوى التوعوي، وتصميم الأدلة العربية، وتطوير أدوات الوصول الرقمي إلى الخدمات الصحية.",
+"en": "A team focused on family enquiries, professional clinician outreach, patient education, Arabic visual guides and digital access to healthcare services."
+},
+"storyAlt1": {
+"ar": "دون آدامز مع فريق OXYZ السابق في ماليزيا",
+"en": "Don Adams with the former OXYZ team in Malaysia"
+},
+"storyCap1": {
+"ar": "من خبرتنا السابقة في إدارة فريق الصحة والعافية في ماليزيا.",
+"en": "From our previous healthcare and wellness team experience in Malaysia."
+},
+"storyAlt2": {
+"ar": "زيارة مهنية للأطباء في ألمانيا",
+"en": "Physicians on a professional visit in Germany"
+},
+"storyCap2": {
+"ar": "من مشاركاتنا السابقة في برامج التدريب الطبي والزيارات المهنية في ألمانيا.",
+"en": "From previous medical training and professional visits in Germany."
+},
+"storyTitle": {
+"ar": "علاقات بُنيت من العمل الميداني والتعاون العلمي.",
+"en": "Relationships built through healthcare operations and scientific collaboration."
+},
+"storyText": {
+"ar": "سبق لفريقنا التعاون مع أطباء وكوادر صحية في برامج دولية ساعدت على تنسيق سفر مرضى من العراق ولبنان وجنوب أفريقيا إلى ماليزيا، إلى جانب خبرة في أسواق الصين وإندونيسيا. هذه التجربة، مع زياراتنا العلمية وشبكة العلاقات المهنية، تدعم قدرتنا على فهم تحديات التنسيق بين البلدان.",
+"en": "Our team’s previous collaborations with physicians and healthcare professionals supported journeys to Malaysia from Iraq, Lebanon and South Africa, alongside experience in China and Indonesia. Those experiences, scientific visits and professional relationships inform our understanding of cross-border coordination."
+},
+"contactTeam": {
+"ar": "تواصل مع فريقنا",
+"en": "Contact our team"
+},
+"journeyEyebrow": {
+"ar": "رحلتك مع Dr.xyz",
+"en": "Your journey with Dr.xyz"
+},
+"journeyTitle": {
+"ar": "رحلة منظمة، من أول استفسار حتى العودة إلى بلدك.",
+"en": "A coordinated journey, from your first enquiry to your return home."
+},
+"journeyLead": {
+"ar": "في كل مرحلة يرافقك مسار واضح للتواصل مع فريقنا والجهة الطبية، مع استيضاح الخطوات والمواعيد والتكاليف والاحتياجات قبل الالتزام بالسفر.",
+"en": "At every stage, you have a clear route to contact our team and the medical provider, clarifying steps, appointments, costs and needs before committing to travel."
+},
+"familyEyebrow": {
+"ar": "لك ولعائلتك في بانكوك",
+"en": "For you and your family in Bangkok"
+},
+"familyTitle": {
+"ar": "نهتم بتفاصيل رحلتك، كما نهتم بوضوح المسار الطبي.",
+"en": "We care about the details of your journey as well as clarity of your medical pathway."
+},
+"familyText": {
+"ar": "ندرك أهمية وجود منسّق يتحدث العربية ويفهم احتياجات المريض وعائلته بعيداً عن الوطن. لذلك نساعد في استيضاح خدمات الترجمة والإقامة والتنقل، بالتوازي مع تنسيق المواعيد الطبية.",
+"en": "We understand the importance of an Arabic-speaking coordinator who appreciates patients’ and families’ needs away from home. We help arrange interpretation, accommodation and transport enquiries alongside medical appointments."
+},
+"familyBefore": {
+"ar": "استيضاح الموعد والتكلفة والوثائق المطلوبة.",
+"en": "Clarify appointments, costs and required documents."
+},
+"duringStay": {
+"ar": "أثناء الإقامة",
+"en": "During your stay"
+},
+"duringText": {
+"ar": "طلب خدمات الترجمة والمساعدة في تنسيق احتياجات الإقامة والتنقل والمرافق، حسب التوفر والاتفاق.",
+"en": "Request interpretation and help coordinate accommodation, transport and companion needs, as available and agreed."
+},
+"afterHome": {
+"ar": "بعد العودة",
+"en": "After returning home"
+},
+"afterText": {
+"ar": "التواصل بشأن ملخص الزيارة والمتابعة الموصى بها من الجهة المعالجة.",
+"en": "Communicate about visit summaries and provider-recommended follow-up."
+},
+"familyCta": {
+"ar": "خطط لرحلتك مع فريقنا",
+"en": "Plan your journey with our team"
+},
+"nightAlt": {
+"ar": "صورة حقيقية لمدينة بانكوك ليلاً عند حديقة بنجاكيتي",
+"en": "Actual photograph of Bangkok at night near Benjakitti Park"
+},
+"bkkLabel": {
+"ar": "بانكوك · تايلند",
+"en": "Bangkok · Thailand"
+},
+"bookEyebrow": {
+"ar": "قبل أن تحجز تذكرتك",
+"en": "Before you book your flight"
+},
+"bookTitle": {
+"ar": "اعرف تفاصيل رحلتك قبل مغادرة بلدك.",
+"en": "Know your care journey before leaving home."
+},
+"bookLead": {
+"ar": "نرتّب طلبك بحيث تعرف ما الذي تحتاج إليه وما الذي أكدته الجهة المعالجة، وما يحتاج إلى تقييم إضافي.",
+"en": "We organise your enquiry so you know what is needed, what the provider has confirmed and what requires further review."
+},
+"bookCta": {
+"ar": "اطلب تنسيق رحلتك",
+"en": "Request care coordination"
+},
+"book1t": {
+"ar": "الاختصاص والمستشفى",
+"en": "Specialty and hospital"
+},
+"book1": {
+"ar": "نستوضح القسم الطبي المناسب بحسب المعلومات المتاحة ونطلب تأكيد إمكانية المراجعة.",
+"en": "Clarify the appropriate specialty from available information and request confirmation of review availability."
+},
+"book2t": {
+"ar": "التقارير والمواعيد",
+"en": "Records and appointments"
+},
+"book2": {
+"ar": "نعرفك على التقارير المطلوبة وننسّق موعدك لدى الجهة المعالجة حسب التوفر.",
+"en": "Clarify required records and coordinate appointments subject to availability."
+},
+"book3t": {
+"ar": "تقدير التكلفة",
+"en": "Cost estimate"
+},
+"book3": {
+"ar": "نطلب تقديراً مكتوباً، ونوضح ما يشمله وما قد يُحتسب منفصلاً لدى المستشفى.",
+"en": "Request a written estimate and clarify inclusions and possible separate charges."
+},
+"book4t": {
+"ar": "المرافق والإقامة والمتابعة",
+"en": "Companions, accommodation and follow-up"
+},
+"book4": {
+"ar": "نساعد في تنسيق الاحتياجات العملية للمريض وعائلته وفق الاتفاق والتقييم الطبي.",
+"en": "Help coordinate practical patient and family needs as agreed and subject to clinical review."
+},
+"enqEyebrow": {
+"ar": "نموذج المريض الدولي",
+"en": "International patient enquiry"
+},
+"enqTitle": {
+"ar": "ابدأ طلبك، ونحن نساعدك في ترتيب المسار المناسب.",
+"en": "Start your enquiry; we’ll help coordinate the appropriate pathway."
+},
+"enqLead": {
+"ar": "عرّفنا باحتياجك العام لنتمكن من توجيه استفسارك إلى الفريق المختص. راجع تفاصيل الطلب، ثم أرسلها بنفسك إلى منسقنا العربي عبر واتساب في بانكوك.",
+"en": "Tell us your general needs so we can direct your enquiry to the appropriate team. Review your request and send it yourself to our Arabic-speaking Bangkok coordinator via WhatsApp."
+},
+"enqP1": {
+"ar": "اختر وجهتك والاختصاص الذي تبحث عنه.",
+"en": "Choose your destination and specialty."
+},
+"enqP2": {
+"ar": "حدد إن كنت بحاجة إلى استشارة أو رأي ثانٍ أو تقدير تكلفة.",
+"en": "Specify whether you need a consultation, second opinion or estimate."
+},
+"enqP3": {
+"ar": "لا نطلب تقارير طبية أو جواز سفر في هذه المرحلة.",
+"en": "No medical records or passport details at this stage."
+},
+"callOffice": {
+"ar": "اتصل بمكتب بانكوك",
+"en": "Call our Bangkok office"
+},
+"emergency": {
+"ar": "هذا النموذج ليس خدمة طوارئ أو تشخيصاً طبياً. إذا كانت الحالة عاجلة، اتصل بخدمات الطوارئ المحلية أو توجه إلى أقرب قسم طوارئ.",
+"en": "This is not an emergency or diagnostic service. For urgent concerns, contact your local emergency services or visit the nearest emergency department."
+},
+"fContact": {
+"ar": "بيانات التواصل",
+"en": "Contact details"
+},
+"fStep1": {
+"ar": "المرحلة 1 من 3 · الحقول المميزة مطلوبة",
+"en": "Step 1 of 3 · Marked fields are required"
+},
+"fName": {
+"ar": "الاسم أو الاسم المفضل",
+"en": "Name or preferred name"
+},
+"fNamePh": {
+"ar": "اكتب اسمك",
+"en": "Your name"
+},
+"fFor": {
+"ar": "الطلب لمن؟",
+"en": "Who is the enquiry for?"
+},
+"fMe": {
+"ar": "لي شخصياً",
+"en": "Myself"
+},
+"fFamily": {
+"ar": "أحد أفراد العائلة",
+"en": "Family member"
+},
+"fClin": {
+"ar": "مريض أحيله كطبيب",
+"en": "A patient I refer as a clinician"
+},
+"fCountry": {
+"ar": "بلد الإقامة",
+"en": "Country of residence"
+},
+"saudi": {
+"ar": "السعودية",
+"en": "Saudi Arabia"
+},
+"uae": {
+"ar": "الإمارات",
+"en": "UAE"
+},
+"kuwait": {
+"ar": "الكويت",
+"en": "Kuwait"
+},
+"qatar": {
+"ar": "قطر",
+"en": "Qatar"
+},
+"bahrain": {
+"ar": "البحرين",
+"en": "Bahrain"
+},
+"oman": {
+"ar": "عُمان",
+"en": "Oman"
+},
+"jordan": {
+"ar": "الأردن",
+"en": "Jordan"
+},
+"lebanon": {
+"ar": "لبنان",
+"en": "Lebanon"
+},
+"egypt": {
+"ar": "مصر",
+"en": "Egypt"
+},
+"other": {
+"ar": "بلد آخر",
+"en": "Other"
+},
+"fLang": {
+"ar": "لغة التواصل",
+"en": "Preferred language"
+},
+"arabic": {
+"ar": "العربية",
+"en": "Arabic"
+},
+"english": {
+"ar": "الإنجليزية",
+"en": "English"
+},
+"fTime": {
+"ar": "وقت التواصل المناسب",
+"en": "Preferred contact time"
+},
+"anyTime": {
+"ar": "أي وقت",
+"en": "Any time"
+},
+"morning": {
+"ar": "صباحاً",
+"en": "Morning"
+},
+"evening": {
+"ar": "مساءً",
+"en": "Evening"
+},
+"fNext1": {
+"ar": "التالي: تفاصيل الرحلة",
+"en": "Next: travel details"
+},
+"fDestTitle": {
+"ar": "وجهتك واحتياجك",
+"en": "Destination and needs"
+},
+"fStep2": {
+"ar": "المرحلة 2 من 3 · معلومات عامة فقط",
+"en": "Step 2 of 3 · General information only"
+},
+"fDest": {
+"ar": "الوجهة المفضلة",
+"en": "Preferred destination"
+},
+"fAdvise": {
+"ar": "ساعدوني بالاختيار",
+"en": "Please advise"
+},
+"fSpec": {
+"ar": "الاختصاص المطلوب",
+"en": "Requested specialty"
+},
+"fProvider": {
+"ar": "المستشفى أو المركز المفضل في تايلند (اختياري)",
+"en": "Preferred hospital or centre in Thailand (optional)"
+},
+"fNeed": {
+"ar": "ما الذي تحتاجه؟",
+"en": "What do you need?"
+},
+"firstConsult": {
+"ar": "استشارة أولية",
+"en": "First consultation"
+},
+"planVisit": {
+"ar": "ترتيب زيارة",
+"en": "Plan a visit"
+},
+"fTravel": {
+"ar": "الوقت المتوقع للسفر",
+"en": "Expected travel time"
+},
+"notSureYet": {
+"ar": "لم أحدد بعد",
+"en": "Not sure yet"
+},
+"fComp": {
+"ar": "هل يوجد مرافق؟",
+"en": "Travelling with a companion?"
+},
+"yes": {
+"ar": "نعم",
+"en": "Yes"
+},
+"no": {
+"ar": "لا",
+"en": "No"
+},
+"notSure": {
+"ar": "لم أحدد بعد",
+"en": "Not sure"
+},
+"fSupport": {
+"ar": "احتياجات التنسيق (اختياري)",
+"en": "Coordination needs (optional)"
+},
+"fPrivacy": {
+"ar": "فقط أضف معلومات عامة. لا تذكر التشخيص أو الأدوية أو أي بيانات تعريفية للمريض، وأرسل الوثائق حصراً عبر القناة الخاصة التي يحددها فريقنا.",
+"en": "Share only general information. Do not include diagnoses, medicines or identifying patient records. Use the private channel agreed with our team."
+},
+"fReview": {
+"ar": "مراجعة الطلب",
+"en": "Review enquiry"
+},
+"fReviewTitle": {
+"ar": "راجع معلوماتك قبل التواصل",
+"en": "Review before contacting us"
+},
+"fStep3": {
+"ar": "المرحلة 3 من 3 · لن يتم إرسال أي شيء تلقائياً",
+"en": "Step 3 of 3 · Nothing is sent automatically"
+},
+"fConsent": {
+"ar": "أوافق على مشاركة هذا الملخص مع فريق Dr.xyz عبر واتساب لغرض التواصل معي وتنسيق طلبي. أعلم أنني أستطيع مراجعة النص في واتساب قبل الإرسال.",
+"en": "I agree to share this summary with the Dr.xyz team via WhatsApp to contact me about my enquiry. I can review the message in WhatsApp before sending."
+},
+"fNoStore": {
+"ar": "هذه الصفحة لا تخزن البيانات ولا ترسلها إلى خادم Dr.xyz. عند الضغط، سيفتح واتساب برسالة جاهزة؛ اضغط الإرسال هناك بنفسك. إذا رغبت، احذف أي معلومات لا تريد مشاركتها.",
+"en": "This page does not store your data or submit it to a Dr.xyz server. The button opens a prefilled WhatsApp message; send it yourself there. Remove anything you do not want to share."
+},
+"fEdit": {
+"ar": "تعديل البيانات",
+"en": "Edit details"
+},
+"fSend": {
+"ar": "افتح واتساب لإرسال الطلب",
+"en": "Open WhatsApp to send"
+},
+"faqEyebrow": {
+"ar": "أسئلة المريض وعائلته",
+"en": "Patient and family questions"
+},
+"faqTitle": {
+"ar": "ما الذي تريد معرفته قبل السفر؟",
+"en": "What do you want to know before travel?"
+},
+"partnerTitle": {
+"ar": "للأطباء والمستشفيات",
+"en": "For clinicians and hospitals"
+},
+"partnerText": {
+"ar": "هل ترغب بإحالة مريض أو مناقشة شراكة؟ لدينا مسار منفصل للإحالات المهنية، مع تنسيق الموافقة ومشاركة السجلات عبر قنوات متفق عليها.",
+"en": "Referring a patient or discussing a partnership? We offer a separate professional pathway with consent and agreed record-sharing channels."
+},
+"partnerCta": {
+"ar": "استفسار شراكة",
+"en": "Partnership enquiry"
+},
+"footerAbout": {
+"ar": "جزء من عائلة DRAZ. تنسيق المرضى الدوليين من بانكوك إلى تايلند وماليزيا وألمانيا.",
+"en": "Part of the DRAZ family. International patient coordination from Bangkok to Thailand, Malaysia and Germany."
+},
+"fServices": {
+"ar": "خدمات المرضى",
+"en": "Patient services"
+},
+"chooseDest": {
+"ar": "اختر وجهتك",
+"en": "Choose your destination"
+},
+"programmes": {
+"ar": "البرامج الطبية",
+"en": "Medical programmes"
+},
+"contactUs": {
+"ar": "تواصل معنا",
+"en": "Contact us"
+},
+"partnerships": {
+"ar": "الشراكات المهنية",
+"en": "Professional partnerships"
+},
+"credits": {
+"ar": "مصادر الصور الفوتوغرافية وحقوق استخدامها",
+"en": "Photography sources and credits"
+},
+"responsive": {
+"ar": "عرض بأبعاد ملائمة",
+"en": "Displayed at responsive size"
+},
+"teamPhotosCredit": {
+"ar": "صور الفريق والمراكز السابقة من ملف Dr.xyz التعريفي.",
+"en": "Team and previous-centre photographs supplied in Dr.xyz’s profile."
+},
+"footerDisclaimer": {
+"ar": "Dr.xyz تنسّق الرعاية ولا تقدم تشخيصاً أو علاجاً أو ضماناً للنتائج. يخضع التقييم والأسعار والمواعيد لتأكيد الجهة الطبية.",
+"en": "Dr.xyz coordinates care and does not provide diagnosis, treatment or guarantees of outcomes. Reviews, costs and appointments are subject to provider confirmation."
+},
+"lName": {
+"ar": "الاسم",
+"en": "Name"
+},
+"lFor": {
+"ar": "الطلب لمن",
+"en": "Enquiry for"
+},
+"lResidence": {
+"ar": "بلد الإقامة",
+"en": "Residence"
+},
+"lLanguage": {
+"ar": "اللغة",
+"en": "Language"
+},
+"lTime": {
+"ar": "وقت التواصل",
+"en": "Contact time"
+},
+"lProvider": {
+"ar": "المؤسسة الصحية المفضلة",
+"en": "Preferred provider"
+},
+"lPurpose": {
+"ar": "الهدف",
+"en": "Purpose"
+},
+"lTravel": {
+"ar": "وقت السفر",
+"en": "Travel time"
+},
+"lCompanion": {
+"ar": "مرافق",
+"en": "Companion"
+},
+"msgCare": {
+"ar": "طلب التنسيق: ",
+"en": "Care enquiry: "
+},
+"msgSupport": {
+"ar": "احتياجات التنسيق",
+"en": "Coordination needs"
+},
+"msgHello": {
+"ar": "مرحباً فريق Dr.xyz، أرغب في طلب تواصل لتنسيق رحلة علاجية.",
+"en": "Hello Dr.xyz, I would like to request medical travel coordination."
+},
+"msgEnd": {
+"ar": "يرجى التواصل معي لتحديد الخطوة التالية.",
+"en": "Please contact me to discuss the next step."
+},
+"msgNote": {
+"ar": "تم فتح طلبك في واتساب. لا يعتبر الطلب مرسلاً إلى أن تضغط إرسال داخل واتساب.",
+"en": "Your request will open in WhatsApp. It is not sent until you press Send there."
+},
+"noteTH": {
+"ar": "تايلند: نبدأ من مكتب التنسيق في بانكوك، ونطلب توضيح القسم والموعد من الجهة المعالجة.",
+"en": "Thailand: start from our Bangkok coordination office and request confirmation of the department and appointment."
+},
+"noteMY": {
+"ar": "ماليزيا: نستفيد من خبرة الفريق السابقة في القطاع الطبي والصحة والعافية لاستيضاح خيارات المراجعة المناسبة.",
+"en": "Malaysia: draw on the team’s previous medical and wellness experience to explore suitable review options."
+},
+"noteDE": {
+"ar": "ألمانيا: اطلب توضيح إمكانية الرأي الطبي الثاني أو مراجعة التخصص المطلوب قبل ترتيب سفرك.",
+"en": "Germany: clarify specialist review or second-opinion availability before arranging travel."
+},
+"noteCompare": {
+"ar": "إذا لم تحدد الدولة، اطلب مقارنة مبدئية بين تايلند وماليزيا وألمانيا وفق احتياجك والتخصص وتوفر الجهة والتقدير.",
+"en": "If undecided, request an initial comparison of Thailand, Malaysia and Germany based on your specialty, needs, availability and estimates."
+},
+"noteFirst": {
+"ar": "اطلب معرفة إمكانية الاستشارة الأولية، والتقارير التي يطلبها الاختصاصي، وهل يمكن إجراء جزء من المراجعة قبل السفر.",
+"en": "Ask about initial consultation availability, required documents and whether review can begin before travel."
+},
+"noteSecond": {
+"ar": "اطلب ملاحظات حول إمكانية رأي طبي ثانٍ، وطريقة إرسال التقارير، وكيفية استلام الرد لمناقشته مع طبيبك.",
+"en": "Ask about second-opinion availability, record-sharing arrangements and how to receive the response for discussion with your clinician."
+},
+"noteEstimate": {
+"ar": "اطلب تقديراً مكتوباً من الجهة المعالجة يوضح العملة وما يشمله، والخدمات الأخرى التي قد تُحسب مستقلة.",
+"en": "Request a written provider estimate stating the currency, inclusions and possible separate charges."
+},
+"noteVisit": {
+"ar": "اطلب تأكيد الموعد والقسم ومكان الوصول قبل الالتزام بحجز الطيران والإقامة.",
+"en": "Request confirmation of appointment, department and arrival location before committing to flights and accommodation."
+},
+"travelTime": {
+"ar": "موعد السفر",
+"en": "Travel time"
+},
+"companions": {
+"ar": "المرافق",
+"en": "Companions"
+},
+"travelUnsure": {
+"ar": "لم تحدد موعد السفر بعد؛ ابدأ بطلب التقييم والتقدير دون الالتزام بحجز.",
+"en": "You have not decided when to travel; start with review and an estimate before booking."
+},
+"travelWindow": {
+"ar": "موعد السفر الذي تفضله: ",
+"en": "Your preferred travel window: "
+},
+"travelWindowEnd": {
+"ar": "؛ لا تحجز قبل التأكيد.",
+"en": "; avoid booking before confirmation."
+},
+"compYes": {
+"ar": "اطلب توضيح ترتيبات المرافق، الإقامة والانتقالات حسب الاتفاق.",
+"en": "Ask about companion arrangements, accommodation and transport as agreed."
+},
+"compNo": {
+"ar": "استوضح طريقة الوصول ونقطة التواصل في الوجهة إذا كنت تسافر بمفردك.",
+"en": "Clarify arrival arrangements and your coordination contact if travelling alone."
+},
+"compUnsure": {
+"ar": "حدد لاحقاً إن كنت بحاجة إلى مرافق وما احتياجاته.",
+"en": "Decide later whether you need a companion and any companion arrangements."
+},
+"stageBefore": {
+"ar": "قبل السفر: مراجعة أولية",
+"en": "Before travel: initial review"
+},
+"stageSpecialty": {
+"ar": "الاختصاص والموعد",
+"en": "Specialty and appointment"
+},
+"stageFamily": {
+"ar": "ترتيبات المريض والعائلة",
+"en": "Patient and family arrangements"
+},
+"supportSelected": {
+"ar": "احتياجات اخترتها للاستفسار: ",
+"en": "Support you selected to ask about: "
+},
+"supportNone": {
+"ar": "لم تختر خدمات إضافية؛ يمكن مناقشة الخيارات مع المنسق عند الحاجة.",
+"en": "No additional services selected; discuss options with the coordinator if needed."
+},
+"after1": {
+"ar": "اطلب ملخصاً من الجهة المعالجة وتعليمات المتابعة الموصى بها.",
+"en": "Request a visit summary and recommended follow-up from the provider."
+},
+"after2": {
+"ar": "اتفق مع طبيبك المحلي على متابعة ما يحتاج إلى متابعة قبل العودة.",
+"en": "Agree on any necessary follow-up with your local clinician."
+},
+"after3": {
+"ar": "احتفظ ببيانات الاتصال المعتمدة للجهة المعالجة والمنسق.",
+"en": "Keep the provider’s and coordinator’s confirmed contact information."
+},
+"check1": {
+"ar": "تأكيد الاختصاص والجهة المعالجة والموعد أو إمكانية المراجعة.",
+"en": "Confirm the relevant specialty, provider and appointment or review availability."
+},
+"check2": {
+"ar": "استلام متطلبات التقارير وطريقة مشاركتها بشكل مناسب وآمن.",
+"en": "Receive record requirements and agree on an appropriate, secure sharing method."
+},
+"check3": {
+"ar": "استلام تقدير مكتوب للخدمات وما يشمله وما يُدفع منفصلاً.",
+"en": "Receive a written service estimate with inclusions and separate charges."
+},
+"check4": {
+"ar": "تأكيد احتياجات السفر والإقامة والمرافق قبل أي حجز.",
+"en": "Confirm travel, accommodation and companion needs before booking."
+},
+"check5": {
+"ar": "تأكيد توفر وتكلفة: ",
+"en": "Confirm availability and cost of: "
+},
+"check6": {
+"ar": "استيضاح المتابعة واتصال الجهة الطبية بعد الزيارة.",
+"en": "Clarify follow-up and provider contact after the visit."
+},
+"confirmed": {
+"ar": "أكدت ",
+"en": "Confirmed "
+},
+"of": {
+"ar": " من أصل ",
+"en": " of "
+},
+"items": {
+"ar": " بنود.",
+"en": " items."
+}
+}
