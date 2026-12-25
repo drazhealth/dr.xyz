@@ -7,7 +7,7 @@ import { pageOf, titleOf } from "@/lib/page";
 
 type P = { params: Promise<{ locale: string }> };
 export const generateMetadata = ({ params }: P) => titleOf(params, (t) => t.destEyebrow);
-const HERO: Record<string, string> = { TH: "/images/places/bangkok-night.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
+const HERO: Record<string, string> = { TH: "/images/places/bangkok-sunset.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
 const PLACE: Record<string, string> = { TH: "/images/real/thailand-islands.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
 
 export default async function Destinations({ params }: P) {
