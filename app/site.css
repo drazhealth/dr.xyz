@@ -1121,3 +1121,4 @@ html[lang="ar"] .enq2__title { line-height: 1.45; }
   .pl__nav .pl__next { flex: 1; }
 }
 @media print { .pl, .pl__intro, .enq2__crumbs, .rm__actions, .wafloat { display: none !important; } .rm { margin: 0; } }
+.phero__media img[src*="germany-lab"] { object-position: 50% 38%; }
