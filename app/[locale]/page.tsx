@@ -66,7 +66,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     {
       img: "/images/real/brain-scan.webp",
       icon: <ShieldCheck size={20} strokeWidth={1.75} />,
-      title: x("الصحة والعافية وطول العمر الصحي", "Wellness & healthspan"),
+      title: x("إطالة العمر البيولوجي", "Biological longevity"),
       text: x("الفحوصات الشاملة والوقاية والصحة الأيضية وجودة الحياة.", "Health assessments, prevention, metabolic health and quality of life."),
       href: "/wellness",
       links: [["check", "/specialties/check"], ["wellness", "/specialties/wellness"], ["diabetes", "/specialties/diabetes"]],
