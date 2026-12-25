@@ -87,10 +87,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <section className="xhero xhero--bg xhero--live">
         <HeroSlides
           slides={[
+            { src: "/images/real/thai-doctors.webp", k: "docs" },
+            { src: "/images/real/cath-lab.webp", k: "cath" },
+            { src: "/images/real/thai-surgical-team.webp", k: "surg" },
             { src: "/images/places/bangkok-sunset.webp", k: "bkk" },
-            { src: "/images/places/bangkok-night.webp", k: "night" },
-            { src: "/images/places/kuala-lumpur.webp", k: "kl" },
-            { src: "/images/places/dusseldorf.webp", k: "de" },
           ]}
         />
         <Signature id="hero" className="xhero__sign is-writing" />

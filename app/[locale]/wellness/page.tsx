@@ -11,7 +11,7 @@ export default async function Wellness({ params }: P) {
   const { locale, t, L } = await pageOf(params);
   return (
     <>
-      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.navWellness }]} eyebrow={t.wellEyebrow} title={t.wellTitle} lead={t.wellLead} image="/images/story/malaysia-history.webp" imageAlt={t.wellCentreAlt}>
+      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.navWellness }]} eyebrow={t.wellEyebrow} title={t.wellTitle} lead={t.wellLead} image="/images/real/brain-scan.webp" imageAlt={tr({ ar: "جهاز فحص لصحة الدماغ أمام شاشة تحليل", en: "Brain wellness scanning headset in front of an analysis screen" }, locale)}>
         <div className="actions">
           <Link className="btn" href={L("/specialties/wellness")}>
             {t.wellCta1} <Arrow />
@@ -31,6 +31,20 @@ export default async function Wellness({ params }: P) {
             </div>
           ))}
         </div>
+      </section>
+      <section className="section wrap wgal-sec">
+        <ul className="wgal">
+          {[
+            { src: "/images/real/colon-therapy.webp", ar: "غرفة جلسات تنظيف القولون", en: "Colon cleansing therapy room", k: "colon" },
+            { src: "/images/real/aps-machine.webp", ar: "أجهزة علاجية في مركز العافية", en: "Wellness treatment devices", k: "aps" },
+            { src: "/images/real/facial-spa.webp", ar: "جلسة عناية بالبشرة", en: "Facial care session", k: "spa" },
+            { src: "/images/real/facial-guasha.webp", ar: "تدليك الوجه بحجر غوا شا", en: "Gua sha facial massage", k: "gua" },
+          ].map((g, i) => (
+            <li key={g.k} className={`wgal__item wgal__item--${g.k} reveal`} style={{ ["--d" as string]: i }}>
+              <Pic src={g.src} alt={tr({ ar: g.ar, en: g.en }, locale)} sizes="(min-width: 900px) 300px, 50vw" />
+            </li>
+          ))}
+        </ul>
       </section>
       <section className="section section--tint">
         <div className="wrap split">

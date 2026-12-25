@@ -1348,3 +1348,20 @@ html.js .reveal:not(.is-in) :is(.svc__media, .dest2__media, .hosp__media, .tcard
   .tcards .tcard__role { margin: 16px 20px 20px; }
   .tcards .tcard__text:last-child { padding-bottom: 20px; }
 }
+
+/* ===== Real photos (Dec 2026): hero slide framing + wellness gallery ===== */
+.xhero--live .xhero__bg .xslide--docs img { object-position: 62% 30%; }
+.xhero--live .xhero__bg .xslide--cath img { object-position: 60% 50%; }
+.xhero--live .xhero__bg .xslide--surg img { object-position: 70% 40%; }
+[dir="rtl"] .xhero--live .xhero__bg .xslide--docs img { object-position: 30% 30%; }
+.wgal-sec { padding-top: 0; }
+.wgal { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.wgal__item { position: relative; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; background: #f3f6fa; }
+.wgal__item img { width: 100%; height: 100%; object-fit: cover; transition: scale 0.8s var(--ease); }
+.wgal__item:hover img { scale: 1.04; }
+.wgal__item--aps { background: #fff; border: 1px solid #e4eaf2; }
+.wgal__item--aps img { object-fit: contain; padding: 18px; }
+.wgal__item--colon img { object-position: 35% 50%; }
+@media (max-width: 760px) { .wgal { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
+.phero__media img[src*="brain-scan"] { object-position: 38% 50%; }
+@media (max-width: 760px) { .xhero--live .xhero__bg .xslide--docs img, [dir="rtl"] .xhero--live .xhero__bg .xslide--docs img { object-position: 48% 30%; } }
