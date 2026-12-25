@@ -91,7 +91,6 @@ export function ProviderCard({ p, locale, t, i = 0 }: { p: Provider; locale: Loc
       {photo ? (
         <figure className="pcard__media">
           <Pic src={photo} alt={tr(p.name, locale)} sizes="(min-width: 900px) 45vw, 90vw" />
-          <figcaption>{t.actualPhoto}</figcaption>
         </figure>
       ) : (
         <div className="pcard__media pcard__media--brand" aria-hidden="true">

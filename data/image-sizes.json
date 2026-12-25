@@ -314,5 +314,101 @@
  "/images/hospitals/yanhee.webp": [
   1600,
   1200
+ ],
+ "/images/care/diabetes.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/bariatric.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/ivf.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/heart.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/oncology.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/ortho.webp": [
+  1600,
+  1066
+ ],
+ "/images/care/checkup.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/wellness.webp": [
+  1600,
+  1066
+ ],
+ "/images/care/second-opinion.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/neuro.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/urology.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/skin.webp": [
+  1600,
+  1066
+ ],
+ "/images/care/dental.webp": [
+  1600,
+  1066
+ ],
+ "/images/care/eye.webp": [
+  1600,
+  1066
+ ],
+ "/images/care/gi.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/plastic.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/nutrition.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/strength.webp": [
+  1600,
+  1066
+ ],
+ "/images/care/sleep.webp": [
+  1600,
+  1066
+ ],
+ "/images/care/healthspan.webp": [
+  1600,
+  1066
+ ],
+ "/images/care/hair.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/specialist.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/wellness-home.webp": [
+  1600,
+  1067
+ ],
+ "/images/care/aesthetics-home.webp": [
+  1600,
+  1066
  ]
 }

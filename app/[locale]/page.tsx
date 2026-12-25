@@ -46,7 +46,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
   const services = [
     {
-      img: "/images/care/atlas-5-2.webp",
+      img: "/images/care/specialist.webp",
       icon: <Building2 size={20} strokeWidth={1.75} />,
       title: x("العلاج التخصصي", "Specialist medical care"),
       text: x("المستشفيات والتخصصات الجراحية والطبية، مع مراجعة التقارير قبل السفر.", "Hospitals, surgery and medical specialties, with your reports reviewed before travel."),
@@ -54,7 +54,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       links: [["heart", "/specialties/heart"], ["cancer", "/specialties/cancer"], ["ortho", "/specialties/ortho"]],
     },
     {
-      img: "/images/care/atlas-6-0.webp",
+      img: "/images/care/aesthetics-home.webp",
       icon: <HeartHandshake size={20} strokeWidth={1.75} />,
       title: x("التجميل الطبي والجراحة التجميلية", "Medical aesthetics & plastic surgery"),
       text: x("مراكز متخصصة للوجه والجسم والبشرة والأسنان، تبدأ باستشارة طبية.", "Specialty centres for face, body, skin and dentistry, starting with a medical consultation."),
@@ -62,7 +62,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       links: [["aesthetic", "/specialties/aesthetic"], ["derma", "/specialties/derma"], ["dental", "/specialties/dental"]],
     },
     {
-      img: "/images/places/wellness-cinema.webp",
+      img: "/images/care/wellness-home.webp",
       icon: <ShieldCheck size={20} strokeWidth={1.75} />,
       title: x("الصحة والعافية وطول العمر الصحي", "Wellness & healthspan"),
       text: x("الفحوصات الشاملة والوقاية والصحة الأيضية وجودة الحياة.", "Health assessments, prevention, metabolic health and quality of life."),

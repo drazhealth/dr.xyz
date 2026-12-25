@@ -23,6 +23,7 @@ const CREDITS: [string, string, string, string, string?][] = [
   ["BNH Hospital (2026 Jul) - IMG 01", "https://commons.wikimedia.org/wiki/File:BNH_Hospital_%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B8%9E%E0%B8%A2%E0%B8%B2%E0%B8%9A%E0%B8%B2%E0%B8%A5%E0%B8%9A%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AD%E0%B8%8A_(2026_Jul)_-_IMG_01.jpg", "Chainwit.", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"],
   ["Kamol Cosmetic Hospital.jpg", "https://commons.wikimedia.org/wiki/File:Kamol_Cosmetic_Hospital.jpg", "Branbfh", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"],
   ["Yanhee Hospital 01", "https://commons.wikimedia.org/wiki/File:%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B8%9E%E0%B8%A2%E0%B8%B2%E0%B8%9A%E0%B8%B2%E0%B8%A5%E0%B8%A2%E0%B8%B1%E0%B8%99%E0%B8%AE%E0%B8%B5_01.jpg", "Dharmadana", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"],
+  ["Specialty, aesthetics and wellness photographs", "https://www.pexels.com/license/", "Pexels contributors", "Pexels License", "https://www.pexels.com/license/"],
 ];
 
 export default async function Credits({ params }: P) {
