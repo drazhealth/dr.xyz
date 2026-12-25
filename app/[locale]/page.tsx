@@ -83,10 +83,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </div>
         <div className="xwrap xhero__center">
           <div className="xhero__copy reveal">
-            <p className="xhero__place">
-              <MapPin size={16} strokeWidth={2} aria-hidden="true" />
-              {t.heroEyebrow}
-            </p>
             <h1 className="xhero__title">
               {t.heroTitle} <span>{t.heroAccent}</span>
             </h1>

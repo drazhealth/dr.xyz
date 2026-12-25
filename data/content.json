@@ -2659,6 +2659,29 @@
  ],
  "doctors": [
   {
+   "photo": "portrait-azhar.jpg",
+   "name": {
+    "en": "Dr. Azhar Abdulkaddum Al-Adhub",
+    "ar": "د. أزهار عبد الكاظم العضب"
+   },
+   "title": {
+    "en": "Obstetrics, Gynaecology & Women’s Health",
+    "ar": "اختصاص النسائية والتوليد وصحة المرأة"
+   },
+   "location": {
+    "en": "Iraq",
+    "ar": "العراق"
+   },
+   "experience": {
+    "en": "Co-founder of Al-Hadarat Hospital and owner of Royal Clinics in Iraq, combining clinical women’s health expertise with healthcare institution experience.",
+    "ar": "شريكة مؤسسة لمستشفى الحضارات وصاحبة عيادات Royal Clinics في العراق، وتجمع بين الخبرة السريرية في صحة المرأة والخبرة في العمل المؤسسي الصحي."
+   },
+   "role": {
+    "en": "Supports women and families preparing for women’s health, fertility and IVF consultations and identifying information requested by medical providers.",
+    "ar": "تدعم المرأة والعائلة في التحضير لاستشارات صحة المرأة والخصوبة وأطفال الأنابيب، وتحديد المعلومات التي تحتاجها الجهة الطبية المختصة."
+   }
+  },
+  {
    "photo": "portrait-mustafa.jpg",
    "name": {
     "en": "Dr. Mustafa Mohammed Taher Al-Khafaji",
@@ -2702,29 +2725,6 @@
    "role": {
     "en": "Supports organisation of health information for specialist review and clarity of follow-up with the treating clinician.",
     "ar": "يسهم في تنظيم المعلومات الصحية اللازمة للمراجعة وتعزيز وضوح المتابعة بالتنسيق مع الطبيب المعالج."
-   }
-  },
-  {
-   "photo": "portrait-azhar.jpg",
-   "name": {
-    "en": "Dr. Azhar Abdulkaddum Al-Adhub",
-    "ar": "د. أزهار عبد الكاظم العضب"
-   },
-   "title": {
-    "en": "Obstetrics, Gynaecology & Women’s Health",
-    "ar": "اختصاص النسائية والتوليد وصحة المرأة"
-   },
-   "location": {
-    "en": "Iraq",
-    "ar": "العراق"
-   },
-   "experience": {
-    "en": "Co-founder of Al-Hadarat Hospital and owner of Royal Clinics in Iraq, combining clinical women’s health expertise with healthcare institution experience.",
-    "ar": "شريكة مؤسسة لمستشفى الحضارات وصاحبة عيادات Royal Clinics في العراق، وتجمع بين الخبرة السريرية في صحة المرأة والخبرة في العمل المؤسسي الصحي."
-   },
-   "role": {
-    "en": "Supports women and families preparing for women’s health, fertility and IVF consultations and identifying information requested by medical providers.",
-    "ar": "تدعم المرأة والعائلة في التحضير لاستشارات صحة المرأة والخصوبة وأطفال الأنابيب، وتحديد المعلومات التي تحتاجها الجهة الطبية المختصة."
    }
   },
   {

@@ -532,7 +532,7 @@ html.js .reveal-img.is-in { clip-path: inset(0 0 0 0); opacity: 1; }
   .phero__media { order: -1; min-height: 0; aspect-ratio: 16 / 9; }
   .phero__copy { padding-inline: var(--pad); }
   .country:nth-child(even) .country__media { order: 0; }
-  .leader__photo { aspect-ratio: 4 / 3; }
+  .leader__photo { aspect-ratio: 4 / 5; }
   .enq__side { position: static; }
   .flow__row { grid-template-columns: 1fr; }
   .flow__row:first-child { display: none; }
