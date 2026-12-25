@@ -1122,3 +1122,8 @@ html[lang="ar"] .enq2__title { line-height: 1.45; }
 }
 @media print { .pl, .pl__intro, .enq2__crumbs, .rm__actions, .wafloat { display: none !important; } .rm { margin: 0; } }
 .phero__media img[src*="germany-lab"] { object-position: 50% 38%; }
+
+/* ---------- country flags ---------- */
+.flag { display: inline-block; flex: none; width: 1.35em; height: 0.9em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(16, 35, 70, .12); vertical-align: -0.1em; margin-inline-end: .45em; overflow: hidden; }
+.pl__dest .flag { width: 24px; height: 16px; margin: 0; }
+.hosp__label .flag, .tcard__loc .flag { vertical-align: -0.12em; }

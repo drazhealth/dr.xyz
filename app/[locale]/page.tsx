@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, BadgeCheck, Building2, CalendarCheck, CircleCheck, FileText, HeartHandshake, Languages, MapPin, MessageCircle, Phone, Plane, ShieldCheck, Users } from "lucide-react";
 import { SpecIcon, WaIcon } from "@/components/Icon";
 import { TeamCard } from "@/components/TeamCard";
+import { Flag, isFlag } from "@/components/Flag";
 import { EnquiryBand, Faq, Pic } from "@/components/ui";
 import { countries, doctors, faqs, journey, ops, portrait, providers, specialties } from "@/lib/content";
 import { isLocale, tr, uiOf, type Locale } from "@/lib/i18n";
@@ -229,7 +230,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 </Link>
               ))}
             <div className="hosp__list reveal" style={{ ["--d" as string]: 2 }}>
-              <p className="hosp__label">{x("مستشفيات أخرى في تايلند", "More hospitals in Thailand")}</p>
+              <p className="hosp__label"><Flag code="TH" />{x("مستشفيات أخرى في تايلند", "More hospitals in Thailand")}</p>
               <ul>
                 {hospitals
                   .filter((h) => !h.photo)
@@ -369,7 +370,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 </span>
                 <span className="dest2__body">
                   <small>{tr(c.tag, locale)}</small>
-                  <b>{tr(c.name, locale)}</b>
+                  <b>{isFlag(c.key) && <Flag code={c.key} />}{tr(c.name, locale)}</b>
                   <span>{tr(c.desc, locale)}</span>
                   <em>
                     {t.exploreCareIn} {tr(c.name, locale)} <ArrowRight className="flip" size={16} strokeWidth={2} aria-hidden="true" />

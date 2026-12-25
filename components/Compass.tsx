@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Flag, isFlag } from "@/components/Flag";
 import { useEffect, useState } from "react";
 import {
   ArrowLeft,
@@ -142,7 +143,7 @@ export default function Compass({ d, locale, t }: { d: Data; locale: Locale; t: 
               <div className="pl__dests" role="radiogroup" aria-label={t.destination}>
                 {dests.map(({ key, name, Icon }) => (
                   <button key={key} type="button" role="radio" aria-checked={dest === key} className={`pl__dest${dest === key ? " is-on" : ""}`} onClick={() => setDest(key)}>
-                    <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
+                    {isFlag(key) ? <Flag code={key} /> : <Icon size={18} strokeWidth={1.75} aria-hidden="true" />}
                     {name}
                   </button>
                 ))}
@@ -293,7 +294,7 @@ export default function Compass({ d, locale, t }: { d: Data; locale: Locale; t: 
               <ul>
                 {d.countries.map((c) => (
                   <li key={c.key}>
-                    <b>{T(c.name)}</b>
+                    <b>{isFlag(c.key) && <Flag code={c.key} />}{T(c.name)}</b>
                     <span>{countryNote[c.key]}</span>
                   </li>
                 ))}

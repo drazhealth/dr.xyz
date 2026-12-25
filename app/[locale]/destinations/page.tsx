@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Arrow, EnquiryBand, PageHero, Pic } from "@/components/ui";
 import { countries } from "@/lib/content";
+import { Flag, isFlag } from "@/components/Flag";
 import { tr } from "@/lib/i18n";
 import { pageOf, titleOf } from "@/lib/page";
 
@@ -25,7 +26,7 @@ export default async function Destinations({ params }: P) {
                 {tr(c.tag, locale)} · {tr(c.city, locale)}
               </p>
               <h2 className="h2">
-                <span className="country__flag" aria-hidden="true">{c.flag}</span> {tr(c.name, locale)}
+                {isFlag(c.key) && <Flag code={c.key} />}{tr(c.name, locale)}
               </h2>
               <p className="lead">{tr(c.desc, locale)}</p>
               <ul className="ticks">
