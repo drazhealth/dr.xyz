@@ -14,6 +14,8 @@ import { site, wa } from "@/lib/site";
 
 const PLACE: Record<string, string> = { TH: "/images/places/bangkok-city.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
 const FEATURED = ["heart", "cancer", "ortho", "bariatric", "ivf", "check", "neuro", "aesthetic"];
+/** Hospitals shown as photo cards on the home page (real building photos); the rest are listed beside them. */
+const HOME_HOSP = ["bumrungrad", "bangkok", "samitivej", "medpark", "bnh"];
 /** Zoom so every portrait shows head and shoulders at the same scale: [zoom, vertical focus]. */
 
 /** Section heading used everywhere on the page: label, title, optional lead on the other side. */
@@ -244,7 +246,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           />
           <div className="hosp">
             {hospitals
-              .filter((h) => h.photo)
+              .filter((h) => HOME_HOSP.includes(h.id))
               .map((h, i) => (
                 <Link key={h.id} href={L(`/hospitals#${h.id}`)} className="hosp__card reveal" style={{ ["--d" as string]: i }}>
                   <span className="hosp__media">
@@ -267,7 +269,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <p className="hosp__label"><Flag code="TH" />{x("مستشفيات أخرى في تايلند", "More hospitals in Thailand")}</p>
               <ul>
                 {hospitals
-                  .filter((h) => !h.photo)
+                  .filter((h) => !HOME_HOSP.includes(h.id))
                   .map((h) => (
                     <li key={h.id}>
                       <Link href={L(`/hospitals#${h.id}`)}>

@@ -1874,7 +1874,8 @@
     ]
    },
    "source": "https://www.vejthani.com/medical-service/center-clinics/orthopedics-center/",
-   "service": "ortho"
+   "service": "ortho",
+   "photo": "vejthani.jpg"
   },
   {
    "id": "bnh",
@@ -1939,7 +1940,8 @@
     ]
    },
    "source": "https://www.bangkokhospital.com/en/phuket/visit/facilities-bpk",
-   "service": ""
+   "service": "",
+   "photo": "phuket.jpg"
   },
   {
    "id": "yanhee",
@@ -2004,7 +2006,8 @@
     ]
    },
    "source": "https://www.masterpiecehospital.com/en/",
-   "service": "aesthetic"
+   "service": "aesthetic",
+   "photo": "masterpiece.jpg"
   },
   {
    "id": "kamol",
@@ -2069,7 +2072,8 @@
     ]
    },
    "source": "https://www.bangkokhospital.com/en/bangkok/center-clinic/surgery/bangkok-plastic-surgery-and-reconstruction-center/overview?goto=centerContact",
-   "service": "aesthetic"
+   "service": "aesthetic",
+   "photo": "bkkplastic.jpg"
   },
   {
    "id": "bnhbeauty",
@@ -2134,7 +2138,8 @@
     ]
    },
    "source": "https://bangkokdentalcenter.com/dental-services/",
-   "service": "dental"
+   "service": "dental",
+   "photo": "bidc.jpg"
   },
   {
    "id": "bdmswellness",
@@ -2166,7 +2171,8 @@
     ]
    },
    "source": "https://www.bdmswellness.com/en/clinics/prevention-and-wellness-clinic",
-   "service": "wellness"
+   "service": "wellness",
+   "photo": "bdmswellness.jpg"
   },
   {
    "id": "vitallife",
@@ -2198,7 +2204,8 @@
     ]
    },
    "source": "https://www.bumrungrad.com/en/centers/vitallife-scientific-wellness-center-bangkok-thailand",
-   "service": "wellness"
+   "service": "wellness",
+   "photo": "vitallife.jpg"
   }
  ],
  "countryData": [
