@@ -1,7 +1,7 @@
 /** Contact details from the Dr.xyz patient website and the hospital partnership proposal. */
 export const site = {
   name: "Dr.xyz Global Healthcare",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://drxyz.pages.dev",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://drxyzglobal.com",
   phone: "+66 62 259 4235",
   phoneHref: "tel:+66622594235",
   whatsapp: "66622594235",
