@@ -1,5 +1,5 @@
 import Compass from "@/components/Compass";
-import { PageHero } from "@/components/ui";
+import Link from "next/link";
 import { choices, countries, programme, specialties } from "@/lib/content";
 import { pageOf, titleOf } from "@/lib/page";
 
@@ -20,11 +20,17 @@ export default async function Plan({ params }: P) {
     stages: choices.stages,
   };
   return (
-    <>
-      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.compassTitle }]} title={t.compassTitle} lead={t.compassLead} />
-      <section className="section section--tight wrap">
+    <section className="enq2">
+      <div className="xwrap">
+        <nav className="enq2__crumbs" aria-label="breadcrumb">
+          <Link href={L("")}>{t.home}</Link> <span aria-hidden="true">/</span> <span>{t.compassTitle}</span>
+        </nav>
+        <header className="pl__intro">
+          <h1 className="enq2__title">{t.compassTitle}</h1>
+          <p>{locale === "ar" ? "ثلاث خطوات قصيرة، وتحصل على خريطة رحلة وقائمة بما تسأل عنه قبل السفر. دون اسم أو تقارير طبية." : "Three short steps for a journey roadmap and a list of what to ask before you travel. No name or medical records needed."}</p>
+        </header>
         <Compass d={d} locale={locale} t={t} />
-      </section>
-    </>
+      </div>
+    </section>
   );
 }

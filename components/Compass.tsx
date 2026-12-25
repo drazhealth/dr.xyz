@@ -2,14 +2,42 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  CalendarCheck,
+  Calculator,
+  Car,
+  Check,
+  ClipboardList,
+  FileSearch,
+  Globe2,
+  HeartHandshake,
+  Hotel,
+  Languages,
+  MapPin,
+  Plane,
+  Printer,
+  RefreshCw,
+  RotateCcw,
+  Stethoscope,
+  Users,
+} from "lucide-react";
+import { SpecIcon } from "@/components/Icon";
 import { tr, type Bi, type Locale, type UI } from "@/lib/i18n";
 
 type Opt = [string, Bi];
 type Prog = Record<string, { scope: Bi[]; prep: Bi }>;
 type Data = { specs: Opt[]; prog: Prog; countries: { key: string; flag: string; name: Bi }[]; purpose: Opt[]; travel: Opt[]; companion: Opt[]; support: Opt[]; stages: Bi[] };
 
+const PURPOSE_ICON: Record<string, typeof Stethoscope> = { first: Stethoscope, second: FileSearch, estimate: Calculator, visit: CalendarCheck };
+const SUPPORT_ICON: Record<string, typeof Stethoscope> = { translation: Languages, hotel: Hotel, transport: Car, accompany: Users, followup: RefreshCw };
+const STAGE_ICON = [ClipboardList, Stethoscope, HeartHandshake, RefreshCw];
+
+/** Care planner: three short steps, a live summary, then a printable roadmap. */
 export default function Compass({ d, locale, t }: { d: Data; locale: Locale; t: UI }) {
   const T = (v: Bi) => tr(v, locale);
+  const ar = locale === "ar";
   const [step, setStep] = useState(0);
   const [done, setDone] = useState(false);
   const [care, setCare] = useState("");
@@ -29,11 +57,17 @@ export default function Compass({ d, locale, t }: { d: Data; locale: Locale; t: 
 
   const label = (list: Opt[], v: string) => T(list.find((x) => x[0] === v)?.[1] ?? "") || t.notSelected;
   const destName = dest === "advise" ? t.compare : T(d.countries.find((c) => c.key === dest)?.name ?? "");
+  const top = () => requestAnimationFrame(() => document.getElementById("planner")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+  const goto = (s: number) => {
+    setStep(s);
+    setBad([]);
+    top();
+  };
   const next = () => {
     const miss = step === 0 ? (care ? [] : ["care"]) : step === 1 ? (purpose ? [] : ["purpose"]) : [];
     setBad(miss);
     if (miss.length) return;
-    if (step < 2) setStep(step + 1);
+    if (step < 2) goto(step + 1);
     else {
       setDone(true);
       setTicks([]);
@@ -56,103 +90,107 @@ export default function Compass({ d, locale, t }: { d: Data; locale: Locale; t: 
       ]
     : [];
   const checklist = [t.check1, t.check2, t.check3, t.check4, ...supportLabels.map((x) => t.check5 + x), t.check6];
+  const dests: { key: string; name: string; Icon: typeof MapPin }[] = [
+    ...d.countries.map((c) => ({ key: c.key, name: T(c.name), Icon: MapPin })),
+    { key: "advise", name: ar ? "ساعدني في الاختيار" : "Help me choose", Icon: Globe2 },
+  ];
+  const Next = ar ? ArrowLeft : ArrowRight;
+  const Prev = ar ? ArrowRight : ArrowLeft;
+
+  const summary: [string, string, boolean][] = [
+    [t.specialty, label(d.specs, care), Boolean(care)],
+    [t.destination, destName, true],
+    [t.objective, label(d.purpose, purpose), Boolean(purpose)],
+  ];
 
   return (
     <>
-      <div className="tool">
-        <div className="tool__main">
-          <ol className="stages" aria-label={t.planStages}>
+      <div id="planner" className="pl">
+        <div className="pl__card">
+          <ol className="pl__steps" aria-label={t.planStages}>
             {d.stages.map((s, i) => (
               <li key={i} className={i === step ? "is-on" : i < step ? "is-done" : ""}>
-                <span>{i + 1}</span>
-                {T(s)}
+                <button type="button" onClick={() => i < step && goto(i)} disabled={i > step} aria-current={i === step ? "step" : undefined}>
+                  <span className="pl__num">{i < step ? <Check size={15} strokeWidth={2.5} aria-hidden="true" /> : i + 1}</span>
+                  <span className="pl__stepname">{T(s)}</span>
+                </button>
               </li>
             ))}
           </ol>
 
           {step === 0 && (
-            <div>
-              <h2>{t.planQ1}</h2>
-              <p className="tool__hint">{t.planQ1Note}</p>
-              <div className="fields">
-                <label className={`field${bad.includes("care") ? " is-bad" : ""}`}>
-                  <span>{t.specialty} *</span>
-                  <select value={care} onChange={(e) => setCare(e.target.value)}>
-                    <option value="">{t.select}</option>
-                    {d.specs.map(([v, l]) => (
-                      <option key={v} value={v}>
-                        {T(l)}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <label className="field">
-                  <span>{t.destination} *</span>
-                  <select value={dest} onChange={(e) => setDest(e.target.value)}>
-                    {d.countries.map((c) => (
-                      <option key={c.key} value={c.key}>
-                        {T(c.name)}
-                      </option>
-                    ))}
-                    <option value="advise">{t.compare}</option>
-                  </select>
-                </label>
+            <div className="pl__body">
+              <h2 className="pl__q">{t.planQ1}</h2>
+              <p className="pl__hint">{ar ? "اختر الاختصاص ثم الوجهة." : "Pick a specialty, then a destination."}</p>
+
+              <p className={`pl__label${bad.includes("care") ? " is-bad" : ""}`}>
+                {t.specialty} <em>*</em>
+              </p>
+              <div className="pl__tiles" role="radiogroup" aria-label={t.specialty}>
+                {d.specs.map(([v, l]) => (
+                  <button key={v} type="button" role="radio" aria-checked={care === v} className={`pl__tile${care === v ? " is-on" : ""}`} onClick={() => (setCare(v), setBad([]))}>
+                    <span className="pl__tileicon">
+                      <SpecIcon id={v} size={20} />
+                    </span>
+                    <span>{T(l)}</span>
+                  </button>
+                ))}
+              </div>
+              {bad.includes("care") && <p className="pl__err">{ar ? "اختر اختصاصاً للمتابعة." : "Choose a specialty to continue."}</p>}
+
+              <p className="pl__label">{t.destination}</p>
+              <div className="pl__dests" role="radiogroup" aria-label={t.destination}>
+                {dests.map(({ key, name, Icon }) => (
+                  <button key={key} type="button" role="radio" aria-checked={dest === key} className={`pl__dest${dest === key ? " is-on" : ""}`} onClick={() => setDest(key)}>
+                    <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
+                    {name}
+                  </button>
+                ))}
               </div>
             </div>
           )}
 
           {step === 1 && (
-            <div>
-              <h2>{t.planQ2}</h2>
-              <p className="tool__hint">{t.planQ2Note}</p>
-              <div className="fields">
-                <fieldset className={`field field--full${bad.includes("purpose") ? " is-bad" : ""}`}>
-                  <legend>{t.objective} *</legend>
-                  <div className="opts-row">
-                    {d.purpose.map(([v, l]) => (
-                      <label key={v} className="opt-pill">
-                        <input type="radio" name="purpose" value={v} checked={purpose === v} onChange={() => setPurpose(v)} />
-                        <span>{T(l)}</span>
-                      </label>
+            <div className="pl__body">
+              <h2 className="pl__q">{t.planQ2}</h2>
+              <p className="pl__hint">{t.planQ2Note}</p>
+
+              <p className={`pl__label${bad.includes("purpose") ? " is-bad" : ""}`}>
+                {t.objective} <em>*</em>
+              </p>
+              <div className="pl__options" role="radiogroup" aria-label={t.objective}>
+                {d.purpose.map(([v, l]) => {
+                  const I = PURPOSE_ICON[v] ?? Stethoscope;
+                  return (
+                    <button key={v} type="button" role="radio" aria-checked={purpose === v} className={`pl__option${purpose === v ? " is-on" : ""}`} onClick={() => (setPurpose(v), setBad([]))}>
+                      <span className="pl__tileicon">
+                        <I size={20} strokeWidth={1.75} aria-hidden="true" />
+                      </span>
+                      {T(l)}
+                    </button>
+                  );
+                })}
+              </div>
+              {bad.includes("purpose") && <p className="pl__err">{ar ? "اختر هدف الزيارة للمتابعة." : "Choose an objective to continue."}</p>}
+
+              <div className="pl__two">
+                <div>
+                  <p className="pl__label">{t.travelTimeQ}</p>
+                  <div className="pl__pills">
+                    {d.travel.map(([v, l]) => (
+                      <button key={v} type="button" aria-pressed={travel === v} className={`pl__pill${travel === v ? " is-on" : ""}`} onClick={() => setTravel(v)}>
+                        {T(l)}
+                      </button>
                     ))}
                   </div>
-                </fieldset>
-                <label className="field">
-                  <span>{t.travelTimeQ}</span>
-                  <select value={travel} onChange={(e) => setTravel(e.target.value)}>
-                    {d.travel.map(([v, l]) => (
-                      <option key={v} value={v}>
-                        {T(l)}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <label className="field">
-                  <span>{t.companionQ}</span>
-                  <select value={comp} onChange={(e) => setComp(e.target.value)}>
+                </div>
+                <div>
+                  <p className="pl__label">{t.companionQ}</p>
+                  <div className="pl__pills">
                     {d.companion.map(([v, l]) => (
-                      <option key={v} value={v}>
+                      <button key={v} type="button" aria-pressed={comp === v} className={`pl__pill${comp === v ? " is-on" : ""}`} onClick={() => setComp(v)}>
                         {T(l)}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-              </div>
-            </div>
-          )}
-
-          {step === 2 && (
-            <div>
-              <h2>{t.planQ3}</h2>
-              <p className="tool__hint">{t.planQ3Note}</p>
-              <div className="fields">
-                <div className="field field--full">
-                  <div className="opts-row">
-                    {d.support.map(([v, l]) => (
-                      <label key={v} className="opt-pill">
-                        <input type="checkbox" checked={needs.includes(v)} onChange={(e) => setNeeds(e.target.checked ? [...needs, v] : needs.filter((x) => x !== v))} />
-                        <span>{T(l)}</span>
-                      </label>
+                      </button>
                     ))}
                   </div>
                 </div>
@@ -160,89 +198,145 @@ export default function Compass({ d, locale, t }: { d: Data; locale: Locale; t: 
             </div>
           )}
 
-          <div className="tool__nav">
-            {step > 0 && (
-              <button type="button" className="btn btn--ghost" onClick={() => setStep(step - 1)}>
+          {step === 2 && (
+            <div className="pl__body">
+              <h2 className="pl__q">{t.planQ3}</h2>
+              <p className="pl__hint">{t.planQ3Note}</p>
+              <div className="pl__options">
+                {d.support.map(([v, l]) => {
+                  const I = SUPPORT_ICON[v] ?? HeartHandshake;
+                  const on = needs.includes(v);
+                  return (
+                    <button key={v} type="button" aria-pressed={on} className={`pl__option${on ? " is-on" : ""}`} onClick={() => setNeeds(on ? needs.filter((x) => x !== v) : [...needs, v])}>
+                      <span className="pl__tileicon">
+                        <I size={20} strokeWidth={1.75} aria-hidden="true" />
+                      </span>
+                      {T(l)}
+                      <span className="pl__check" aria-hidden="true">
+                        <Check size={14} strokeWidth={3} />
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          <div className="pl__nav">
+            {step > 0 ? (
+              <button type="button" className="pl__back" onClick={() => goto(step - 1)}>
+                <Prev size={18} strokeWidth={2} aria-hidden="true" />
                 {t.back}
               </button>
+            ) : (
+              <span />
             )}
-            <button type="button" className="btn" onClick={next}>
+            <button type="button" className="pl__next" onClick={next}>
               {step === 0 ? t.continue1 : step === 1 ? t.continue2 : t.createRoadmap}
+              <Next size={18} strokeWidth={2} aria-hidden="true" />
             </button>
           </div>
         </div>
-        <aside className="tool__aside">
-          <img src="/images/places/bangkok-skyline.webp" alt={t.skylineAlt} width={1280} height={554} />
-          <div className="tool__aside-body">
-            <h3>{t.journeyStarts}</h3>
-            <dl className="sumlist">
-              <div>
-                <dt>{t.specialty}</dt>
-                <dd>{label(d.specs, care)}</dd>
-              </div>
-              <div>
-                <dt>{t.destination}</dt>
-                <dd>{destName}</dd>
-              </div>
-              <div>
-                <dt>{t.objective}</dt>
-                <dd>{label(d.purpose, purpose)}</dd>
-              </div>
+
+        <aside className="pl__side">
+          <div className="pl__sum">
+            <p className="pl__sumtitle">
+              <Plane size={18} strokeWidth={1.75} aria-hidden="true" />
+              {t.journeyStarts}
+            </p>
+            <dl>
+              {summary.map(([k, v, ok]) => (
+                <div key={k} className={ok ? "is-ok" : ""}>
+                  <span className="pl__dot" aria-hidden="true">
+                    {ok && <Check size={13} strokeWidth={3} />}
+                  </span>
+                  <dt>{k}</dt>
+                  <dd>{v}</dd>
+                </div>
+              ))}
             </dl>
+            <div className="pl__bar" aria-hidden="true">
+              <i style={{ width: `${((step + (done ? 1 : 0)) / 3) * 100}%` }} />
+            </div>
             <small>{t.summaryNote}</small>
           </div>
         </aside>
       </div>
 
       {done && p && (
-        <section id="roadmap" className="roadmap">
-          <h2>{t.roadmapTitle}</h2>
-          <p className="tool__hint">{t.roadmapLead}</p>
-          <dl className="review">
-            {[
-              [t.specialty, label(d.specs, care)],
-              [t.destination, destName],
-              [t.objective, label(d.purpose, purpose)],
-              [t.travelTime, label(d.travel, travel)],
-              [t.companions, label(d.companion, comp)],
-            ].map(([k, v]) => (
-              <div key={k}>
-                <dt>{k}</dt>
-                <dd>{v}</dd>
-              </div>
-            ))}
-          </dl>
+        <section id="roadmap" className="rm">
+          <div className="rm__head">
+            <div>
+              <p className="kicker">{ar ? "خريطتك جاهزة" : "Your roadmap is ready"}</p>
+              <h2 className="title">{t.roadmapTitle}</h2>
+              <p className="rm__lead">{t.roadmapLead}</p>
+            </div>
+            <ul className="rm__chips">
+              {[
+                [t.specialty, label(d.specs, care)],
+                [t.destination, destName],
+                [t.objective, label(d.purpose, purpose)],
+                [t.travelTime, label(d.travel, travel)],
+                [t.companions, label(d.companion, comp)],
+              ].map(([k, v]) => (
+                <li key={k}>
+                  <small>{k}</small>
+                  <b>{v}</b>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           {dest === "advise" && (
-            <div className="checklist">
+            <div className="rm__compare">
               <h3>{t.compareTitle}</h3>
               <ul>
                 {d.countries.map((c) => (
                   <li key={c.key}>
-                    <b>
-                      {c.flag} {T(c.name)}
-                    </b>{" "}
-                    — {countryNote[c.key]}
+                    <b>{T(c.name)}</b>
+                    <span>{countryNote[c.key]}</span>
                   </li>
                 ))}
               </ul>
-              <p className="small">{t.compareNote}</p>
+              <p className="rm__fine">{t.compareNote}</p>
             </div>
           )}
-          <div className="roadmap__stages" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))" }}>
-            {blocks.map(([h, items]) => (
-              <div key={h}>
-                <h3>{h}</h3>
-                <ul>
-                  {items.map((x, i) => (
-                    <li key={i}>{x}</li>
-                  ))}
-                </ul>
+
+          <ol className="rm__stages">
+            {blocks.map(([h, items], i) => {
+              const I = STAGE_ICON[i] ?? ClipboardList;
+              return (
+                <li key={h}>
+                  <span className="rm__top">
+                    <span className="rm__icon">
+                      <I size={20} strokeWidth={1.75} aria-hidden="true" />
+                    </span>
+                    <span className="rm__n">{String(i + 1).padStart(2, "0")}</span>
+                  </span>
+                  <h3>{h}</h3>
+                  <ul>
+                    {items.map((x, k) => (
+                      <li key={k}>{x}</li>
+                    ))}
+                  </ul>
+                </li>
+              );
+            })}
+          </ol>
+
+          <div className="rm__check">
+            <div className="rm__checkhead">
+              <div>
+                <h3>{t.checklistTitle}</h3>
+                <p>{t.checklistNote}</p>
               </div>
-            ))}
-          </div>
-          <div className="checklist">
-            <h3>{t.checklistTitle}</h3>
-            <p className="small">{t.checklistNote}</p>
+              <b aria-live="polite">
+                {ticks.length}/{checklist.length}
+              </b>
+            </div>
+            <div className="pl__bar" aria-hidden="true">
+              <i style={{ width: `${(ticks.length / checklist.length) * 100}%` }} />
+            </div>
             <ul>
               {checklist.map((x, i) => (
                 <li key={i}>
@@ -253,34 +347,27 @@ export default function Compass({ d, locale, t }: { d: Data; locale: Locale; t: 
                 </li>
               ))}
             </ul>
-            <div className="progress" aria-hidden="true">
-              <i style={{ width: `${(ticks.length / checklist.length) * 100}%` }} />
-            </div>
-            <p className="small" aria-live="polite">
-              {t.confirmed}
-              {ticks.length}
-              {t.of}
-              {checklist.length}
-              {t.items}
-            </p>
           </div>
-          <p className="small">{t.roadmapNote}</p>
-          <div className="actions">
-            <Link className="btn" href={`/${locale}/enquiry?care=${care}&dest=${dest}&purpose=${purpose}`}>
+
+          <p className="rm__fine">{t.roadmapNote}</p>
+          <div className="rm__actions">
+            <Link className="pl__next" href={`/${locale}/enquiry?care=${care}&dest=${dest}&purpose=${purpose}`}>
               {t.roadmapEnquiry}
+              <Next size={18} strokeWidth={2} aria-hidden="true" />
             </Link>
-            <button type="button" className="btn btn--ghost" onClick={() => window.print()}>
+            <button type="button" className="pl__back" onClick={() => window.print()}>
+              <Printer size={18} strokeWidth={1.75} aria-hidden="true" />
               {t.print}
             </button>
             <button
               type="button"
-              className="btn btn--ghost"
+              className="pl__back"
               onClick={() => {
                 setDone(false);
-                setStep(0);
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                goto(0);
               }}
             >
+              <RotateCcw size={18} strokeWidth={1.75} aria-hidden="true" />
               {t.edit}
             </button>
           </div>
