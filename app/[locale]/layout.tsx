@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import RevealObserver from "@/components/RevealObserver";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import ToTop from "@/components/ToTop";
 import { dmSans, plexArabic } from "@/lib/fonts";
 import { dirOf, isLocale, locales, uiOf } from "@/lib/i18n";
 import { site } from "@/lib/site";
@@ -63,6 +64,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         />
         <main id="main">{children}</main>
         <Footer locale={locale} t={t} />
+        <ToTop label={locale === "ar" ? "العودة إلى الأعلى" : "Back to top"} />
         <WhatsAppFloat label={locale === "ar" ? "تواصل عبر واتساب" : "Chat on WhatsApp"} />
         <RevealObserver />
       </body>
