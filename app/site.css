@@ -1365,3 +1365,7 @@ html.js .reveal:not(.is-in) :is(.svc__media, .dest2__media, .hosp__media, .tcard
 @media (max-width: 760px) { .wgal { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
 .phero__media img[src*="brain-scan"] { object-position: 38% 50%; }
 @media (max-width: 760px) { .xhero--live .xhero__bg .xslide--docs img, [dir="rtl"] .xhero--live .xhero__bg .xslide--docs img { object-position: 48% 30%; } }
+.wgal__item--aps { background: #f3f8fc; border: 0; }
+.wgal__item--aps img { object-fit: cover; padding: 0; }
+.svc__media img[src*="brain-scan"] { object-position: 30% 50%; }
+.svc__media img[src*="facial-serum"] { object-position: 40% 45%; }

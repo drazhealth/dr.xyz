@@ -456,8 +456,8 @@
   900
  ],
  "/images/real/thai-surgical-team.webp": [
-  768,
-  512
+  2400,
+  1600
  ],
  "/images/real/facial-guasha.webp": [
   2000,
@@ -478,5 +478,9 @@
  "/images/real/cath-lab.webp": [
   1200,
   630
+ ],
+ "/images/real/aps-card.webp": [
+  1600,
+  1000
  ]
 }

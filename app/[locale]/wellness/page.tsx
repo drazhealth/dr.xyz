@@ -36,7 +36,7 @@ export default async function Wellness({ params }: P) {
         <ul className="wgal">
           {[
             { src: "/images/real/colon-therapy.webp", ar: "غرفة جلسات تنظيف القولون", en: "Colon cleansing therapy room", k: "colon" },
-            { src: "/images/real/aps-machine.webp", ar: "أجهزة علاجية في مركز العافية", en: "Wellness treatment devices", k: "aps" },
+            { src: "/images/real/aps-card.webp", ar: "جهاز علاجي في مركز العافية", en: "Wellness treatment device", k: "aps" },
             { src: "/images/real/facial-spa.webp", ar: "جلسة عناية بالبشرة", en: "Facial care session", k: "spa" },
             { src: "/images/real/facial-guasha.webp", ar: "تدليك الوجه بحجر غوا شا", en: "Gua sha facial massage", k: "gua" },
           ].map((g, i) => (
