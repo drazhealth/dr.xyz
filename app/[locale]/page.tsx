@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, Building2, CalendarCheck, CircleCheck, FileText, HeartHandshake, Languages, MapPin, MessageCircle, Phone, Plane, ShieldCheck, Users } from "lucide-react";
+import { ArrowRight, BadgeCheck, Building2, CalendarCheck, CircleCheck, Droplets, FileText, HeartHandshake, Languages, MapPin, MessageCircle, Phone, Plane, ShieldCheck, Sparkles, Users } from "lucide-react";
 import { SpecIcon, WaIcon } from "@/components/Icon";
 import { TeamCard } from "@/components/TeamCard";
 import { Flag, isFlag } from "@/components/Flag";
@@ -48,7 +48,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
   const services = [
     {
-      img: "/images/care/specialist.webp",
+      img: "/images/real/thai-surgical-team.webp",
       icon: <Building2 size={20} strokeWidth={1.75} />,
       title: x("العلاج التخصصي", "Specialist medical care"),
       text: x("المستشفيات والتخصصات الجراحية والطبية، مع مراجعة التقارير قبل السفر.", "Hospitals, surgery and medical specialties, with your reports reviewed before travel."),
@@ -70,6 +70,22 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       text: x("الفحوصات الشاملة والوقاية والصحة الأيضية وجودة الحياة.", "Health assessments, prevention, metabolic health and quality of life."),
       href: "/wellness",
       links: [["check", "/specialties/check"], ["wellness", "/specialties/wellness"], ["diabetes", "/specialties/diabetes"]],
+    },
+    {
+      img: "/images/real/aps-card.webp",
+      icon: <Droplets size={20} strokeWidth={1.75} />,
+      title: x("تنظيف القولون وصحة الجهاز الهضمي", "Colon cleansing & digestive health"),
+      text: x("جلسات تنظيف القولون في مراكز العافية، مع فحص للجهاز الهضمي عند الحاجة.", "Colon cleansing sessions at wellness centres, with a digestive check where needed."),
+      href: "/wellness",
+      links: [["gi", "/specialties/gi"], ["check", "/specialties/check"], ["wellness", "/specialties/wellness"]],
+    },
+    {
+      img: "/images/real/facial-spa.webp",
+      icon: <Sparkles size={20} strokeWidth={1.75} />,
+      title: x("السبا والعناية بالبشرة", "Spa & skin care"),
+      text: x("جلسات عناية بالوجه والبشرة للاسترخاء إلى جانب علاجك أو فترة تعافيك.", "Relaxing facial and skin-care sessions alongside your treatment or recovery."),
+      href: "/aesthetics",
+      links: [["derma", "/specialties/derma"], ["aesthetic", "/specialties/aesthetic"], ["wellness", "/specialties/wellness"]],
     },
   ];
   const specName = (id: string) => tr(specialties.find((s) => s.id === id)!.title, locale);
@@ -169,7 +185,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <SectionHead eyebrow={t.pathsEyebrow} title={t.pathsTitle} lead={t.pathsLead} />
           <div className="svc">
             {services.map((s, i) => (
-              <article key={s.href} className="svc__card reveal" style={{ ["--d" as string]: i }}>
+              <article key={s.title} className="svc__card reveal" style={{ ["--d" as string]: i }}>
                 <Link href={L(s.href)} className="svc__media" tabIndex={-1} aria-hidden="true">
                   <Pic src={s.img} alt="" sizes="(min-width: 980px) 400px, 100vw" />
                 </Link>

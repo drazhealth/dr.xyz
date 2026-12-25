@@ -1369,3 +1369,14 @@ html.js .reveal:not(.is-in) :is(.svc__media, .dest2__media, .hosp__media, .tcard
 .wgal__item--aps img { object-fit: cover; padding: 0; }
 .svc__media img[src*="brain-scan"] { object-position: 30% 50%; }
 .svc__media img[src*="facial-serum"] { object-position: 40% 45%; }
+.svc__media img[src*="thai-surgical-team"] { object-position: 62% 40%; }
+/* five service cards: 3 on top, 2 wider below */
+@media (min-width: 981px) {
+  .svc { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .svc > .svc__card { grid-column: span 2; }
+  .svc > .svc__card:nth-child(n+4) { grid-column: span 3; }
+  .svc > .svc__card:nth-child(n+4) .svc__media { aspect-ratio: 16 / 8; }
+}
+@media (min-width: 641px) and (max-width: 980px) { .svc > .svc__card:nth-child(5) { grid-column: 1 / -1; } }
+.svc__media img[src*="facial-spa"] { object-position: 50% 35%; }
+.svc__media img[src*="aps-card"] { object-position: 50% 15%; }
