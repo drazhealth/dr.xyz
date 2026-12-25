@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: { default: t.meta, template: "%s · Dr.xyz Global Healthcare" },
     description: t.heroLead,
     alternates: { canonical: `/${locale}`, languages: { ar: "/ar", en: "/en", "x-default": "/ar" } },
-    openGraph: { type: "website", siteName: "Dr.xyz Global Healthcare", locale, images: [{ url: "/images/og.jpg?v=2", width: 1200, height: 630 }] },
+    openGraph: { type: "website", siteName: "Dr.xyz Global Healthcare", locale, images: [{ url: "/images/og.jpg?v=3", width: 1200, height: 630 }] },
     icons: { icon: "/icon.png", apple: "/icon.png" },
   };
 }
