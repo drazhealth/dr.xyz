@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers (static assets): `npx wrangler deploy` builds the static export and serves ./out.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dr-xyz",
+  "compatibility_date": "2026-12-01",
+  "build": { "command": "npm run build" },
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
