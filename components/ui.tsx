@@ -2,6 +2,7 @@ import Signature from "@/components/Signature";
 import Link from "next/link";
 import { SpecIcon, WaIcon } from "@/components/Icon";
 import type { ReactNode } from "react";
+import { Building2, Leaf, Sparkles } from "lucide-react";
 import { img, type Provider, type Specialty } from "@/lib/content";
 import { tr, type Bi, type Locale, type UI } from "@/lib/i18n";
 import { site, wa } from "@/lib/site";
@@ -86,12 +87,20 @@ export function SpecCard({ s, locale, t, i = 0 }: { s: Specialty; locale: Locale
 export function ProviderCard({ p, locale, t, i = 0 }: { p: Provider; locale: Locale; t: UI; i?: number }) {
   const photo = p.photo ? `/images/hospitals/${p.photo.replace(/\.\w+$/, "")}.webp` : null;
   return (
-    <article className={`pcard reveal${photo ? " pcard--photo" : ""}`} style={{ ["--d" as string]: i % 3 }}>
-      {photo && (
+    <article className="pcard pcard--photo reveal" style={{ ["--d" as string]: i % 3 }}>
+      {photo ? (
         <figure className="pcard__media">
           <Pic src={photo} alt={tr(p.name, locale)} sizes="(min-width: 900px) 45vw, 90vw" />
           <figcaption>{t.actualPhoto}</figcaption>
         </figure>
+      ) : (
+        <div className="pcard__media pcard__media--brand" aria-hidden="true">
+          <Signature id={`pc-${p.id}`} className="pcard__sign" />
+          <span className="pcard__ph">
+            {p.kind === "aesthetic" ? <Sparkles size={26} strokeWidth={1.5} /> : p.kind === "wellness" ? <Leaf size={26} strokeWidth={1.5} /> : <Building2 size={26} strokeWidth={1.5} />}
+          </span>
+          <span className="pcard__phname" lang="en" dir="ltr">{p.en}</span>
+        </div>
       )}
       <div className="pcard__body">
         <p className="pcard__where">

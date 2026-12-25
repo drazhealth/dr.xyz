@@ -1334,3 +1334,17 @@ html.js .reveal:not(.is-in) :is(.svc__media, .dest2__media, .hosp__media, .tcard
   .tcards .tcard h3 { font-size: 19px; }
   .tcard__text { margin-top: 16px; }
 }
+
+/* ---------- provider cards: branded panel where no licensed photo exists ---------- */
+.pcard__media--brand { display: grid; place-items: center; align-content: center; gap: 12px; background: radial-gradient(90% 120% at 85% 110%, #2a5aa8 0%, transparent 60%), linear-gradient(140deg, #18356b, #0f2347); color: #fff; overflow: hidden; }
+.pcard__sign { position: absolute; inset-inline-end: -8%; bottom: -30%; width: 70%; opacity: 0.12; --sign: #fff; pointer-events: none; }
+.pcard__ph { position: relative; display: grid; place-items: center; width: 62px; height: 62px; border: 1px solid rgb(255 255 255 / 0.25); border-radius: 50%; background: rgb(255 255 255 / 0.08); color: #9fd6f3; }
+.pcard__phname { position: relative; max-width: 80%; color: rgb(255 255 255 / 0.9); font-size: 15px; font-weight: 600; text-align: center; letter-spacing: 0.01em; }
+@media (max-width: 640px) {
+  .tcards .tcard { grid-template-columns: minmax(0, 1fr); grid-template-areas: "photo" "head" "text" "role"; padding: 0; overflow: hidden; }
+  .tcards .tcard__photo { aspect-ratio: 4 / 5; border-radius: 0; }
+  .tcard__head { padding: 20px 20px 0; }
+  .tcard__text { margin-top: 12px; padding: 0 20px; }
+  .tcards .tcard__role { margin: 16px 20px 20px; }
+  .tcards .tcard__text:last-child { padding-bottom: 20px; }
+}

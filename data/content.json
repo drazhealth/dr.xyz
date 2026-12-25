@@ -1808,7 +1808,8 @@
     ]
    },
    "source": "https://www.samitivejhospitals.com/en/our-centers/women-s-health-center",
-   "service": ""
+   "service": "",
+   "photo": "samitivej.jpg"
   },
   {
    "id": "medpark",
@@ -1840,7 +1841,8 @@
     ]
    },
    "source": "https://www.medparkhospital.com/en-US/center-and-specialty/health-screening-center",
-   "service": ""
+   "service": "",
+   "photo": "medpark.jpg"
   },
   {
    "id": "vejthani",
@@ -1904,7 +1906,8 @@
     ]
    },
    "source": "https://www.bnhhospital.com/medical-services-centers",
-   "service": ""
+   "service": "",
+   "photo": "bnh.jpg"
   },
   {
    "id": "phuket",
@@ -1968,7 +1971,8 @@
     ]
    },
    "source": "https://www.yanhee.net/about-us/",
-   "service": "aesthetic"
+   "service": "aesthetic",
+   "photo": "yanhee.jpg"
   },
   {
    "id": "masterpiece",
@@ -2032,7 +2036,8 @@
     ]
    },
    "source": "https://kamolhospital.com/?lang=en",
-   "service": "aesthetic"
+   "service": "aesthetic",
+   "photo": "kamol.jpg"
   },
   {
    "id": "bkkplastic",
@@ -2096,7 +2101,8 @@
     ]
    },
    "source": "https://www.bnhhospital.com/medical-services-centers",
-   "service": "derma"
+   "service": "derma",
+   "photo": "bnh-beauty.jpg"
   },
   {
    "id": "bidc",

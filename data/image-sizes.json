@@ -290,5 +290,29 @@
  "/images/places/bangkok-lights.webp": [
   2000,
   1125
+ ],
+ "/images/hospitals/samitivej.webp": [
+  1600,
+  1200
+ ],
+ "/images/hospitals/medpark.webp": [
+  1600,
+  1200
+ ],
+ "/images/hospitals/bnh.webp": [
+  1600,
+  1200
+ ],
+ "/images/hospitals/bnh-beauty.webp": [
+  1600,
+  1200
+ ],
+ "/images/hospitals/kamol.webp": [
+  1600,
+  1103
+ ],
+ "/images/hospitals/yanhee.webp": [
+  1600,
+  1200
  ]
 }
