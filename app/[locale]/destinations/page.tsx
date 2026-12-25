@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Arrow, EnquiryBand, PageHero, Pic } from "@/components/ui";
+import { Arrow, Crumbs, EnquiryBand, Pic } from "@/components/ui";
 import { countries } from "@/lib/content";
 import { Flag, isFlag } from "@/components/Flag";
 import { tr } from "@/lib/i18n";
@@ -7,14 +7,40 @@ import { pageOf, titleOf } from "@/lib/page";
 
 type P = { params: Promise<{ locale: string }> };
 export const generateMetadata = ({ params }: P) => titleOf(params, (t) => t.destEyebrow);
-const PLACE: Record<string, string> = { TH: "/images/places/bangkok-city.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
+const HERO: Record<string, string> = { TH: "/images/places/bangkok-night.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
+const PLACE: Record<string, string> = { TH: "/images/places/bangkok-lights.webp", MY: "/images/places/kuala-lumpur.webp", DE: "/images/places/dusseldorf.webp" };
 
 export default async function Destinations({ params }: P) {
   const { locale, t, L } = await pageOf(params);
   const alt: Record<string, string> = { TH: t.altTH, MY: t.altMY, DE: t.altDE };
   return (
     <>
-      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.destEyebrow }]} eyebrow={t.destEyebrow} title={t.destTitle} lead={t.destLead} image="/images/places/bangkok-skyline.webp" imageAlt={t.skylineAlt} />
+      <section className="dhero">
+        <div className="xwrap">
+          <div className="dhero__copy">
+            <Crumbs items={[{ href: L(""), label: t.home }, { label: t.destEyebrow }]} />
+            <p className="kicker">{t.destEyebrow}</p>
+            <h1 className="dhero__title">{t.destTitle}</h1>
+            <p className="dhero__lead">{t.destLead}</p>
+          </div>
+          <ul className="dhero__grid">
+            {countries.map((c) => (
+              <li key={c.key}>
+                <a href={`#${c.key.toLowerCase()}`} className="dhero__tile">
+                  <Pic src={HERO[c.key]} alt={alt[c.key]} eager sizes="(min-width: 900px) 400px, 33vw" />
+                  <span className="dhero__cap">
+                    <small>{tr(c.tag, locale)}</small>
+                    <b>
+                      {isFlag(c.key) && <Flag code={c.key} />}
+                      {tr(c.name, locale)}
+                    </b>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
       <section className="wrap">
         {countries.map((c) => (
           <article key={c.key} id={c.key.toLowerCase()} className="country">
