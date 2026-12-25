@@ -162,7 +162,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </div>
             ))}
           </dl>
-          <p className="proof__note">{t.statsNote}</p>
         </div>
       </section>
 
