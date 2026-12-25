@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import Logo from "@/components/Logo";
 
 type NavLink = { href: string; label: string };
 type Labels = { menu: string; close: string; switchTo: string; switchLabel: string; cta: string; mainNav: string; topbar: string; phone: string; phoneHref: string };
@@ -43,7 +44,7 @@ export default function Header({ locale, links, ctaHref, l }: { locale: string; 
       <header className={`header${scrolled ? " is-scrolled" : ""}`}>
         <div className="header__in">
           <Link href={`/${locale}`} className="header__logo" aria-label="Dr.xyz Global Healthcare">
-            <img src="/brand/logo.png" alt="Dr.xyz Global Healthcare" width={974} height={366} />
+            <Logo id="hdr" />
           </Link>
           <nav className="nav" aria-label={l.mainNav}>
             {links.map((x) => (
@@ -70,7 +71,7 @@ export default function Header({ locale, links, ctaHref, l }: { locale: string; 
 
       <div id="menu" className={`menu${open ? " is-open" : ""}`} aria-hidden={!open} inert={!open}>
         <div className="menu__top">
-          <img src="/brand/logo-white.png" alt="" width={974} height={366} />
+          <Logo id="menu" white write={open} />
           <button type="button" className="menu__close" onClick={() => setOpen(false)}>
             <span className="sr">{l.close}</span>×
           </button>

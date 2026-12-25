@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { WaIcon } from "@/components/Icon";
+import Logo from "@/components/Logo";
+import Signature from "@/components/Signature";
 import type { Locale, UI } from "@/lib/i18n";
 import { site, wa } from "@/lib/site";
 
@@ -7,9 +9,10 @@ export default function Footer({ locale, t }: { locale: Locale; t: UI }) {
   const L = (p: string) => `/${locale}${p}`;
   return (
     <footer className="footer">
+      <Signature id="ftr-ghost" className="footer__sign" />
       <div className="footer__in">
         <div className="footer__brand">
-          <img src="/brand/logo-white.png" alt="Dr.xyz Global Healthcare" width={974} height={366} />
+          <Logo id="ftr" white write={false} />
           <p>{t.footerAbout}</p>
         </div>
         <div>

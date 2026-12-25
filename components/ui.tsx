@@ -1,3 +1,4 @@
+import Signature from "@/components/Signature";
 import Link from "next/link";
 import { SpecIcon, WaIcon } from "@/components/Icon";
 import type { ReactNode } from "react";
@@ -143,6 +144,7 @@ export function EnquiryBand({ locale, t, care }: { locale: Locale; t: UI; care?:
   return (
     <section className="band">
       <div className="band__in reveal">
+        <Signature id={`band-${care ?? "x"}`} className="band__sign is-writing" />
         <div>
           <p className="eyebrow eyebrow--light">{t.enqEyebrow}</p>
           <h2 className="h2">{t.enqTitle}</h2>

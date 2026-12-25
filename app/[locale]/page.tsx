@@ -1,8 +1,12 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Building2, CalendarCheck, CircleCheck, FileText, HeartHandshake, Languages, MapPin, MessageCircle, Phone, Plane, ShieldCheck, Users } from "lucide-react";
 import { SpecIcon, WaIcon } from "@/components/Icon";
 import { TeamCard } from "@/components/TeamCard";
 import { Flag, isFlag } from "@/components/Flag";
+import HeroSlides from "@/components/HeroSlides";
+import CountUp from "@/components/CountUp";
+import Signature from "@/components/Signature";
 import { EnquiryBand, Faq, Pic } from "@/components/ui";
 import { countries, doctors, faqs, journey, ops, portrait, providers, specialties } from "@/lib/content";
 import { isLocale, tr, uiOf, type Locale } from "@/lib/i18n";
@@ -78,14 +82,27 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       {/* ---------- Hero ---------- */}
-      <section className="xhero xhero--bg">
-        <div className="xhero__bg" aria-hidden="true">
-          <Pic src="/images/places/bangkok-sunset.webp" alt="" eager sizes="100vw" />
-        </div>
+      <section className="xhero xhero--bg xhero--live">
+        <HeroSlides
+          slides={[
+            { src: "/images/places/bangkok-sunset.webp", k: "bkk" },
+            { src: "/images/places/bangkok-night.webp", k: "night" },
+            { src: "/images/places/kuala-lumpur.webp", k: "kl" },
+            { src: "/images/places/dusseldorf.webp", k: "de" },
+          ]}
+        />
+        <Signature id="hero" className="xhero__sign is-writing" />
         <div className="xwrap xhero__center">
-          <div className="xhero__copy reveal">
+          <div className="xhero__copy">
             <h1 className="xhero__title">
-              {t.heroTitle} <span>{t.heroAccent}</span>
+              {t.heroTitle.split(" ").map((w, i) => (
+                <Fragment key={i}>
+                  <span className="xw" style={{ ["--i" as string]: i }}>
+                    <span>{w}</span>
+                  </span>{" "}
+                </Fragment>
+              ))}
+              <span className="xhero__accent">{t.heroAccent}</span>
             </h1>
             <p className="xhero__lead">{t.heroLead}</p>
             <div className="xactions">
@@ -110,6 +127,23 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
       </section>
 
+      {/* ---------- Hospitals marquee ---------- */}
+      <section className="marq" aria-label={x("مستشفيات دولية نساعدك في الوصول إليها", "International hospitals we help you reach")}>
+        <p className="marq__label">{x("مستشفيات دولية نساعدك في الوصول إليها", "International hospitals we help you reach")}</p>
+        <div className="marq__track">
+          {[0, 1].map((k) => (
+            <ul key={k} aria-hidden={k === 1 ? true : undefined}>
+              {providers.map((h) => (
+                <li key={h.id}>
+                  <Building2 size={16} strokeWidth={1.75} aria-hidden="true" />
+                  {tr(h.name, locale)}
+                </li>
+              ))}
+            </ul>
+          ))}
+        </div>
+      </section>
+
       {/* ---------- Proof ---------- */}
       <section className="proof" aria-label={t.statsAria}>
         <div className="xwrap">
@@ -121,7 +155,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               ["≈10,000", t.stat4],
             ].map(([n, label]) => (
               <div key={label} className="proof__item reveal">
-                <dt dir="ltr">{n}</dt>
+                <dt dir="ltr"><CountUp value={n} /></dt>
                 <dd>{label}</dd>
               </div>
             ))}

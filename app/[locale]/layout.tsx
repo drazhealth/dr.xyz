@@ -64,6 +64,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         />
         <main id="main">{children}</main>
         <Footer locale={locale} t={t} />
+        <div className="scrollbar" aria-hidden="true" />
         <ToTop label={locale === "ar" ? "العودة إلى الأعلى" : "Back to top"} />
         <WhatsAppFloat label={locale === "ar" ? "تواصل عبر واتساب" : "Chat on WhatsApp"} />
         <RevealObserver />
