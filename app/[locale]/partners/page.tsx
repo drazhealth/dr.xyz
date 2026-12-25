@@ -63,7 +63,7 @@ const C = {
 
 const FIGS: [string, B][] = [
   ["15", { en: "years of the team’s experience caring for patients with chronic conditions", ar: "عاماً من خبرة الفريق في رعاية مرضى الحالات المزمنة" }],
-  ["≈10,000", { en: "unique patients each year at Don’s OXYZ centres alone", ar: "مريض فريد سنوياً في مراكز OXYZ التي يديرها دون وحدها" }],
+  ["10,000", { en: "unique patients each year at Don’s OXYZ centres alone", ar: "مريض فريد سنوياً في مراكز OXYZ التي يديرها دون وحدها" }],
   ["260+", { en: "Iraqi physicians in Don’s medical tourism network", ar: "طبيباً عراقياً في شبكة دون للسياحة العلاجية" }],
   ["30+", { en: "countries reached by the team’s digital campaigns", ar: "دولة وصلت إليها حملات الفريق الرقمية" }],
 ];

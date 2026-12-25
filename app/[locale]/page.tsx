@@ -168,7 +168,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               ["15+", t.stat1],
               ["4", t.stat2],
               ["260+", t.stat3],
-              ["≈10,000", t.stat4],
+              ["10,000", t.stat4],
             ].map(([n, label]) => (
               <div key={label} className="proof__item reveal">
                 <dt dir="ltr"><CountUp value={n} /></dt>
