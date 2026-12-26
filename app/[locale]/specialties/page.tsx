@@ -10,7 +10,7 @@ export default async function Specialties({ params }: P) {
   const { locale, t, L } = await pageOf(params);
   return (
     <>
-      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.specialties }]} eyebrow={t.specEyebrow} title={t.specTitle} lead={t.specLead} image="/images/story/germany-lab.webp" imageAlt={locale === "ar" ? "أطباء من فريقنا خلال زيارة مهنية إلى مختبر طبي في ألمانيا" : "Our physicians on a professional visit to a medical laboratory in Germany"} />
+      <PageHero crumbs={[{ href: L(""), label: t.home }, { label: t.specialties }]} eyebrow={t.specEyebrow} title={t.specTitle} lead={t.specLead} image="/images/real/mustafa-surgery.webp" imageAlt={locale === "ar" ? "د. مصطفى الخفاجي مع فريقه في غرفة العمليات" : "Dr. Mustafa Al-Khafaji with his team in the operating theatre"} />
       <section className="section wrap">
         <SpecialtyGrid items={specialties} cats={categories} locale={locale} t={t} />
       </section>
