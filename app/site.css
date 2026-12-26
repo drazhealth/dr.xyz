@@ -1380,3 +1380,4 @@ html.js .reveal:not(.is-in) :is(.svc__media, .dest2__media, .hosp__media, .tcard
 @media (min-width: 641px) and (max-width: 980px) { .svc > .svc__card:nth-child(5) { grid-column: 1 / -1; } }
 .svc__media img[src*="facial-spa"] { object-position: 50% 35%; }
 .svc__media img[src*="aps-card"] { object-position: 50% 15%; }
+[dir="rtl"] .leader__facts b { text-align: right; }
