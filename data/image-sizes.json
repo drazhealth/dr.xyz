@@ -188,8 +188,8 @@
   443
  ],
  "/images/team/mustafa.webp": [
-  696,
-  870
+  800,
+  1000
  ],
  "/images/team/aya.webp": [
   800,
@@ -482,5 +482,9 @@
  "/images/real/aps-card.webp": [
   1600,
   1000
+ ],
+ "/images/real/mustafa-surgery.webp": [
+  2400,
+  1600
  ]
 }

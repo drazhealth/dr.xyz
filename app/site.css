@@ -1381,3 +1381,4 @@ html.js .reveal:not(.is-in) :is(.svc__media, .dest2__media, .hosp__media, .tcard
 .svc__media img[src*="facial-spa"] { object-position: 50% 35%; }
 .svc__media img[src*="aps-card"] { object-position: 50% 15%; }
 [dir="rtl"] .leader__facts b { text-align: right; }
+.xhero--live .xhero__bg .xslide--mus img { object-position: 65% 35%; }

@@ -105,6 +105,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           slides={[
             { src: "/images/real/thai-doctors.webp", k: "docs" },
             { src: "/images/real/thai-surgical-team.webp", k: "surg" },
+            { src: "/images/real/mustafa-surgery.webp", k: "mus" },
           ]}
         />
         <Signature id="hero" className="xhero__sign is-writing" />
